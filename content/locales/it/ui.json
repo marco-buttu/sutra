@@ -22,12 +22,17 @@
   },
   "navigation": {
     "home": "Torna alla home",
+    "goToChapter": "Vai al capitolo {chapter}",
+    "showDetails": "Mostra approfondimenti",
+    "hideDetails": "Nascondi approfondimenti",
     "chapterPosition": "Capitolo {chapter} di {total}"
   },
   "chapter": {
     "aboutTitle": "Il capitolo",
     "openingRecitation": "Recitazione iniziale",
+    "openingWithChapter": "Recitazione iniziale e apertura del capitolo",
     "closingRecitation": "Recitazione conclusiva",
+    "closingWithColophon": "Chiusura e recitazione conclusiva",
     "documentDetail": "Yoga Sutra di Patanjali"
   },
   "sutra": {

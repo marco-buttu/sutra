@@ -186,7 +186,7 @@ async function verifyPage(filePath) {
     if (verificationCard.querySelector(".verification-hint-sanskrit").textContent !== "atha") {
       throw new Error("The first progressive Sanskrit hint is incorrect.");
     }
-    if (verificationCard.querySelector(".verification-hint-pronunciation").textContent !== "a-tha") {
+    if (verificationCard.querySelector(".verification-hint-pronunciation").textContent !== "àta") {
       throw new Error("The first progressive pronunciation hint is incorrect.");
     }
     verificationPanel.querySelector("#verification-hint").click();
@@ -204,8 +204,8 @@ async function verifyPage(filePath) {
     if (verificationSolution.hidden) {
       throw new Error("The verification solution was not shown.");
     }
-    if (!verificationSolution.querySelector(".verification-solution-meaning").textContent.includes("Ora comincia")) {
-      throw new Error("The verification solution meaning is missing.");
+    if (verificationSolution.querySelector(".verification-solution-meaning")) {
+      throw new Error("The public verification solution exposes the hidden meaning.");
     }
     if (!verificationSolution.querySelector(".audio-button")) {
       throw new Error("The verification solution audio control is missing.");
@@ -225,7 +225,7 @@ async function verifyPage(filePath) {
     verificationPanel.querySelector("#verification-hint").click();
     if (
       verificationCard.querySelector(".verification-hint-pronunciation").textContent !==
-      "yo-gaś chit-ta vrit-ti ni-ro-dhah"
+      "yogas citta vritti nirodaa"
     ) {
       throw new Error("A compound progressive pronunciation hint is incorrect.");
     }
@@ -475,36 +475,46 @@ async function verifyPage(filePath) {
       () => document.querySelectorAll("article.sutra").length === 51,
       "chapter 1"
     );
+    await verifyRecitations(dom.window);
 
-    const chapterOneExplanations = document.querySelectorAll(".sutra-explanation");
-    if (chapterOneExplanations.length !== 51) {
-      throw new Error(`Expected 51 chapter 1 explanations, found ${chapterOneExplanations.length}.`);
+    if (document.querySelector(".meaning, .sutra-explanation, .chapter-introduction, .chapter-cover .subtitle")) {
+      throw new Error("The public chapter exposes explanations, its introduction or its removed subtitle.");
     }
-    if (document.querySelectorAll(".sutra-explanation[open]").length !== 0) {
-      throw new Error("Every explanation must be closed by default.");
+    if (document.querySelector(".chapter-toolbar-note").innerHTML !== "Capitolo <strong>1</strong> di 2") {
+      throw new Error("Only the current chapter number should be bold.");
     }
-    const chapterDescription = document.querySelector(".chapter-introduction-text");
-    if (!chapterDescription || chapterDescription.textContent.trim().length < 40) {
-      throw new Error("The chapter description is missing or too short.");
+    const detailsLink = document.querySelector(".details-link");
+    if (!detailsLink || !detailsLink.getAttribute("aria-label")) {
+      throw new Error("The discreet details link is missing or unnamed.");
     }
-
-    const firstExplanation = chapterOneExplanations[0];
-    firstExplanation.querySelector("summary").click();
-    if (!firstExplanation.open) {
-      throw new Error("The explanation control did not expand.");
+    const detailsUrl = new URL(detailsLink.href);
+    if (detailsUrl.searchParams.get("approfondimenti") !== "1" || detailsUrl.hash !== "#chapter=1") {
+      throw new Error("The details link does not preserve the current chapter.");
     }
-    if (firstExplanation.querySelector("p").textContent.trim().length < 80) {
-      throw new Error("The first explanation is missing or too short.");
+    const chapterButton = document.querySelector("#chapter-button");
+    if (!chapterButton || chapterButton.textContent.trim() !== "Vai al capitolo 2") {
+      throw new Error("The button to chapter 2 is missing.");
     }
-
-    dom.window.location.hash = "chapter=2";
+    chapterButton.click();
     await waitFor(
       dom.window,
       () => document.querySelectorAll("article.sutra").length === 55,
       "chapter 2"
     );
-    if (document.querySelectorAll(".sutra-explanation").length !== 55) {
-      throw new Error("Chapter 2 does not contain 55 explanations.");
+    await verifyRecitations(dom.window);
+    if (document.querySelector(".meaning, .sutra-explanation, .chapter-introduction, .chapter-cover .subtitle")) {
+      throw new Error("The public second chapter exposes hidden content or its removed subtitle.");
+    }
+    if (document.querySelector(".chapter-toolbar-note").innerHTML !== "Capitolo <strong>2</strong> di 2") {
+      throw new Error("The second chapter indicator has incorrect emphasis.");
+    }
+    document.querySelector("#chapter-button").click();
+    await waitFor(dom.window, () => document.querySelectorAll("article.sutra").length === 51, "return to chapter 1");
+    document.querySelector("#home-button").click();
+    await waitFor(dom.window, () => document.querySelectorAll(".chapter-card").length === 2, "return home");
+    const homeDetailsUrl = new URL(document.querySelector(".details-link").href);
+    if (homeDetailsUrl.searchParams.get("approfondimenti") !== "1" || homeDetailsUrl.hash) {
+      throw new Error("The home details link has an incorrect destination.");
     }
 
     if (errors.length) {
@@ -516,11 +526,155 @@ async function verifyPage(filePath) {
 }
 
 
+async function verifyRecitations(window) {
+  const {document} = window;
+  const firstChapter = Boolean(document.querySelector("#sutra_1_01"));
+  for (const kind of ["opening", "closing"]) {
+    const recitation = document.querySelector(`.recitation.${kind}`);
+    const text = recitation.querySelector(".recitation-text");
+    const button = recitation.querySelector(".audio-button");
+    const toggle = recitation.querySelector(".recitation-toggle");
+    const audio = window.__testAudio;
+    if (!text || !text.hidden) {
+      throw new Error("The invocation must exist and remain hidden before playback.");
+    }
+    const hasColophon = kind === "closing";
+    const hasOpening = !firstChapter && kind === "opening";
+    const colophon = firstChapter ? "iti samādhipādaḥ" : "iti sādhanapādaḥ";
+    const expectedStart = hasColophon ? `${colophon}\nOm\n` : "Om\n";
+    const expectedEnd = hasOpening ? "Om śāntiḥ śāntiḥ śāntiḥ\natha sādhanapādaḥ" : "Om śāntiḥ śāntiḥ śāntiḥ";
+    if (text.textContent.trim().split("\n").length !== (hasColophon || hasOpening ? 7 : 6) || !text.textContent.startsWith(expectedStart) || !text.textContent.trim().endsWith(expectedEnd)) {
+      throw new Error("The invocation must begin with Om and end with Om shanti shanti shanti.");
+    }
+    if (!toggle || toggle.getAttribute("aria-expanded") !== "false" || toggle.getAttribute("aria-controls") !== text.id) {
+      throw new Error("The invocation needs an accessible collapsed toggle.");
+    }
+    const playsBeforeToggle = audio.playCount;
+    toggle.click();
+    if (text.hidden || toggle.getAttribute("aria-expanded") !== "true" || audio.playCount !== playsBeforeToggle) {
+      throw new Error("The plus must open the invocation without starting audio.");
+    }
+    toggle.click();
+    if (!text.hidden || toggle.getAttribute("aria-expanded") !== "false") {
+      throw new Error("The minus must close the invocation.");
+    }
+    document.querySelector("article.sutra .audio-button").click();
+    if (!text.hidden) {
+      throw new Error("Playing a sutra must not reveal the invocation.");
+    }
+    const play = audio.play;
+    audio.play = async () => { throw new Error("Simulated playback failure"); };
+    button.click();
+    await new Promise((resolve) => window.setTimeout(resolve, 0));
+    audio.play = play;
+    if (!text.hidden) {
+      throw new Error("A failed playback must not reveal the invocation.");
+    }
+    button.click();
+    await waitFor(window, () => !text.hidden, "invocation revealed by playback");
+    if (button.getAttribute("aria-pressed") !== "true") {
+      throw new Error("The recitation did not start playing.");
+    }
+    toggle.click();
+    if (!text.hidden || audio.paused) {
+      throw new Error("The minus must hide the text without interrupting playback.");
+    }
+    button.click();
+    button.click();
+    if (text.hidden || toggle.getAttribute("aria-expanded") !== "true") {
+      throw new Error("Resuming playback must reopen the invocation.");
+    }
+    button.click();
+    if (text.hidden || !audio.paused) {
+      throw new Error("Pausing the recitation must keep the invocation visible.");
+    }
+    button.click();
+    audio.ended = true;
+    audio.dispatchEvent(new window.Event("ended"));
+    if (!text.hidden || toggle.getAttribute("aria-expanded") !== "false") {
+      throw new Error("The invocation must close automatically when its audio ends.");
+    }
+    toggle.click();
+    if (text.hidden) {
+      throw new Error("The plus must reopen the invocation after playback ends.");
+    }
+    toggle.click();
+  }
+  const texts = [...document.querySelectorAll(".recitation-text")];
+  const prefix = firstChapter ? "iti samādhipādaḥ\n" : "iti sādhanapādaḥ\n";
+  const suffix = firstChapter ? "" : "\natha sādhanapādaḥ";
+  if (texts.length !== 2 || prefix + texts[0].textContent !== texts[1].textContent + suffix || texts[0].id === texts[1].id) {
+    throw new Error("Recitation boxes must retain the shared invocation and each chapter's opening and closing formulas.");
+  }
+}
+
+
+async function verifyDetailsPage(filePath) {
+  const errors = [];
+  const virtualConsole = new VirtualConsole();
+  virtualConsole.on("jsdomError", (error) => errors.push(error.message));
+  const dom = new JSDOM(fs.readFileSync(filePath, "utf-8"), {
+    beforeParse: installBrowserStubs,
+    resources: "usable",
+    runScripts: "dangerously",
+    url: `${pathToFileURL(filePath).href}?approfondimenti=1#chapter=1`,
+    virtualConsole
+  });
+  try {
+    const {document} = dom.window;
+    await waitFor(dom.window, () => document.querySelectorAll("article.sutra").length === 51, "details chapter 1");
+    await verifyRecitations(dom.window);
+    if (document.querySelector(".chapter-cover .subtitle, .cover-note")) {
+      throw new Error("The details view restored removed cover content.");
+    }
+    const explanations = document.querySelectorAll(".sutra-explanation");
+    if (explanations.length !== 51 || document.querySelector(".sutra-explanation[open]")) {
+      throw new Error("The details view must expose 51 initially collapsed explanations.");
+    }
+    if (!document.querySelector(".chapter-introduction-text")?.textContent.trim()) {
+      throw new Error("The details chapter introduction is missing.");
+    }
+    if (document.querySelectorAll(".meaning").length !== 51 || document.querySelectorAll(".words").length !== 51) {
+      throw new Error("The details view must retain meanings and word definitions.");
+    }
+    explanations[0].querySelector("summary").click();
+    if (!explanations[0].open || explanations[0].querySelector("p").textContent.trim().length < 80) {
+      throw new Error("The details explanation does not expand with its content.");
+    }
+    document.querySelector("#chapter-button").click();
+    await waitFor(dom.window, () => document.querySelectorAll("article.sutra").length === 55, "details chapter 2");
+    if (document.querySelectorAll(".sutra-explanation").length !== 55 || !document.querySelector(".chapter-introduction")) {
+      throw new Error("Chapter navigation lost the details content.");
+    }
+    const publicUrl = new URL(document.querySelector(".details-link").href);
+    if (publicUrl.searchParams.has("approfondimenti") || publicUrl.hash !== "#chapter=2") {
+      throw new Error("The return link must hide details and preserve chapter 2.");
+    }
+    document.querySelector("#home-button").click();
+    await waitFor(dom.window, () => document.querySelectorAll(".chapter-card").length === 2, "details home");
+    document.querySelector("#verification-next").click();
+    document.querySelector("#verification-solution").click();
+    if (!document.querySelector(".verification-solution-meaning")?.textContent.includes("Ora comincia")) {
+      throw new Error("The details verification solution must include its meaning.");
+    }
+    document.querySelector('[data-chapter-link="2"]').click();
+    await waitFor(dom.window, () => document.querySelectorAll(".sutra-explanation").length === 55, "details retained through home");
+    if (errors.length) {
+      throw new Error(`Details DOM errors: ${JSON.stringify(errors)}`);
+    }
+  } finally {
+    dom.window.close();
+  }
+}
+
+
 async function main() {
   await verifyPage(path.join(root, "index.html"));
+  await verifyDetailsPage(path.join(root, "index.html"));
   const embeddedPath = path.join(root, "dist/sutra_by_heart_embedded.html");
   if (fs.existsSync(embeddedPath)) {
     await verifyPage(embeddedPath);
+    await verifyDetailsPage(embeddedPath);
     console.log("DOM smoke tests passed for separate and embedded builds.");
   } else {
     console.log("DOM smoke tests passed for the separate build.");

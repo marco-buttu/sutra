@@ -10,6 +10,7 @@
     "sourceLocale",
     "supportedLocales",
     "defaultVoiceId",
+    "recitationText",
     "credits",
     "features"
   ],
@@ -24,6 +25,7 @@
       "items": {"type": "string", "pattern": "^[a-z]{2}(-[A-Z]{2})?$"}
     },
     "defaultVoiceId": {"type": "string", "minLength": 1},
+    "recitationText": {"type": "string", "minLength": 1},
     "credits": {
       "type": "object",
       "additionalProperties": false,

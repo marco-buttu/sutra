@@ -4,6 +4,7 @@
     "number": 1,
     "slug": "samadhi-pada",
     "theme": "samadhi",
+    "closingRecitationPrefix": "iti samādhipādaḥ",
     "sutraIds": [
       "sutra_1_01",
       "sutra_1_02",
@@ -67,6 +68,8 @@
     "number": 2,
     "slug": "sadhana-pada",
     "theme": "sadhana",
+    "closingRecitationPrefix": "iti sādhanapādaḥ",
+    "openingRecitationSuffix": "atha sādhanapādaḥ",
     "sutraIds": [
       "sutra_2_01",
       "sutra_2_02",

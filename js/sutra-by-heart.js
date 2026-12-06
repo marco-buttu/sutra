@@ -9,6 +9,7 @@
   }
 
   const catalog = data.catalog;
+  const showDetails = new URLSearchParams(window.location.search).get("approfondimenti") === "1";
   const currentLocale = catalog.defaultLocale;
   const sourceLocale = catalog.sourceLocale;
   const currentLocaleData = data.locales[currentLocale] || data.locales[sourceLocale];
@@ -147,14 +148,23 @@
       </div>`;
   }
 
-  function coverMarkup({home = false, title, subtitle = "", count}) {
+  function coverMarkup({home = false, title, count}) {
+    const detailsUrl = new URL(window.location.href);
+    if (showDetails) {
+      detailsUrl.searchParams.delete("approfondimenti");
+    } else {
+      detailsUrl.searchParams.set("approfondimenti", "1");
+    }
+    const detailsLabel = message(showDetails ? "navigation.hideDetails" : "navigation.showDetails");
     return `
       <header class="cover ${home ? "home-cover" : "chapter-cover"}">
+        <a class="details-link" href="${escapeHtml(detailsUrl.href)}"
+          aria-label="${escapeHtml(detailsLabel)}" title="${escapeHtml(detailsLabel)}"></a>
         <div class="cover-inner">
           <p class="kicker">${escapeHtml(message("cover.kicker"))}</p>
           <div class="cover-rule" aria-hidden="true"></div>
           <h1>${escapeHtml(title)}</h1>
-          ${home ? homeCreditsMarkup() : `<p class="subtitle">${escapeHtml(subtitle)}</p>`}
+          ${home ? homeCreditsMarkup() : ""}
           <p class="cover-count">${escapeHtml(count)}</p>
         </div>
       </header>`;
@@ -227,7 +237,7 @@
             <p class="verification-section-label">${escapeHtml(message("verification.solutionLabel"))}</p>
             <p class="verification-solution-sanskrit"></p>
             <p class="verification-solution-pronunciation"></p>
-            <p class="verification-solution-meaning"></p>
+            ${showDetails ? '<p class="verification-solution-meaning"></p>' : ""}
             <div class="verification-solution-audio"></div>
           </div>
         </div>
@@ -361,12 +371,26 @@
 
   function recitationMarkup(kind, title, source, chapter) {
     const labelPath = kind === "opening" ? "audio.openingLabel" : "audio.closingLabel";
+    const prefix = kind === "closing" && chapter.closingRecitationPrefix
+      ? `${chapter.closingRecitationPrefix}\n`
+      : "";
+    const suffix = kind === "opening" && chapter.openingRecitationSuffix
+      ? `\n${chapter.openingRecitationSuffix}`
+      : "";
+    const lines = catalog.recitationText.split("\n");
+    const invocationMarkup = lines.map((line, index) => {
+      const escaped = escapeHtml(line);
+      return index > 0 && index < lines.length - 1 ? `<i>${escaped}</i>` : escaped;
+    }).join("\n");
     return `
       <section class="recitation ${kind}">
         <div class="recitation-heading">
-          <p class="recitation-title">${escapeHtml(title)}</p>
+          <button class="recitation-toggle" type="button" aria-expanded="false" aria-controls="${kind}-recitation-text">
+            <span class="recitation-title">${escapeHtml(title)}</span>
+          </button>
           ${audioButton(source, message(labelPath, {title, chapter: chapter.title}))}
         </div>
+        <p class="recitation-text" id="${kind}-recitation-text" lang="sa-Latn" hidden>${escapeHtml(prefix)}${invocationMarkup}${escapeHtml(suffix)}</p>
       </section>`;
   }
 
@@ -377,7 +401,7 @@
   }
 
   function explanationMarkup(explanation) {
-    if (!catalog.features.explanations || !explanation) {
+    if (!showDetails || !catalog.features.explanations || !explanation) {
       return "";
     }
     return `
@@ -398,14 +422,14 @@
           <p class="sanskrit">${escapeHtml(sutra.sanskrit)}</p>
           <p class="pronunciation">${escapeHtml(sutra.pronunciation)}</p>
           <p class="words"><span class="label">${escapeHtml(message("sutra.wordsLabel"))}</span> ${escapeHtml(wordsText(sutra.wordMeanings))}</p>
-          <p class="meaning"><span class="label">${escapeHtml(message("sutra.meaningLabel"))}</span> ${escapeHtml(sutra.meaning)}</p>
+          ${showDetails ? `<p class="meaning"><span class="label">${escapeHtml(message("sutra.meaningLabel"))}</span> ${escapeHtml(sutra.meaning)}</p>` : ""}
           ${explanationMarkup(sutra.explanation)}
         </div>
       </article>`;
   }
 
   function chapterIntroductionMarkup(chapter) {
-    if (!chapter.description) {
+    if (!showDetails || !chapter.description) {
       return "";
     }
     return `
@@ -417,11 +441,12 @@
 
   function renderChapter(chapter) {
     stopPlayback();
+    const chapterIndex = chapters.indexOf(chapter);
+    const adjacentChapter = chapters[chapterIndex + 1] || chapters[chapterIndex - 1];
 
     app.innerHTML = `
       ${coverMarkup({
         title: chapter.title,
-        subtitle: chapter.subtitle,
         count: message("cover.chapterCount", {
           chapter: String(chapter.number).padStart(2, "0"),
           sutras: chapter.count
@@ -429,18 +454,24 @@
       })}
       <main class="chapter-document">
         <nav class="chapter-toolbar">
-          <button class="home-button" type="button" id="home-button">${escapeHtml(message("navigation.home"))}</button>
+          <div class="chapter-toolbar-actions">
+            <button class="home-button" type="button" id="home-button">${escapeHtml(message("navigation.home"))}</button>
+            ${adjacentChapter ? `
+              <button class="chapter-button" type="button" id="chapter-button">${escapeHtml(message("navigation.goToChapter", {
+                chapter: adjacentChapter.number
+              }))}</button>` : ""}
+          </div>
           <p class="chapter-toolbar-note">${escapeHtml(message("navigation.chapterPosition", {
-            chapter: chapter.number,
+            chapter: "{chapter}",
             total: chapters.length
-          }))}</p>
+          })).replace("{chapter}", `<strong>${escapeHtml(chapter.number)}</strong>`)}</p>
         </nav>
 
         ${chapterIntroductionMarkup(chapter)}
 
         ${recitationMarkup(
           "opening",
-          message("chapter.openingRecitation"),
+          message(chapter.openingRecitationSuffix ? "chapter.openingWithChapter" : "chapter.openingRecitation"),
           chapter.openingAudio,
           chapter
         )}
@@ -456,7 +487,7 @@
 
         ${recitationMarkup(
           "closing",
-          message("chapter.closingRecitation"),
+          message(chapter.closingRecitationPrefix ? "chapter.closingWithColophon" : "chapter.closingRecitation"),
           chapter.closingAudio,
           chapter
         )}
@@ -465,8 +496,24 @@
     document.querySelector("#home-button").addEventListener("click", () => {
       window.location.hash = "";
     });
+    document.querySelector("#chapter-button")?.addEventListener("click", () => {
+      window.location.hash = `chapter=${adjacentChapter.number}`;
+    });
 
     document.querySelectorAll(".audio-button").forEach(setupAudioButton);
+    document.querySelectorAll(".recitation").forEach((recitation) => {
+      recitation.querySelector(".recitation-toggle").addEventListener("click", () => {
+        setRecitationExpanded(recitation, recitation.querySelector(".recitation-text").hidden);
+      });
+    });
+  }
+
+  function setRecitationExpanded(recitation, expanded) {
+    if (!recitation) {
+      return;
+    }
+    recitation.querySelector(".recitation-text").hidden = !expanded;
+    recitation.querySelector(".recitation-toggle").setAttribute("aria-expanded", String(expanded));
   }
 
   function resetAudioButton(button) {
@@ -725,7 +772,9 @@
       stopVerificationAudio();
       solutionSanskrit.textContent = sutra.sanskrit;
       solutionPronunciation.textContent = sutra.pronunciation;
-      solutionMeaning.textContent = `${message("verification.meaningLabel")} ${sutra.meaning}`;
+      if (solutionMeaning) {
+        solutionMeaning.textContent = `${message("verification.meaningLabel")} ${sutra.meaning}`;
+      }
       solutionAudio.innerHTML = audioButton(
         sutra.audio,
         message("verification.playLabel", {number: sutra.number})
@@ -1297,6 +1346,7 @@
   player.addEventListener("play", () => {
     if (playbackMode === "single" && activeButton) {
       markAudioButtonPlaying(activeButton);
+      setRecitationExpanded(activeButton.closest(".recitation"), true);
     } else if (playbackMode === "sequence" && sequenceState && sequenceUi) {
       if (["priming", "preparing-before"].includes(sequenceState.phase)) {
         return;
@@ -1335,6 +1385,7 @@
 
   player.addEventListener("ended", () => {
     if (playbackMode === "single") {
+      setRecitationExpanded(activeButton?.closest(".recitation"), false);
       resetAudioButton(activeButton);
       activeButton = null;
       playbackMode = "idle";
