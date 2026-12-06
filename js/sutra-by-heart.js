@@ -388,10 +388,20 @@
           <button class="recitation-toggle" type="button" aria-expanded="false" aria-controls="${kind}-recitation-text">
             <span class="recitation-title">${escapeHtml(title)}</span>
           </button>
-          ${audioButton(source, message(labelPath, {title, chapter: chapter.title}))}
         </div>
+        ${audioProgressMarkup(source, message(labelPath, {title, chapter: chapter.title}), message("audio.seekRecitationLabel", {title, chapter: chapter.title}))}
         <p class="recitation-text" id="${kind}-recitation-text" lang="sa-Latn" hidden>${escapeHtml(prefix)}${invocationMarkup}${escapeHtml(suffix)}</p>
       </section>`;
+  }
+
+  function audioProgressMarkup(source, label, seekLabel) {
+    return `
+      <div class="audio-player">
+        ${audioButton(source, label)}
+        <input class="audio-seek" type="range" min="0" max="1" step="0.01" value="0" disabled
+          aria-label="${escapeHtml(seekLabel)}">
+        <span class="audio-time">00:00 / --:--</span>
+      </div>`;
   }
 
   function wordsText(wordMeanings) {
@@ -416,9 +426,9 @@
       <article class="sutra" id="${escapeHtml(sutra.id)}">
         <div class="sutra-side">
           <p class="number">${escapeHtml(sutra.number)}</p>
-          ${audioButton(sutra.audio, message("sutra.playLabel", {number: sutra.number}))}
         </div>
         <div class="sutra-content">
+          ${audioProgressMarkup(sutra.audio, message("sutra.playLabel", {number: sutra.number}), message("audio.seekLabel", {number: sutra.number}))}
           <p class="sanskrit">${escapeHtml(sutra.sanskrit)}</p>
           <p class="pronunciation">${escapeHtml(sutra.pronunciation)}</p>
           <p class="words"><span class="label">${escapeHtml(message("sutra.wordsLabel"))}</span> ${escapeHtml(wordsText(sutra.wordMeanings))}</p>
@@ -501,6 +511,15 @@
     });
 
     document.querySelectorAll(".audio-button").forEach(setupAudioButton);
+    document.querySelectorAll(".audio-seek").forEach((range) => {
+      range.addEventListener("input", () => {
+        if (playbackMode !== "single" || activeButton?.closest(".audio-player") !== range.closest(".audio-player") || !Number.isFinite(player.duration) || player.duration <= 0) {
+          return;
+        }
+        player.currentTime = Math.min(player.duration, Math.max(0, Number(range.value)));
+        updateAudioProgress();
+      });
+    });
     document.querySelectorAll(".recitation").forEach((recitation) => {
       recitation.querySelector(".recitation-toggle").addEventListener("click", () => {
         setRecitationExpanded(recitation, recitation.querySelector(".recitation-text").hidden);
@@ -536,9 +555,47 @@
     player.load();
   }
 
+  function formatAudioTime(seconds) {
+    const value = Math.max(0, Math.floor(seconds));
+    return `${String(Math.floor(value / 60)).padStart(2, "0")}:${String(value % 60).padStart(2, "0")}`;
+  }
+
+  function resetAudioProgress(button) {
+    const controls = button?.closest(".audio-player");
+    if (!controls) {
+      return;
+    }
+    const range = controls.querySelector(".audio-seek");
+    range.disabled = true;
+    range.value = "0";
+    range.removeAttribute("aria-valuetext");
+    controls.querySelector(".audio-time").textContent = "00:00 / --:--";
+  }
+
+  function updateAudioProgress() {
+    const controls = playbackMode === "single" && activeButton?.closest(".audio-player");
+    if (!controls) {
+      return;
+    }
+    const range = controls.querySelector(".audio-seek");
+    const hasDuration = Number.isFinite(player.duration) && player.duration > 0;
+    range.disabled = !hasDuration;
+    const current = hasDuration ? Math.min(player.duration, Math.max(0, player.currentTime || 0)) : 0;
+    range.max = hasDuration ? String(player.duration) : "1";
+    range.value = String(current);
+    const timing = `${formatAudioTime(current)} / ${hasDuration ? formatAudioTime(player.duration) : "--:--"}`;
+    range.setAttribute("aria-valuetext", timing);
+    controls.querySelector(".audio-time").textContent = timing;
+  }
+
+  ["loadedmetadata", "durationchange", "timeupdate", "seeked", "emptied"].forEach((event) => {
+    player.addEventListener(event, updateAudioProgress);
+  });
+
   function stopPlayback() {
     player.pause();
     resetAudioButton(activeButton);
+    resetAudioProgress(activeButton);
     activeButton = null;
     playbackMode = "idle";
     if (sequenceState?.pauseTimer) {
@@ -554,7 +611,10 @@
       const source = button.dataset.audio;
 
       if (playbackMode === "single" && activeButton === button) {
-        if (player.paused) {
+        if (player.paused || player.ended) {
+          if (player.ended && player.currentTime >= player.duration) {
+            player.currentTime = 0;
+          }
           try {
             await player.play();
           } catch (error) {
@@ -571,15 +631,18 @@
       }
       player.pause();
       resetAudioButton(activeButton);
+      resetAudioProgress(activeButton);
       sequenceState = null;
       playbackMode = "single";
       activeButton = button;
       player.src = resolveAudio(source);
+      player.currentTime = 0;
 
       try {
         await player.play();
       } catch (error) {
         resetAudioButton(button);
+        resetAudioProgress(button);
         activeButton = null;
         playbackMode = "idle";
       }
@@ -1346,6 +1409,7 @@
   player.addEventListener("play", () => {
     if (playbackMode === "single" && activeButton) {
       markAudioButtonPlaying(activeButton);
+      updateAudioProgress();
       setRecitationExpanded(activeButton.closest(".recitation"), true);
     } else if (playbackMode === "sequence" && sequenceState && sequenceUi) {
       if (["priming", "preparing-before"].includes(sequenceState.phase)) {
@@ -1386,6 +1450,11 @@
   player.addEventListener("ended", () => {
     if (playbackMode === "single") {
       setRecitationExpanded(activeButton?.closest(".recitation"), false);
+      if (activeButton?.closest(".audio-player")) {
+        resetAudioButton(activeButton);
+        updateAudioProgress();
+        return;
+      }
       resetAudioButton(activeButton);
       activeButton = null;
       playbackMode = "idle";

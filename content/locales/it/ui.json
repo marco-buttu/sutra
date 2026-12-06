@@ -97,6 +97,8 @@
     "noSutras": "Nessun sutra disponibile per questa selezione."
   },
   "audio": {
+    "seekLabel": "Posizione audio del sutra {number}",
+    "seekRecitationLabel": "Posizione audio: {title}, {chapter}",
     "play": "Play",
     "pause": "Pausa",
     "openingLabel": "{title}, {chapter}",

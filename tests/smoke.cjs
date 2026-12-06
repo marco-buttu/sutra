@@ -475,6 +475,7 @@ async function verifyPage(filePath) {
       () => document.querySelectorAll("article.sutra").length === 51,
       "chapter 1"
     );
+    await verifySutraSeeking(dom.window);
     await verifyRecitations(dom.window);
 
     if (document.querySelector(".meaning, .sutra-explanation, .chapter-introduction, .chapter-cover .subtitle")) {
@@ -501,6 +502,7 @@ async function verifyPage(filePath) {
       () => document.querySelectorAll("article.sutra").length === 55,
       "chapter 2"
     );
+    await verifySutraSeeking(dom.window);
     await verifyRecitations(dom.window);
     if (document.querySelector(".meaning, .sutra-explanation, .chapter-introduction, .chapter-cover .subtitle")) {
       throw new Error("The public second chapter exposes hidden content or its removed subtitle.");
@@ -526,6 +528,69 @@ async function verifyPage(filePath) {
 }
 
 
+async function verifySutraSeeking(window) {
+  const {document} = window;
+  const audio = window.__testAudio;
+  const first = document.querySelector("article.sutra");
+  const next = document.querySelectorAll("article.sutra")[1];
+  const range = first.querySelector('input[type="range"]');
+  if (!range || !range.disabled || !range.getAttribute("aria-label")) {
+    throw new Error("Every sutra needs a named seek bar, disabled before its duration loads.");
+  }
+  first.querySelector(".audio-button").click();
+  audio.duration = 20;
+  audio.currentTime = 4;
+  audio.dispatchEvent(new window.Event("loadedmetadata"));
+  audio.dispatchEvent(new window.Event("timeupdate"));
+  if (range.disabled || Number(range.value) !== 4 || Number(range.max) !== 20 || first.querySelector(".audio-time").textContent !== "00:04 / 00:20") {
+    throw new Error("The seek bar does not reflect the playing sutra's position and duration.");
+  }
+  const plays = audio.playCount;
+  range.value = "9";
+  range.dispatchEvent(new window.Event("input", {bubbles:true}));
+  if (audio.currentTime !== 9 || audio.paused || audio.playCount !== plays) {
+    throw new Error("Seeking during playback must move the audio without restarting it.");
+  }
+  first.querySelector(".audio-button").click();
+  range.value = "3";
+  range.dispatchEvent(new window.Event("input", {bubbles:true}));
+  if (audio.currentTime !== 3 || !audio.paused) {
+    throw new Error("Seeking while paused must retain the selected position without playing.");
+  }
+  first.querySelector(".audio-button").click();
+  if (audio.currentTime !== 3 || audio.paused) {
+    throw new Error("Play must resume at the point selected with the seek bar.");
+  }
+  audio.currentTime = 20;
+  audio.ended = true;
+  audio.paused = true;
+  audio.dispatchEvent(new window.Event("ended"));
+  range.value = "6";
+  range.dispatchEvent(new window.Event("input", {bubbles:true}));
+  first.querySelector(".audio-button").click();
+  if (audio.currentTime !== 6 || audio.paused) {
+    throw new Error("An ended sutra must still support seeking and replaying a passage.");
+  }
+  next.querySelector(".audio-button").click();
+  if (!range.disabled || Number(range.value) !== 0 || audio.currentTime !== 0) {
+    throw new Error("Changing sutras must reset the old bar and start the new audio at its beginning.");
+  }
+  audio.duration = NaN;
+  audio.dispatchEvent(new window.Event("durationchange"));
+  if (!next.querySelector('input[type="range"]').disabled) {
+    throw new Error("An unknown duration must disable seeking.");
+  }
+  audio.duration = 0.05;
+  audio.currentTime = 0;
+  document.querySelector(".recitation.opening .audio-button").click();
+  if (!next.querySelector('input[type="range"]').disabled) {
+    throw new Error("A recitation must not leave another sutra's seek bar active.");
+  }
+  // The next checks expect the invocation to be initially closed.
+  document.querySelector(".recitation.opening .recitation-toggle").click();
+}
+
+
 async function verifyRecitations(window) {
   const {document} = window;
   const firstChapter = Boolean(document.querySelector("#sutra_1_01"));
@@ -534,7 +599,11 @@ async function verifyRecitations(window) {
     const text = recitation.querySelector(".recitation-text");
     const button = recitation.querySelector(".audio-button");
     const toggle = recitation.querySelector(".recitation-toggle");
+    const range = recitation.querySelector('input[type="range"]');
     const audio = window.__testAudio;
+    if (!range || !range.getAttribute("aria-label")) {
+      throw new Error("Each opening and closing recitation needs its own named seek bar.");
+    }
     if (!text || !text.hidden) {
       throw new Error("The invocation must exist and remain hidden before playback.");
     }
@@ -575,6 +644,13 @@ async function verifyRecitations(window) {
     if (button.getAttribute("aria-pressed") !== "true") {
       throw new Error("The recitation did not start playing.");
     }
+    audio.duration = 20;
+    audio.dispatchEvent(new window.Event("loadedmetadata"));
+    range.value = "9";
+    range.dispatchEvent(new window.Event("input", {bubbles:true}));
+    if (audio.currentTime !== 9 || audio.paused || range.disabled) {
+      throw new Error("Seeking in a playing recitation must move its audio and keep it playing.");
+    }
     toggle.click();
     if (!text.hidden || audio.paused) {
       throw new Error("The minus must hide the text without interrupting playback.");
@@ -588,13 +664,29 @@ async function verifyRecitations(window) {
     if (text.hidden || !audio.paused) {
       throw new Error("Pausing the recitation must keep the invocation visible.");
     }
+    range.value = "3";
+    range.dispatchEvent(new window.Event("input", {bubbles:true}));
+    if (audio.currentTime !== 3 || !audio.paused) {
+      throw new Error("Seeking in a paused recitation must set its position without starting audio.");
+    }
     button.click();
+    audio.currentTime = 20;
     audio.ended = true;
+    audio.paused = true;
     audio.dispatchEvent(new window.Event("ended"));
     if (!text.hidden || toggle.getAttribute("aria-expanded") !== "false") {
       throw new Error("The invocation must close automatically when its audio ends.");
     }
+    range.value = "6";
+    range.dispatchEvent(new window.Event("input", {bubbles:true}));
+    button.click();
+    if (audio.currentTime !== 6 || audio.paused || text.hidden) {
+      throw new Error("An ended recitation must allow selecting a passage and reopening its text with Play.");
+    }
+    button.click();
     toggle.click();
+    toggle.click();
+    audio.duration = 0.05;
     if (text.hidden) {
       throw new Error("The plus must reopen the invocation after playback ends.");
     }
@@ -623,6 +715,7 @@ async function verifyDetailsPage(filePath) {
   try {
     const {document} = dom.window;
     await waitFor(dom.window, () => document.querySelectorAll("article.sutra").length === 51, "details chapter 1");
+    await verifySutraSeeking(dom.window);
     await verifyRecitations(dom.window);
     if (document.querySelector(".chapter-cover .subtitle, .cover-note")) {
       throw new Error("The details view restored removed cover content.");
