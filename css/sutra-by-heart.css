@@ -48,6 +48,7 @@ button {
 }
 
 .cover {
+  --cover-dark-width: 72%;
   display: flex;
   flex-direction: column;
   position: relative;
@@ -55,7 +56,7 @@ button {
   overflow: hidden;
   color: var(--white);
   background:
-    linear-gradient(90deg, var(--midnight) 0 72%, var(--deep-blue) 72% 100%);
+    linear-gradient(90deg, var(--midnight) 0 var(--cover-dark-width), var(--deep-blue) var(--cover-dark-width) 100%);
 }
 
 .cover::before,
@@ -301,7 +302,18 @@ button {
   padding: 28px 8% 20px;
   background:
     radial-gradient(circle at 92% -10%, transparent 98px, rgba(220, 231, 234, 0.22) 98px 99px, transparent 99px 145px, rgba(220, 231, 234, 0.22) 145px 146px, transparent 146px),
-    linear-gradient(90deg, var(--midnight) 0 72%, var(--deep-blue) 72% 100%);
+    linear-gradient(90deg, var(--midnight) 0 var(--cover-dark-width), var(--deep-blue) var(--cover-dark-width) 100%);
+}
+
+html[lang="fa"] .cover {
+  padding-right: calc(100% - var(--cover-dark-width) + 12px);
+}
+
+html[lang="fa"] .cover h1,
+html[lang="fa"] .cover .language-switcher {
+  align-self: flex-end;
+  width: max-content;
+  max-width: min(780px, calc(100vw - 52px));
 }
 
 .chapter-cover::before,
