@@ -6,13 +6,11 @@
   },
   "cover": {
     "kicker": "Yoga Sutra di Patanjali",
-    "authorLabel": "Autori:",
     "voiceLabel": "Recitazione del nostro maestro,",
     "importantNoteTitle": "Nota importante",
     "importantNote": "I sutra sono cantati da Guruji Vijay Kumar. Se trovi imprecisioni o errori, la colpa è solo ed esclusivamente mia. Usa questo strumento come una guida per lo studio, con la dovuta consapevolezza. -- Marco Buttu",
     "homeCount": "{chapters} capitoli · {sutras} sutra",
-    "chapterCount": "{chapter} · {sutras}",
-    "authorSeparator": "e"
+    "chapterCount": "{chapter} · {sutras}"
   },
   "home": {
     "studyTitle": "Studio",
@@ -31,7 +29,9 @@
     "languageLabel": "Lingua",
     "languageAvailability": "capitoli {chapters}",
     "untranslatedNotice": "Questa pagina è disponibile in italiano. Le altre lingue sono disponibili solo nei capitoli già tradotti.",
-    "moreLanguages": "Altre lingue"
+    "moreLanguages": "Altre lingue",
+    "contributePrompt": "Se hai idee per migliorare questo sito, {contact}.",
+    "contactLabel": "contattami"
   },
   "chapter": {
     "aboutTitle": "Il capitolo",

@@ -101,35 +101,16 @@ async function verifyPage(filePath) {
       throw new Error("The removed home subtitle is still visible.");
     }
     const coverLinks = document.querySelectorAll(".cover-credit a");
-    if (coverLinks.length !== 3) {
-      throw new Error("The author and voice links are missing.");
+    if (coverLinks.length !== 1 || coverLinks[0].href !== "https://www.ashtangasaadhana.com/") {
+      throw new Error("The voice credit must remain as the only cover credit link.");
     }
-    if (coverLinks[0].href !== "https://www.instagram.com/marco.buttu/") {
-      throw new Error("The first author link is incorrect.");
+    if (document.querySelector(".cover-credit-authors, .cover-author-list")) {
+      throw new Error("Author credits must be removed from the cover.");
     }
-    if (coverLinks[1].href !== "https://www.instagram.com/a.riamm/") {
-      throw new Error("The second author link is incorrect.");
-    }
-    if (coverLinks[2].href !== "https://www.ashtangasaadhana.com/") {
-      throw new Error("The voice link is incorrect.");
-    }
-    const authorCredit = document.querySelector(".cover-credit-authors");
-    const authorLinks = authorCredit?.querySelectorAll(".cover-author-list a");
-    if (!authorCredit || authorLinks.length !== 2) {
-      throw new Error("The author credit is missing.");
-    }
-    if (
-      authorLinks[0].textContent.trim() !== "Marco Buttu" ||
-      authorLinks[1].textContent.trim() !== "Arianna Macciantelli"
-    ) {
-      throw new Error("The full author names are incorrect.");
-    }
-    if (!authorCredit.textContent.trim().startsWith("Autori:")) {
-      throw new Error("The plural author label is missing.");
-    }
-    const authorText = authorCredit.textContent.replace(/\s+/g, " ").trim();
-    if (authorText !== "Autori: Marco Buttu e Arianna Macciantelli") {
-      throw new Error("The authors are not displayed on the requested line.");
+    const footer = document.querySelector(".site-footer");
+    if (footer?.textContent.trim() !== "Se hai idee per migliorare questo sito, contattami." ||
+        footer.querySelector("a").href !== "https://www.instagram.com/marco.buttu/") {
+      throw new Error("The Italian contribution footer or contact link is incorrect.");
     }
     if (document.querySelector(".cover-note")) {
       throw new Error("The important note must appear only in the hidden home.");

@@ -8,8 +8,6 @@
   "cover": {
     "kicker": "یوگا سوتراهای پاتانجلی",
     "chapterCount": "{chapter} · {sutras}",
-    "authorLabel": "نویسندگان:",
-    "authorSeparator": "و",
     "voiceLabel": "برخوانیِ استاد ما،",
     "importantNoteTitle": "نکتهٔ مهم",
     "importantNote": "سوتراها با صدای Guruji Vijay Kumar برخوانی شده‌اند. مسئولیت هرگونه نادرستی یا خطا تنها و تنها بر عهدهٔ من است. از این ابزار با آگاهی لازم به‌عنوان راهنمای مطالعه استفاده کنید. -- Marco Buttu",
@@ -32,7 +30,9 @@
     "languageLabel": "زبان",
     "languageAvailability": "فصل‌های {chapters}",
     "untranslatedNotice": "بخش‌های ترجمه‌نشده به ایتالیایی نمایش داده می‌شوند. ترجمهٔ فصل‌ها بر اساس محتوای موجود در دسترس است.",
-    "moreLanguages": "سایر زبان‌ها"
+    "moreLanguages": "سایر زبان‌ها",
+    "contributePrompt": "اگر ایده‌ای برای بهتر شدن این وب‌سایت دارید، {contact}.",
+    "contactLabel": "با من تماس بگیرید"
   },
   "chapter": {
     "aboutTitle": "دربارهٔ این فصل",

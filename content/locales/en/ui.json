@@ -7,8 +7,6 @@
   "cover": {
     "kicker": "The Yoga Sutras of Patanjali",
     "chapterCount": "{chapter} · {sutras}",
-    "authorLabel": "Authors:",
-    "authorSeparator": "and",
     "voiceLabel": "Chanted by our teacher,",
     "importantNoteTitle": "Important note",
     "importantNote": "The sutras are chanted by Guruji Vijay Kumar. If you find inaccuracies or errors, responsibility is solely and entirely mine. Use this tool as a study guide, with due awareness. -- Marco Buttu",
@@ -31,7 +29,9 @@
     "languageLabel": "Language",
     "languageAvailability": "chapters {chapters}",
     "untranslatedNotice": "This page is currently available in Italian. You can read the chapters in English.",
-    "moreLanguages": "Other languages"
+    "moreLanguages": "Other languages",
+    "contributePrompt": "If you have ideas for improving this site, {contact}.",
+    "contactLabel": "contact me"
   },
   "chapter": {
     "aboutTitle": "About this chapter",

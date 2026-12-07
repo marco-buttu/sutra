@@ -7,8 +7,6 @@
   "cover": {
     "kicker": "Die Yoga Sutras von Patanjali",
     "chapterCount": "{chapter} · {sutras}",
-    "authorLabel": "Autoren:",
-    "authorSeparator": "und",
     "voiceLabel": "Rezitation unseres Lehrers,",
     "importantNoteTitle": "Wichtiger Hinweis",
     "importantNote": "Die Sutras werden von Guruji Vijay Kumar gesungen. Falls du Ungenauigkeiten oder Fehler findest, liegt die Verantwortung allein und ausschließlich bei mir. Nutze dieses Hilfsmittel als Lernhilfe und mit der gebotenen Aufmerksamkeit. -- Marco Buttu",
@@ -31,7 +29,9 @@
     "languageLabel": "Sprache",
     "languageAvailability": "Kapitel {chapters}",
     "untranslatedNotice": "Diese Seite ist derzeit auf Italienisch verfügbar. Die Kapitel kannst du auf Deutsch lesen.",
-    "moreLanguages": "Weitere Sprachen"
+    "moreLanguages": "Weitere Sprachen",
+    "contributePrompt": "Wenn du Ideen zur Verbesserung dieser Website hast, {contact}.",
+    "contactLabel": "kontaktiere mich"
   },
   "chapter": {
     "aboutTitle": "Über dieses Kapitel",

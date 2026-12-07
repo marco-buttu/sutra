@@ -21,6 +21,13 @@ for (const details of [false, true]) for (const embedded of [false, true]) for (
     for (const chapter of [1,2]) {
       if (chapter === 2) { w.location.hash = 'chapter=2'; w.dispatchEvent(new w.HashChangeEvent('hashchange')); }
       const localized = data.locales[locale].chapters.find(c => c.chapterId === `chapter_${chapter}`);
+      const footer=d.querySelector('.site-footer'),ui=data.locales[locale].ui;
+      assert.equal(d.querySelector('#app').lastElementChild,footer);
+      assert.equal(footer.lang,locale);
+      assert.equal(footer.dir,locale==='fa'?'rtl':'ltr');
+      assert.equal(footer.querySelector('p').textContent,ui.navigation.contributePrompt.replace('{contact}',ui.navigation.contactLabel));
+      assert.equal(footer.querySelector('a').textContent,ui.navigation.contactLabel);
+      assert.equal(footer.querySelector('a').href,'https://www.instagram.com/marco.buttu/');
       assert.equal(d.querySelector('.pronunciation-help'), null);
       assert.equal(data.locales[locale].ui.sutra.pronunciationHelpLabel, undefined);
       assert.equal(data.locales[locale].ui.sutra.pronunciationHelp, undefined);

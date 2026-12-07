@@ -7,8 +7,6 @@
   "cover": {
     "kicker": "帕坦伽利《瑜伽经》",
     "chapterCount": "第{chapter}章 · 共{sutras}则经文",
-    "authorLabel": "作者：",
-    "authorSeparator": "和",
     "voiceLabel": "诵唱：我们的老师",
     "importantNoteTitle": "重要说明",
     "importantNote": "经文由 Guruji Vijay Kumar 诵唱。如有疏漏或错误，责任完全由我承担。请将本工具作为学习辅助，审慎使用。 -- Marco Buttu",
@@ -31,7 +29,9 @@
     "languageLabel": "语言",
     "languageAvailability": "第{chapters}章",
     "untranslatedNotice": "尚未翻译的内容以意大利语显示。各章提供的译文以当前可用内容为准。",
-    "moreLanguages": "其他语言"
+    "moreLanguages": "其他语言",
+    "contributePrompt": "如果你有改进这个网站的想法，欢迎{contact}。",
+    "contactLabel": "联系我"
   },
   "chapter": {
     "aboutTitle": "本章简介",

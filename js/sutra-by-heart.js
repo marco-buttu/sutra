@@ -140,14 +140,6 @@
     const voiceLink = `<a href="${escapeHtml(credits.voiceUrl)}" dir="auto" target="_blank" rel="noopener noreferrer">${escapeHtml(credits.voiceName)}</a>`;
     return `
       <div class="cover-credits">
-        <div class="cover-credit cover-credit-authors">
-          <span>${escapeHtml(message("cover.authorLabel"))}</span>
-          <span class="cover-author-list">
-            ${credits.authors.map((author) => `
-              <a href="${escapeHtml(author.url)}" dir="auto" target="_blank" rel="noopener noreferrer">${escapeHtml(author.name)}</a>
-            `).join(`<span class="cover-author-separator">${escapeHtml(message("cover.authorSeparator"))}</span>`)}
-          </span>
-        </div>
         <p class="cover-credit">
           <span>${escapeHtml(message("cover.voiceLabel"))}</span>
           <span dir="auto">${escapeHtml(credits.voiceHonorific)} ${voiceLink}</span>
@@ -157,6 +149,11 @@
           <p>${escapeHtml(message("cover.importantNote")).replace(escapeHtml(credits.voiceName), () => voiceLink)}</p>
         </details>` : ""}
       </div>`;
+  }
+
+  function footerMarkup() {
+    const contactLink = `<a href="${escapeHtml(catalog.credits.contactUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(message("navigation.contactLabel"))}</a>`;
+    return `<footer class="site-footer" lang="${escapeHtml(currentLocale)}" dir="${textDirection(currentLocale)}"><p>${escapeHtml(message("navigation.contributePrompt")).replace("{contact}", () => contactLink)}</p></footer>`;
   }
 
   function coverMarkup({home = false, title, count}) {
@@ -414,7 +411,8 @@
         </section>
 
         ${verificationPanelMarkup()}
-      </main>`;
+      </main>
+      ${footerMarkup()}`;
 
     document.querySelectorAll("[data-chapter-link]").forEach((button) => {
       button.addEventListener("click", () => {
@@ -564,7 +562,8 @@
           chapter.closingAudio,
           chapter
         )}
-      </main>`;
+      </main>
+      ${footerMarkup()}`;
 
     document.querySelector("#home-button").addEventListener("click", () => {
       window.location.hash = "";

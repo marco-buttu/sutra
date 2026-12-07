@@ -29,7 +29,7 @@
     "credits": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["authors", "voiceHonorific", "voiceName", "voiceUrl"],
+      "required": ["authors", "voiceHonorific", "voiceName", "voiceUrl", "contactUrl"],
       "properties": {
         "authors": {
           "type": "array",
@@ -46,7 +46,8 @@
         },
         "voiceHonorific": {"type": "string", "minLength": 1},
         "voiceName": {"type": "string", "minLength": 1},
-        "voiceUrl": {"type": "string", "format": "uri"}
+        "voiceUrl": {"type": "string", "format": "uri"},
+        "contactUrl": {"type": "string", "format": "uri"}
       }
     },
     "features": {

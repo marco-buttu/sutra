@@ -368,21 +368,6 @@ html[lang="fa"] .cover .language-switcher {
   line-height: 1.45;
 }
 
-.cover-credit-authors {
-  display: block;
-}
-
-.cover-author-list {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0 0.35em;
-}
-
-.cover-author-list a {
-  white-space: nowrap;
-}
-
 .cover-credit a,
 .cover-note a {
   color: var(--gold);
@@ -470,6 +455,30 @@ html[lang="fa"] .cover .language-switcher {
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+
+.site-footer {
+  padding: 22px 8% 30px;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 13px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.site-footer a {
+  color: var(--deep-blue);
+  text-underline-offset: 3px;
+}
+
+.site-footer a:focus-visible {
+  outline: 2px solid var(--gold-dark);
+  outline-offset: 3px;
 }
 
 .home-document,

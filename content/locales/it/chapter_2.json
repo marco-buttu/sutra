@@ -36,7 +36,7 @@
         }
       ],
       "meaning": "La disciplina, lo studio di sé e l'abbandono al Signore costituiscono lo yoga dell'azione.",
-      "explanation": "Il kriyā yoga riunisce disciplina, studio e dedizione in una pratica adatta a trasformare la vita quotidiana. Questi tre elementi agiscono su comportamento, comprensione e orientamento profondo, evitando che lo yoga rimanga soltanto teorico.",
+      "explanation": "Il kriyā yoga prepara la mente attraverso disciplina, studio e dedizione a Īśvara. Svādhyāya comprende lo studio dei testi sulla liberazione e la recitazione di formule sacre, fra cui Oṃ. La dedizione orienta le azioni verso Īśvara e coltiva la rinuncia all'attaccamento ai loro frutti.",
       "hintPronunciations": [
         "ta-paḥ",
         "svaa-dʰiaa-ia",
@@ -73,7 +73,7 @@
         }
       ],
       "meaning": "Esso serve a coltivare il samādhi e ad attenuare le afflizioni.",
-      "explanation": "Lo scopo del kriyā yoga è duplice: preparare il samādhi e indebolire le afflizioni. Non promette di eliminarle immediatamente, ma riduce il loro potere così che la mente possa diventare più stabile e trasparente.",
+      "explanation": "Queste pratiche coltivano il samādhi e riducono la forza delle afflizioni, rendendo la mente più adatta al raccoglimento. L'attenuazione prepara il lavoro del discernimento, attraverso il quale le afflizioni perdono infine la capacità di produrre nuovi effetti.",
       "hintPronunciations": [
         "sa-maa-dʰi",
         "bʰaa-va-naar-tʰaḥ",
@@ -117,7 +117,7 @@
         }
       ],
       "meaning": "Le cinque afflizioni sono ignoranza, senso dell'io, attaccamento, avversione e attaccamento alla vita.",
-      "explanation": "Le cinque kleśa descrivono le radici fondamentali della sofferenza mentale. L'ignoranza sostiene le altre: da una visione confusa nascono identificazione, attrazione, repulsione e paura di perdere la continuità dell'esistenza.",
+      "explanation": "Le cinque afflizioni sono modi di conoscere e reagire che sostengono la sofferenza: ignoranza, identificazione dell'io, attaccamento, avversione e attaccamento alla vita. Agiscono anche come radici delle azioni e delle loro conseguenze karmiche. Il percorso successivo ne chiarisce l'origine e il superamento.",
       "hintPronunciations": [
         "a-vi-diaa",
         "a-smi-taa",
@@ -163,7 +163,7 @@
         }
       ],
       "meaning": "L'ignoranza è il terreno delle altre afflizioni, dormienti, attenuate, intermittenti o pienamente attive.",
-      "explanation": "Le afflizioni non sono sempre manifestamente attive. Possono restare latenti, essere attenuate dalla pratica, comparire in modo intermittente o dominare la mente; riconoscerne lo stato permette di comprenderne meglio l'azione.",
+      "explanation": "L'ignoranza alimenta le altre afflizioni, che possono essere dormienti, attenuate, temporaneamente interrotte oppure pienamente attive. Un'afflizione può restare nascosta perché manca lo stimolo che la risveglia o perché un'altra occupa la mente. La sua assenza momentanea lascia quindi aperta la possibilità che ricompaia.",
       "hintPronunciations": [
         "a-vi-diaa",
         "kṣe-tram",
@@ -221,7 +221,7 @@
         }
       ],
       "meaning": "L'ignoranza scambia l'impermanente per permanente, l'impuro per puro, il dolore per piacere e il non-Sé per il Sé.",
-      "explanation": "Avidyā non è semplice mancanza di informazioni, ma un modo capovolto di vedere. Attribuisce stabilità, purezza, felicità e identità a ciò che non le possiede in modo permanente, generando aspettative inevitabilmente fragili.",
+      "explanation": "Avidyā è una conoscenza capovolta: attribuisce permanenza, purezza, felicità e natura di Sé a ciò che è mutevole, impuro, doloroso e privo di quella natura. Questa confusione comprende l'identificazione con corpo e mente. Il discernimento corregge tali attribuzioni, da cui dipendono le altre afflizioni.",
       "hintPronunciations": [
         "a-ni-tia",
         "a-sciu-ci",
@@ -266,7 +266,7 @@
         }
       ],
       "meaning": "Il senso dell'io è l'apparente identità tra il veggente e il potere della visione.",
-      "explanation": "Asmitā sorge quando la pura facoltà di vedere viene confusa con lo strumento mentale attraverso cui avviene la conoscenza. Il pensiero 'io sono questo' attribuisce al veggente proprietà che appartengono invece alla mente e alla natura.",
+      "explanation": "Asmitā è la confusione fra la coscienza che osserva e la mente attraverso cui avviene la conoscenza. Le qualità e le attività della mente vengono così assunte come identità del soggetto. Il discernimento rende chiara la differenza fra chi conosce e lo strumento del conoscere.",
       "hintPronunciations": [
         "dṛg",
         "dar-scia-na",
@@ -295,7 +295,7 @@
         }
       ],
       "meaning": "L'attaccamento segue l'esperienza del piacere.",
-      "explanation": "Rāga è la tendenza a trattenere o ripetere ciò che ha prodotto piacere. Non coincide con il piacere stesso: è l'impronta che lo trasforma in desiderio e rende la serenità dipendente dal suo ritorno.",
+      "explanation": "L'esperienza del piacere lascia una traccia che può trasformarsi in sete di ripeterlo. Rāga è questo attaccamento al piacere o ai mezzi per ottenerlo. La pratica ne riconosce la spinta e ne riduce il potere di dirigere continuamente l'attenzione e l'azione.",
       "hintPronunciations": [
         "su-kʰa",
         "a-nu-scia-yii",
@@ -321,7 +321,7 @@
         }
       ],
       "meaning": "L'avversione segue l'esperienza del dolore.",
-      "explanation": "Dveṣa è la tendenza a respingere ciò che è stato associato al dolore. Anche quando protegge da un pericolo reale, può fissarsi come reazione automatica e impedire di vedere la situazione presente per ciò che è.",
+      "explanation": "L'esperienza del dolore può lasciare una traccia da cui sorgono ostilità e repulsione verso ciò che lo ha provocato. Dveṣa mantiene attiva questa opposizione anche attraverso il ricordo. Il lavoro sulle afflizioni mira a indebolire la presa di tale reazione sulla mente.",
       "hintPronunciations": [
         "duḥ-kʰa",
         "a-nu-scia-yii",
@@ -359,7 +359,7 @@
         }
       ],
       "meaning": "L'attaccamento alla vita procede per impulso proprio ed è radicato anche nel sapiente.",
-      "explanation": "Abhiniveśa è il profondo impulso a conservare la propria continuità e a evitare la dissoluzione. La sua presenza anche nel sapiente mostra che non è soltanto un pensiero cosciente, ma una tendenza radicata negli strati più profondi della vita.",
+      "explanation": "Abhiniveśa è la spinta profondamente radicata a continuare a esistere, accompagnata dal timore della morte. Opera spontaneamente anche in chi possiede conoscenza. Il sutra mostra quanto questa afflizione sia tenace: comprenderla intellettualmente lascia ancora da compiere il lavoro necessario a superarla.",
       "hintPronunciations": [
         "sva",
         "ra-sa",
@@ -394,7 +394,7 @@
         }
       ],
       "meaning": "Le afflizioni sottili si eliminano riassorbendole nella loro causa.",
-      "explanation": "Quando le afflizioni sono ridotte allo stato sottile, non basta contrastarne le manifestazioni esteriori. Devono essere ricondotte alla loro origine, fino a dissolvere il processo di identificazione che permette loro di germogliare.",
+      "explanation": "Le afflizioni sottili vengono eliminate attraverso il pratiprasava, il riassorbimento nella causa. Nel commento, ciò avviene quando la mente ha concluso il proprio compito e si riassorbe nella sua origine. Si tratta dell'esito finale del percorso, distinto dal lavoro meditativo sulle manifestazioni attive descritto subito dopo.",
       "hintPronunciations": [
         "te",
         "pra-ti-pra-sa-va",
@@ -425,7 +425,7 @@
         }
       ],
       "meaning": "Le loro manifestazioni attive si eliminano con la meditazione.",
-      "explanation": "Le manifestazioni attive delle afflizioni diventano oggetto di meditazione. Osservate senza alimentarle né reprimerle, perdono gradualmente la capacità di trasformarsi in pensieri e azioni automatiche.",
+      "explanation": "Le manifestazioni attive delle afflizioni vanno eliminate attraverso la meditazione. Dopo che il kriyā yoga le ha attenuate, il raccoglimento sostenuto dal discernimento le rende sempre più sottili e prive di forza generativa. Il testo indica così un processo di trasformazione profonda delle loro cause e dei loro effetti.",
       "hintPronunciations": [
         "dʰiaa-na",
         "he-iaaḥ",
@@ -472,7 +472,7 @@
         }
       ],
       "meaning": "Il deposito karmico, radicato nelle afflizioni, si sperimenta nelle nascite presenti o future.",
-      "explanation": "Le azioni motivate dalle afflizioni lasciano un deposito karmico, cioè potenzialità destinate a maturare. Il sutra collega quindi intenzioni, azioni ed esperienze future all'interno di una continuità che può estendersi oltre la vita presente.",
+      "explanation": "Le azioni radicate nelle afflizioni lasciano potenzialità karmiche, raccolte nel karmāśaya. Nel quadro del testo, queste maturano come esperienze nella vita presente o in nascite future. La pratica interviene sulle afflizioni che alimentano questo deposito e mantengono la continuità del ciclo delle rinascite.",
       "hintPronunciations": [
         "kle-scia",
         "muu-laḥ",
@@ -515,7 +515,7 @@
         }
       ],
       "meaning": "Finché la radice esiste, il suo frutto è nascita, durata della vita ed esperienze.",
-      "explanation": "Finché la radice afflittiva rimane, le potenzialità karmiche producono condizioni di nascita, durata della vita ed esperienze. Il frutto non è separato dalla causa: rende visibili tendenze accumulate in precedenza.",
+      "explanation": "Finché le afflizioni restano come radice, il deposito karmico può maturare in nascita, durata della vita ed esperienze. Il sutra espone il funzionamento del karma entro il ciclo delle rinascite. L'eliminazione della radice interrompe la capacità di quel deposito di produrre nuovi frutti.",
       "hintPronunciations": [
         "sa-ti",
         "muu-le",
@@ -561,7 +561,7 @@
         }
       ],
       "meaning": "I loro frutti sono piacere o dolore, secondo che la causa sia virtuosa o non virtuosa.",
-      "explanation": "La qualità dell'azione determina la tonalità piacevole o dolorosa dei suoi frutti. Patañjali non riduce però la liberazione alla ricerca di esperienze piacevoli, perché anche il piacere rimane instabile e condizionato.",
+      "explanation": "Le conseguenze karmiche assumono un carattere piacevole o doloroso secondo la qualità virtuosa o non virtuosa delle azioni da cui derivano. Il testo collega così condotta e maturazione del karma. Anche i frutti piacevoli appartengono al ciclo dell'esperienza, che il discernimento esaminerà nel sutra successivo.",
       "hintPronunciations": [
         "te",
         "hlaa-da",
@@ -627,7 +627,7 @@
         }
       ],
       "meaning": "Per chi discerne, tutto è dolore a causa del mutamento, del tormento, delle impressioni e del conflitto tra i guṇa.",
-      "explanation": "Chi sviluppa discernimento riconosce l'insoddisfazione presente anche nelle esperienze piacevoli: cambiano, generano timore di perderle e lasciano nuove impressioni. Non è pessimismo, ma comprensione dell'impossibilità di trovare stabilità definitiva in ciò che muta.",
+      "explanation": "Per chi discerne, ogni esperienza condizionata è segnata dalla sofferenza: è soggetta al cambiamento, all'inquietudine, alle impressioni lasciate nella mente e al conflitto fra i guṇa, le qualità della natura. Anche il piacere contiene questa instabilità. La pratica cerca una libertà che superi tale condizionamento.",
       "hintPronunciations": [
         "pa-ri-ṇaa-ma",
         "taa-pa",
@@ -662,7 +662,7 @@
         }
       ],
       "meaning": "Il dolore non ancora venuto deve essere evitato.",
-      "explanation": "La pratica si rivolge al dolore che non si è ancora manifestato. Le conseguenze già maturate devono essere attraversate, mentre le cause del dolore futuro possono essere riconosciute e interrotte prima che producano il loro effetto.",
+      "explanation": "Il dolore futuro è ciò su cui il percorso può intervenire eliminandone le cause. Quello passato è già trascorso; quello presente è già entrato nell'esperienza. L'attenzione della pratica si rivolge quindi alle condizioni che continuerebbero a produrre sofferenza, preparando la spiegazione della loro origine.",
       "hintPronunciations": [
         "he-iaṁ",
         "duḥ-kʰam",
@@ -692,7 +692,7 @@
         }
       ],
       "meaning": "La congiunzione tra il veggente e il visto è la causa del dolore da evitare.",
-      "explanation": "La sofferenza nasce dalla confusione tra il veggente e ciò che viene visto, compresi corpo e mente. Quando la coscienza si identifica con i fenomeni mutevoli, ogni loro cambiamento viene vissuto come una minaccia alla propria natura.",
+      "explanation": "La causa del dolore da evitare è la congiunzione fra il veggente e il visto. Il veggente è il principio cosciente; il visto comprende anche corpo e mente. In questa relazione, i cambiamenti della mente vengono attribuiti alla coscienza, sostenendo l'esperienza della sofferenza e il legame da sciogliere.",
       "hintPronunciations": [
         "draṣ-ṭṛ",
         "dṛsh-ia-ioḥ",
@@ -752,7 +752,7 @@
         }
       ],
       "meaning": "Il visto ha natura di luminosità, attività e inerzia, è composto di elementi e sensi e serve all'esperienza e alla liberazione.",
-      "explanation": "Il 'visto' comprende l'intera natura, dagli elementi agli organi e alla mente, ed è mosso dai tre guṇa. La sua funzione è offrire esperienza e, attraverso la comprensione dell'esperienza, rendere possibile la liberazione del veggente.",
+      "explanation": "Il visto comprende elementi, facoltà sensoriali, facoltà d'azione e mente. È costituito dai tre guṇa: sattva rende possibile la chiarezza, rajas l'attività, tamas la stabilità e l'inerzia. La sua funzione è offrire esperienza al veggente e permettere il discernimento attraverso cui si compie la liberazione.",
       "hintPronunciations": [
         "pra-kaa-scia",
         "kri-iaa",
@@ -798,7 +798,7 @@
         }
       ],
       "meaning": "Gli stadi dei guṇa sono il particolare, il non particolare, il solo contrassegnato e l'immanifesto.",
-      "explanation": "Patañjali ordina le manifestazioni dei guṇa dal particolare percepibile fino alla natura non manifestata. La distinzione mostra che anche i livelli più sottili dell'esperienza appartengono a prakṛti e non al puruṣa.",
+      "explanation": "I guṇa si manifestano a diversi livelli: elementi grossolani, sensi, facoltà d'azione e mente; cause sottili delle sensazioni e senso dell'io; intelletto originario; natura ancora immanifesta. Il commento collega a questi quattro livelli i termini del sutra. Anche l'intelletto più sottile appartiene così alla natura che viene conosciuta.",
       "hintPronunciations": [
         "vi-sce-ṣa",
         "a-vi-sce-ṣa",
@@ -840,7 +840,7 @@
         }
       ],
       "meaning": "Il veggente è pura facoltà del vedere e, benché puro, osserva attraverso i contenuti mentali.",
-      "explanation": "Il veggente è pura capacità di conoscere e non viene modificato dagli oggetti conosciuti. Tuttavia l'esperienza appare attraverso i contenuti della mente, come una luce che rende visibili forme senza diventare quelle forme.",
+      "explanation": "Il veggente, puruṣa, è la capacità cosciente di conoscere. I contenuti che osserva gli sono presentati dalla mente, che cambia con le diverse esperienze. Nel quadro del testo, la coscienza rimane immutata anche quando segue questi cambiamenti e sembra assumere la loro forma.",
       "hintPronunciations": [
         "draṣ-ṭaa",
         "dṛ-sci",
@@ -874,7 +874,7 @@
         }
       ],
       "meaning": "La natura del visto esiste soltanto per lo scopo del veggente.",
-      "explanation": "Il mondo dell'esperienza acquista significato in rapporto al veggente. Serve dapprima all'esperienza e infine al discernimento, attraverso il quale si riconosce la differenza tra coscienza e natura.",
+      "explanation": "La realtà osservabile, che comprende anche la mente, serve al veggente per fare esperienza e giungere alla liberazione. Il suo scopo si compie quando diventa chiara la distinzione fra ciò che è conosciuto e la coscienza che conosce. Questa finalità appartiene alla concezione della natura esposta nel testo.",
       "hintPronunciations": [
         "tad",
         "ar-tʰa",
@@ -914,7 +914,7 @@
         }
       ],
       "meaning": "Il visto cessa per chi ha compiuto lo scopo, ma non per gli altri, perché è comune a loro.",
-      "explanation": "Per chi ha compiuto il discernimento, il visto non esercita più la funzione che lo legava all'esperienza. Esso non scompare universalmente: continua a presentarsi agli altri esseri che non hanno ancora realizzato quella distinzione.",
+      "explanation": "Per il puruṣa liberato, la natura ha concluso il proprio compito. Continua però a esistere e a offrire esperienza agli altri puruṣa, le coscienze distinte riconosciute da questa dottrina. La liberazione di uno lascia quindi intatta la possibilità di esperienza degli altri.",
       "hintPronunciations": [
         "kṛ-ta",
         "ar-tʰaṁ",
@@ -962,7 +962,7 @@
         }
       ],
       "meaning": "La congiunzione rende possibile conoscere la natura propria dei poteri del posseduto e del possessore.",
-      "explanation": "La congiunzione tra veggente e visto rende possibile conoscere sia i poteri della natura sia la coscienza che ne è testimone. È quindi causa di esperienza e sofferenza, ma anche condizione attraverso cui può maturare il discernimento.",
+      "explanation": "La relazione fra coscienza e natura rende possibile conoscere entrambe: la natura presenta le esperienze, la coscienza ne è il testimone. Attraverso questa relazione può maturare il riconoscimento della loro differenza. Tale riconoscimento conclude il compito che la relazione stessa doveva svolgere.",
       "hintPronunciations": [
         "sva",
         "svaa-mi",
@@ -992,7 +992,7 @@
         }
       ],
       "meaning": "La causa di questa congiunzione è l'ignoranza.",
-      "explanation": "La congiunzione diventa vincolante a causa di avidyā. Finché la differenza tra coscienza e natura non è vista chiaramente, le proprietà della mente vengono attribuite al veggente e l'identificazione continua.",
+      "explanation": "La causa del legame è avidyā, l'ignoranza che confonde la coscienza con ciò che appartiene alla mente e alla natura. Finché questa confusione persiste, i cambiamenti mentali vengono vissuti come proprietà del veggente. Il discernimento della loro differenza rimuove la causa che mantiene il legame.",
       "hintPronunciations": [
         "tas-ia",
         "he-tuḥ",
@@ -1034,7 +1034,7 @@
         }
       ],
       "meaning": "Scomparsa l'ignoranza, cessa la congiunzione: questa è la libertà assoluta del veggente.",
-      "explanation": "Quando l'ignoranza cessa, viene meno l'identificazione che univa il veggente al visto. Kaivalya indica questa indipendenza della coscienza, non la distruzione del mondo né l'isolamento psicologico della persona.",
+      "explanation": "Quando cessa l'ignoranza, viene meno il legame che assoggettava il veggente ai processi della natura. Questa libertà è chiamata kaivalya: la coscienza rimane nella propria natura, indipendente dai guṇa. Il sutra presenta così la conclusione definitiva della causa della sofferenza.",
       "hintPronunciations": [
         "tad",
         "a-bʰaa-vaat",
@@ -1073,7 +1073,7 @@
         }
       ],
       "meaning": "Il mezzo della cessazione è una conoscenza discriminante ininterrotta.",
-      "explanation": "Il mezzo della liberazione è un discernimento stabile che non viene interrotto dalle vecchie identificazioni. Non basta comprendere concettualmente la differenza tra puruṣa e prakṛti: essa deve diventare una visione continua.",
+      "explanation": "Il mezzo per liberarsi è un discernimento continuo fra coscienza e natura. La distinzione deve rimanere chiara anche mentre i contenuti mentali cambiano. Nel commento, questa stabilità matura quando le vecchie abitudini di confondere il veggente con la mente hanno perso la capacità di riprodursi.",
       "hintPronunciations": [
         "vi-ve-ka",
         "kʰiaa-tiḥ",
@@ -1108,7 +1108,7 @@
         }
       ],
       "meaning": "La sua saggezza raggiunge uno stadio finale articolato in sette livelli.",
-      "explanation": "La conoscenza discriminante matura per gradi fino alla propria completezza. Il riferimento ai sette livelli indica un processo progressivo nel quale ciò che deve essere conosciuto, abbandonato e realizzato giunge al suo termine.",
+      "explanation": "Vyāsa distingue quattro compimenti della conoscenza: sofferenza compresa, cause eliminate, cessazione realizzata e mezzo di liberazione perfezionato. Seguono tre compimenti finali: l'intelletto ha concluso il proprio compito, i guṇa ritornano alla loro origine e cessano definitivamente di ripresentarsi. Le sette articolazioni descrivono la completezza della liberazione.",
       "hintPronunciations": [
         "tas-ia",
         "sap-ta-dʰaa",
@@ -1160,7 +1160,7 @@
         }
       ],
       "meaning": "Con la pratica delle membra dello yoga e la distruzione delle impurità, la luce della conoscenza conduce al pieno discernimento.",
-      "explanation": "Le membra dello yoga agiscono come un processo di purificazione. Riducendo gli ostacoli nel comportamento, nel corpo, nel respiro, nei sensi e nella mente, permettono alla luce del discernimento di manifestarsi con crescente chiarezza.",
+      "explanation": "Le membra dello yoga lavorano insieme per indebolire le afflizioni che rendono confusa la conoscenza. Con la pratica, il discernimento diventa progressivamente più chiaro. L'esito indicato è riconoscere pienamente la differenza fra la coscienza e i processi della natura, compresi quelli mentali.",
       "hintPronunciations": [
         "io-ga",
         "aṅ-ga",
@@ -1217,7 +1217,7 @@
         }
       ],
       "meaning": "Le otto membra sono yama, niyama, postura, regolazione del respiro, ritiro dei sensi, concentrazione, meditazione e samādhi.",
-      "explanation": "Le otto membra formano un percorso integrato, non una raccolta di tecniche indipendenti. Le prime cinque preparano e orientano la vita psicofisica; le ultime tre approfondiscono direttamente concentrazione, meditazione e samādhi.",
+      "explanation": "Le otto membra collegano condotta etica, disciplina personale, postura, respiro, sensi e raccoglimento. Le prime cinque preparano le condizioni della pratica; concentrazione, meditazione e samādhi ne approfondiscono il lavoro mentale. Ogni parte contribuisce alla stessa direzione: rendere la mente adatta al discernimento.",
       "hintPronunciations": [
         "ia-ma",
         "ni-ia-ma",
@@ -1261,7 +1261,7 @@
         }
       ],
       "meaning": "Le restrizioni sono non violenza, veridicità, non rubare, continenza e non possessività.",
-      "explanation": "Gli yama regolano il rapporto con gli altri, con i desideri e con il possesso. Non sono semplici divieti sociali: riducono conflitto, menzogna, appropriazione e dispersione, creando una base mentale favorevole allo yoga.",
+      "explanation": "Gli yama guidano la condotta verso non violenza, veridicità, rispetto di ciò che appartiene ad altri e rinuncia al possesso. Comprendono brahmacarya, la continenza sessuale della disciplina ascetica. Questa base etica riduce le azioni e i desideri che alimentano conflitto e attaccamento.",
       "hintPronunciations": [
         "a-hiṁ-saa",
         "sa-tia",
@@ -1306,7 +1306,7 @@
         }
       ],
       "meaning": "Non limitate da nascita, luogo, tempo o circostanza, esse costituiscono il grande voto universale.",
-      "explanation": "Gli yama diventano mahāvrata quando non dipendono da identità, luogo, epoca o convenienza. Il loro valore è universale e non può essere sospeso soltanto perché una circostanza rende più comodo ignorarli.",
+      "explanation": "Gli yama diventano il grande voto quando valgono senza limitazioni di nascita, luogo, tempo o circostanza. Il praticante li assume come orientamento costante della propria condotta. La loro applicazione si estende così a tutti gli esseri e alle diverse condizioni in cui si trova ad agire.",
       "hintPronunciations": [
         "giaa-ti",
         "de-scia",
@@ -1352,7 +1352,7 @@
         }
       ],
       "meaning": "Le osservanze sono purezza, appagamento, disciplina, studio di sé e abbandono al Signore.",
-      "explanation": "I niyama indicano discipline da coltivare attivamente: purezza, appagamento, tapas, studio e dedizione. Insieme trasformano il rapporto con il corpo, le abitudini, la conoscenza e il senso personale dell'agire.",
+      "explanation": "I niyama sono pratiche da coltivare: purezza del corpo e della mente, appagamento, disciplina ascetica, studio e dedizione a Īśvara. Nel commento, lo studio comprende la ripetizione di Oṃ e la lettura degli insegnamenti sulla liberazione. Queste osservanze sostengono il raccoglimento attraverso il corpo, le abitudini e l'orientamento della mente.",
       "hintPronunciations": [
         "sciau-cia",
         "san-to-ṣa",
@@ -1386,7 +1386,7 @@
         }
       ],
       "meaning": "Quando sorgono pensieri nocivi, si coltivi il loro opposto.",
-      "explanation": "Pratipakṣa bhāvana consiste nel coltivare consapevolmente una direzione opposta quando la mente è dominata da pensieri contrari allo yoga. Non significa negare ciò che sorge, ma interrompere il suo nutrimento e rafforzare un'attitudine incompatibile con esso.",
+      "explanation": "Quando sorgono pensieri contrari agli yama e ai niyama, il praticante coltiva una riflessione che li contrasti. Pratipakṣa bhāvana richiama gli impegni assunti e le conseguenze delle azioni nocive. Questa comprensione sostiene la scelta di una condotta coerente con la pratica.",
       "hintPronunciations": [
         "vi-tar-ka",
         "baa-dʰa-ne",
@@ -1477,7 +1477,7 @@
         }
       ],
       "meaning": "Violenza e pensieri simili, compiuti, fatti compiere o approvati, mossi da avidità, ira o illusione e lievi, medi o intensi, producono dolore e ignoranza senza fine: perciò si contempli l'opposto.",
-      "explanation": "La responsabilità etica comprende ciò che facciamo, facciamo compiere o approviamo. Patañjali invita a riconoscere motivazione e intensità dei pensieri nocivi e a contemplarne le conseguenze, così che la comprensione sostenga la scelta dell'opposto.",
+      "explanation": "La responsabilità riguarda il danno compiuto, fatto compiere o approvato, qualunque sia la sua intensità. Avidità, ira e confusione lo alimentano e, secondo il testo, ne prolungano gli effetti in dolore e ignoranza. Contemplare questi esiti è il modo indicato per rafforzare l'orientamento opposto.",
       "hintPronunciations": [
         "vi-tar-kaa",
         "hiṁ-saa-da-iaḥ",
@@ -1531,7 +1531,7 @@
         }
       ],
       "meaning": "Quando la non violenza è saldamente stabilita, in sua presenza cessa l'ostilità.",
-      "explanation": "Quando ahiṁsā è pienamente incarnata, la non ostilità non è più uno sforzo occasionale ma una qualità della presenza. La tradizione descrive questa stabilità come capace di disarmare l'aggressività anche nell'ambiente circostante.",
+      "explanation": "Quando la non violenza è pienamente stabilita, il testo attribuisce al praticante una presenza capace di far cessare l'ostilità. Vyāsa estende questo effetto a tutti gli esseri viventi che gli sono vicini. È uno dei risultati tradizionali associati al compimento degli yama.",
       "hintPronunciations": [
         "a-hiṁ-saa",
         "pra-tiṣ-ṭʰaa-iaaṁ",
@@ -1568,7 +1568,7 @@
         }
       ],
       "meaning": "Quando la veridicità è saldamente stabilita, azione e frutto trovano in essa il loro fondamento.",
-      "explanation": "La veridicità stabilisce coerenza tra percezione, parola e azione. Quando non viene usata per ferire e resta unita alla non violenza, la parola acquista affidabilità e ciò che viene espresso non è separato dai suoi effetti.",
+      "explanation": "Alla piena veridicità il testo associa un'efficacia particolare della parola: ciò che il praticante enuncia si realizza. Vyāsa descrive parole capaci di produrre effettivamente il risultato pronunciato. La perfezione di satya viene così presentata come un conseguimento nel quale parola, azione e frutto corrispondono.",
       "hintPronunciations": [
         "sa-tia",
         "pra-tiṣ-ṭʰaa-iaaṁ",
@@ -1604,7 +1604,7 @@
         }
       ],
       "meaning": "Quando il non rubare è saldamente stabilito, tutti i tesori si presentano.",
-      "explanation": "Asteya libera dalla spinta ad appropriarsi di ciò che appartiene ad altri, inclusi tempo, merito e opportunità. Venendo meno il senso di mancanza che alimenta il furto, ciò che ha reale valore può presentarsi senza essere inseguito o sottratto.",
+      "explanation": "Al pieno compimento di asteya, il non rubare, il testo associa il presentarsi spontaneo di tutti i tesori. Vyāsa parla di gioielli che giungono da ogni direzione. Questa abbondanza è descritta come un risultato della rinuncia ad appropriarsi di ciò che appartiene ad altri.",
       "hintPronunciations": [
         "a-ste-ia",
         "pra-tiṣ-ṭʰaa-iaaṁ",
@@ -1636,7 +1636,7 @@
         }
       ],
       "meaning": "Quando la continenza è saldamente stabilita, si acquisisce vigore.",
-      "explanation": "Brahmacarya raccoglie e orienta l'energia invece di disperderla nella ricerca compulsiva del piacere. La continenza, intesa secondo la condizione del praticante, sostiene vigore, attenzione e stabilità della pratica.",
+      "explanation": "Nel contesto ascetico, brahmacarya è la continenza sessuale, saldamente mantenuta come parte della disciplina. Patañjali le attribuisce l'acquisizione di vigore. Vyāsa collega questo vigore allo sviluppo delle qualità del praticante e, quando questi è maturo, alla capacità di trasmettere la conoscenza ai discepoli.",
       "hintPronunciations": [
         "brah-ma-ciar-ia",
         "pra-tiṣ-ṭʰaa-iaaṁ",
@@ -1671,7 +1671,7 @@
         }
       ],
       "meaning": "Con la stabilità nella non possessività nasce la conoscenza del come e del perché delle nascite.",
-      "explanation": "Aparigraha riduce l'accumulo e il legame identitario con ciò che si possiede. Quando la mente non è occupata a ottenere e difendere beni, diventa più capace di riconoscere le cause e la continuità della propria esistenza.",
+      "explanation": "Quando la rinuncia al possesso diventa stabile, nasce la conoscenza delle proprie nascite. Vyāsa la estende alle esistenze passate, presenti e future e al modo in cui si svolgono. Il sutra presenta questo risultato entro la dottrina della rinascita, come effetto della piena maturazione di aparigraha.",
       "hintPronunciations": [
         "a-pa-ri-gra-ha",
         "stʰair-ie",
@@ -1707,7 +1707,7 @@
         }
       ],
       "meaning": "Dalla purezza sorgono distacco dal proprio corpo e non attaccamento al contatto con quello altrui.",
-      "explanation": "Śauca modifica il rapporto con il corpo: la cura non si trasforma più in identificazione o idealizzazione. Il linguaggio tradizionale del distacco dal corpo non invita al disprezzo, ma a vedere con lucidità la sua natura composta e impermanente.",
+      "explanation": "La purificazione porta l'asceta a osservare le impurità e i limiti del corpo, suscitando repulsione per il proprio corpo e rifiuto del contatto con quelli altrui. È il linguaggio della rinuncia ascetica: il corpo perde il fascino che alimenta desiderio e attaccamento.",
       "hintPronunciations": [
         "sciau-ciaat",
         "svaaṅ-ga",
@@ -1763,7 +1763,7 @@
         }
       ],
       "meaning": "Ne derivano purezza della mente, serenità, concentrazione, dominio dei sensi e idoneità alla visione del Sé.",
-      "explanation": "La purezza interiore rende la mente più chiara, serena e unidirezionale. Con la diminuzione delle contaminazioni, i sensi diventano governabili e la mente acquista l'idoneità necessaria per la conoscenza del Sé.",
+      "explanation": "La purezza interiore avvia una successione precisa: chiarezza della mente, serenità, concentrazione e dominio dei sensi. La facoltà conoscitiva diventa così adatta alla visione del principio cosciente, il puruṣa. La purificazione prepara questa conoscenza liberatrice attraverso la trasformazione del modo di percepire e concentrarsi.",
       "hintPronunciations": [
         "satt-va",
         "sciud-dʰi",
@@ -1800,7 +1800,7 @@
         }
       ],
       "meaning": "Dall'appagamento si ottiene una felicità insuperabile.",
-      "explanation": "Santoṣa è la capacità di non fondare la felicità sulla continua acquisizione di condizioni nuove. Non implica passività: permette di agire senza che l'insoddisfazione permanente sottragga energia e pace alla pratica.",
+      "explanation": "L'appagamento indebolisce la sete di nuove soddisfazioni e permette una felicità che il testo definisce insuperabile. Vyāsa la collega all'estinzione del desiderio, considerandola superiore anche ai piaceri celesti. La quiete nasce dal venir meno della continua richiesta di appagamento.",
       "hintPronunciations": [
         "san-to-ṣaat",
         "a-nut-ta-maḥ",
@@ -1839,7 +1839,7 @@
         }
       ],
       "meaning": "Mediante la disciplina e la distruzione delle impurità si perfezionano il corpo e i sensi.",
-      "explanation": "Tapas è il calore trasformativo di una disciplina accettata consapevolmente. Attraverso costanza e sobrietà, le impurità diminuiscono e corpo e sensi diventano strumenti più efficienti, non fini da esibire.",
+      "explanation": "La disciplina ascetica consuma le impurità e conduce alla perfezione del corpo e dei sensi. Vyāsa include fra questi risultati capacità straordinarie, come la percezione a distanza. Il passo attribuisce dunque a tapas trasformazioni e poteri propri della concezione tradizionale dello yoga.",
       "hintPronunciations": [
         "kaa-ia",
         "in-dri-ia",
@@ -1872,7 +1872,7 @@
         }
       ],
       "meaning": "Dallo studio nasce la comunione con la divinità prescelta.",
-      "explanation": "Svādhyāya comprende lo studio dei testi, la recitazione e l'osservazione di sé alla luce dell'insegnamento. Questa pratica orienta la mente verso la forma del divino scelta dal praticante e approfondisce la relazione con essa.",
+      "explanation": "Lo studio dei testi e la recitazione sacra orientano il praticante verso la divinità prescelta e conducono alla comunione con essa. Vyāsa descrive l'apparizione di divinità, saggi ed esseri perfetti, che assistono il praticante. Svādhyāya ha qui una finalità espressamente religiosa e contemplativa.",
       "hintPronunciations": [
         "svaa-dʰiaa-iaat",
         "iṣ-ṭa",
@@ -1903,7 +1903,7 @@
         }
       ],
       "meaning": "Dall'abbandono al Signore viene il compimento del samādhi.",
-      "explanation": "La dedizione a Īśvara riduce l'appropriazione personale dei risultati della pratica. Quando l'io smette di porsi come unico autore e destinatario dell'azione, la concentrazione può compiersi senza essere continuamente interrotta dal controllo.",
+      "explanation": "Affidando a Īśvara tutto il proprio essere, il praticante porta a compimento il samādhi. La dedizione sostiene un raccoglimento nel quale la conoscenza diventa veritiera. Vyāsa attribuisce a questa maturazione la capacità di conoscere anche oltre i limiti ordinari di luogo e tempo.",
       "hintPronunciations": [
         "sa-maa-dʰi",
         "sid-dʰiḥ",
@@ -1930,7 +1930,7 @@
         }
       ],
       "meaning": "La postura è stabile e comoda.",
-      "explanation": "Patañjali definisce āsana con due qualità inseparabili: stabilità e agio. La postura meditativa deve poter essere mantenuta senza collasso né tensione superflua, così che il corpo non distragga la mente.",
+      "explanation": "Āsana indica qui la postura che sostiene la meditazione: deve essere stabile e agevole, così da poter essere mantenuta senza agitazione. Vyāsa elenca diverse posizioni adatte a questo scopo. Stabilità e agio permettono al corpo di sostenere la continuità del raccoglimento.",
       "hintPronunciations": [
         "stʰi-ra",
         "su-kʰam",
@@ -1948,7 +1948,7 @@
         }
       ],
       "meaning": "La postura si compie rilassando lo sforzo e assorbendosi nell'infinito.",
-      "explanation": "La postura si perfeziona quando lo sforzo inutile viene lasciato andare e l'attenzione si apre all'infinito. Non si tratta di inerzia: il sostegno necessario rimane, ma cessa la lotta che irrigidisce corpo e mente.",
+      "explanation": "La postura si perfeziona con il rilassamento dello sforzo e l'assorbimento contemplativo in Ananta. Il nome significa 'infinito'; nella tradizione commentariale indica anche il serpente cosmico che sostiene il mondo. L'attenuazione della tensione e la stabilità della contemplazione rendono ferma la postura.",
       "hintPronunciations": [
         "pra-iat-na",
         "sciai-tʰil-ia",
@@ -1975,7 +1975,7 @@
         }
       ],
       "meaning": "Da ciò non si è più turbati dalle coppie di opposti.",
-      "explanation": "Da una postura realmente stabile nasce una minore vulnerabilità alle coppie di opposti, come caldo e freddo, piacere e disagio. Le condizioni continuano a cambiare, ma non interrompono con la stessa facilità il raccoglimento.",
+      "explanation": "Alla padronanza della postura il testo attribuisce la libertà dal turbamento delle coppie di opposti. Vyāsa menziona caldo e freddo: queste condizioni cessano di sopraffare il praticante e di interromperne il raccoglimento. Il risultato è presentato come segno del pieno compimento di āsana.",
       "hintPronunciations": [
         "ta-taḥ",
         "dvand-va",
@@ -2013,7 +2013,7 @@
         }
       ],
       "meaning": "Stabilita la postura, il prāṇāyāma è la regolazione del movimento di inspirazione ed espirazione.",
-      "explanation": "Quando āsana è stabilita, l'attenzione può rivolgersi al movimento del respiro. Prāṇāyāma interrompe e regola il flusso abituale di inspirazione ed espirazione, collegando in modo consapevole respiro e stato mentale.",
+      "explanation": "Una volta stabilita la postura, segue prāṇāyāma: l'interruzione del movimento abituale di inspirazione ed espirazione. Vyāsa mette in rilievo la sospensione di entrambi i flussi. Il sutra introduce così una disciplina del respiro che prepara la mente alle successive pratiche di concentrazione.",
       "hintPronunciations": [
         "ta-smin",
         "sa-ti",
@@ -2063,7 +2063,7 @@
         }
       ],
       "meaning": "Le modalità esterna, interna e sospesa, regolate per luogo, tempo e numero, diventano lunghe e sottili.",
-      "explanation": "Il respiro può essere osservato e regolato nelle fasi esterna, interna e sospesa. Luogo, durata e numero rendono la pratica misurabile; con il tempo il respiro diventa più lungo e sottile, senza essere forzato.",
+      "explanation": "Vyāsa distingue tre sospensioni: dopo l'espirazione, dopo l'inspirazione e mediante arresto diretto dei due movimenti. Sono definite secondo estensione spaziale, durata e numero. Attraverso la pratica diventano prolungate e sottili: il testo descrive una regolazione precisa delle sospensioni respiratorie.",
       "hintPronunciations": [
         "baah-ia",
         "a-bʰian-ta-ra",
@@ -2104,7 +2104,7 @@
         }
       ],
       "meaning": "Il quarto prāṇāyāma oltrepassa l'ambito dell'esterno e dell'interno.",
-      "explanation": "Il quarto prāṇāyāma non dipende più deliberatamente dalle normali fasi interna ed esterna. Viene descritto come un trascendimento della regolazione precedente, che emerge quando la pratica è maturata.",
+      "explanation": "Il quarto prāṇāyāma oltrepassa gli ambiti esterno e interno descritti prima. Vyāsa lo distingue dall'arresto diretto: deriva dalla padronanza progressiva delle fasi precedenti e dal superamento dei loro ambiti. È una forma avanzata di sospensione del respiro, collocata al termine di questo percorso.",
       "hintPronunciations": [
         "baah-ia",
         "a-bʰian-ta-ra",
@@ -2136,7 +2136,7 @@
         }
       ],
       "meaning": "Da ciò si dissolve il velo che ricopre la luce.",
-      "explanation": "La regolazione del respiro riduce ciò che vela la luminosità della mente. Il sutra collega quindi prāṇāyāma alla conoscenza: il suo risultato essenziale non è una prestazione respiratoria, ma una maggiore chiarezza interiore.",
+      "explanation": "La pratica del prāṇāyāma assottiglia il velo che oscura la luminosità della mente. Vyāsa identifica questo ostacolo con i condizionamenti karmici che impediscono la conoscenza discriminante. La luce indica qui la chiarezza della facoltà conoscitiva, che può manifestarsi quando tali ostacoli si indeboliscono.",
       "hintPronunciations": [
         "ta-taḥ",
         "kṣii-ia-te",
@@ -2167,7 +2167,7 @@
         }
       ],
       "meaning": "E la mente diviene idonea alla concentrazione.",
-      "explanation": "Con il respiro più quieto e il velo mentale assottigliato, la mente diventa adatta a dhāraṇā. Prāṇāyāma svolge così una funzione di passaggio tra la stabilità psicofisica e le pratiche propriamente contemplative.",
+      "explanation": "Il prāṇāyāma rende inoltre la mente idonea a dhāraṇā, il mantenimento dell'attenzione su un punto o un ambito determinato. La disciplina del respiro prepara quindi il passaggio al lavoro propriamente concentrativo. La mente acquista la capacità di restare sul sostegno prescelto.",
       "hintPronunciations": [
         "dʰaa-ra-ṇaa-su",
         "cia",
@@ -2218,7 +2218,7 @@
         }
       ],
       "meaning": "Il ritiro dei sensi avviene quando, separati dai propri oggetti, essi sembrano assumere la natura della mente.",
-      "explanation": "Nel pratyāhāra i sensi cessano di inseguire automaticamente i propri oggetti e seguono la direzione della mente raccolta. Non è perdita della capacità sensoriale, ma libertà dalla risposta obbligata a ogni stimolo.",
+      "explanation": "Nel pratyāhāra i sensi si separano dai propri oggetti e sembrano assumere la condizione della mente. Quando la mente si raccoglie e si acquieta, anche i sensi seguono quella quiete. Vyāsa sottolinea che il loro ritiro dipende da questo movimento unitario, senza richiedere una tecnica distinta per ciascun senso.",
       "hintPronunciations": [
         "sva",
         "vi-ṣa-ia",
@@ -2254,7 +2254,7 @@
         }
       ],
       "meaning": "Da ciò deriva la suprema padronanza dei sensi.",
-      "explanation": "Quando il ritiro dei sensi è stabilito, nasce una padronanza che non richiede repressione continua. Gli oggetti possono essere presenti senza comandare l'attenzione, preparando la mente alle membra interiori dello yoga.",
+      "explanation": "Dal ritiro dei sensi nasce la loro padronanza suprema. Vyāsa la distingue dalle forme di controllo ottenute intervenendo separatamente sui singoli sensi: qui essi si acquietano insieme alla mente. La stabilità interiore governa così l'intero rapporto con gli oggetti sensoriali e prepara le pratiche contemplative successive.",
       "hintPronunciations": [
         "ta-taḥ",
         "pa-ra-maa",
