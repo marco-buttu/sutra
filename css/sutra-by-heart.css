@@ -51,8 +51,7 @@ button {
   display: flex;
   flex-direction: column;
   position: relative;
-  min-height: 610px;
-  padding: 74px 10% 52px;
+  padding: 32px 8% 24px;
   overflow: hidden;
   color: var(--white);
   background:
@@ -87,7 +86,6 @@ button {
   z-index: 1;
   display: flex;
   flex-direction: column;
-  min-height: 484px;
   flex: 1;
 }
 
@@ -99,7 +97,7 @@ button {
   align-items: center;
   gap: 8px 18px;
   margin: auto 0 0;
-  padding-top: 22px;
+  padding-top: 16px;
   color: #dce7ea;
   font-family: var(--sans);
   font-size: 13px;
@@ -229,7 +227,7 @@ button {
 }
 
 .kicker {
-  margin: 92px 0 20px;
+  margin: 0 0 14px;
   color: var(--gold);
   font-family: var(--sans);
   font-size: 13px;
@@ -261,7 +259,7 @@ button {
 }
 
 .home-cover {
-  min-height: 700px;
+  min-height: 460px;
   background-color: #0a1c34;
   background-image:
     linear-gradient(90deg, rgba(10, 28, 52, 0.98) 0%, rgba(10, 28, 52, 0.88) 52%, rgba(10, 28, 52, 0.18) 100%),
@@ -272,11 +270,11 @@ button {
 }
 
 .home-cover::before {
-  top: 32px;
+  top: 20px;
   right: auto;
-  left: 10%;
+  left: 8%;
   display: block;
-  width: 120px;
+  width: 80px;
   height: auto;
   aspect-ratio: 1;
   border: 0;
@@ -287,6 +285,52 @@ button {
 
 .home-cover::after {
   display: none;
+}
+
+.home-cover .kicker {
+  margin-top: 72px;
+}
+
+.home-cover .cover-count {
+  margin-top: 22px;
+}
+
+.chapter-cover {
+  z-index: 2;
+  overflow: visible;
+  padding: 28px 8% 20px;
+  background:
+    radial-gradient(circle at 92% -10%, transparent 98px, rgba(220, 231, 234, 0.22) 98px 99px, transparent 99px 145px, rgba(220, 231, 234, 0.22) 145px 146px, transparent 146px),
+    linear-gradient(90deg, var(--midnight) 0 72%, var(--deep-blue) 72% 100%);
+}
+
+.chapter-cover::before,
+.chapter-cover::after,
+.chapter-cover .cover-rule {
+  display: none;
+}
+
+.chapter-cover .kicker {
+  margin-bottom: 10px;
+  font-size: 12px;
+}
+
+.chapter-cover h1 {
+  margin-bottom: 0;
+  font-size: clamp(32px, 4.4vw, 48px);
+}
+
+.chapter-cover .cover-count {
+  margin-top: 8px;
+}
+
+.chapter-cover .language-switcher {
+  padding-top: 8px;
+}
+
+.chapter-cover .language-options {
+  top: calc(100% + 6px);
+  bottom: auto;
 }
 
 .subtitle {
@@ -1401,13 +1445,11 @@ button {
   }
 
   .cover {
-    min-height: 540px;
-    padding: 46px 26px 34px;
-    background:
-      linear-gradient(90deg, var(--midnight) 0 82%, var(--deep-blue) 82% 100%);
+    padding: 24px 26px 20px;
   }
 
   .home-cover {
+    min-height: 360px;
     background-color: #0a1c34;
     background-image:
       linear-gradient(180deg, rgba(10, 28, 52, 0.46) 0%, rgba(10, 28, 52, 0.74) 100%),
@@ -1421,19 +1463,32 @@ button {
     top: 12px;
     right: auto;
     left: 26px;
-    width: 96px;
+    width: 64px;
   }
 
-  .cover-inner {
-    min-height: 460px;
+  .home-cover .kicker {
+    margin-top: 58px;
+    font-size: 11px;
+  }
+
+  .home-cover .cover-rule {
+    margin-bottom: 16px;
+  }
+
+  .home-cover .cover-credits {
+    margin-top: 12px;
+  }
+
+  .home-cover .cover-count {
+    margin-top: 18px;
+  }
+
+  .chapter-cover h1 {
+    font-size: clamp(28px, 8.2vw, 36px);
   }
 
   .cover-note {
     width: 100%;
-  }
-
-  .kicker {
-    margin-top: 68px;
   }
 
   .home-document,

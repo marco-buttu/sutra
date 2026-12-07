@@ -27,7 +27,7 @@ The editor lists only available chapters. It allows word-gloss edits for partial
 
 ## Links and display
 
-Language navigation sits at the bottom of each cover: English and Italiano, followed by a menu containing Français, Español, 简体中文, فارسی and Deutsch. The menu shows the active secondary language, opens upward, and closes on Escape or an outside click. All seven languages are available on the home as well as both chapters. The Important note is rendered only on the home with `approfondimenti=1`, translated into the selected language, with the same linked voice attribution.
+Language navigation sits at the bottom of each cover: English and Italiano, followed by a menu containing Français, Español, 简体中文, فارسی and Deutsch. The menu shows the active secondary language, opens upward on home and downward beneath the compact chapter header, and closes on Escape or an outside click. All seven languages are available on the home as well as both chapters. The Important note is rendered only on the home with `approfondimenti=1`, translated into the selected language, with the same linked voice attribution.
 
 `?lang=de#chapter=1`, `?lang=zh-CN#chapter=2`, `?lang=fa#chapter=1` select a chapter and language. Language links retain the route and `approfondimenti=1` parameter. The requested language survives chapter navigation. Untranslated routes use Italian and show a bilingual notice. Unknown language codes use the default. Browser-language detection and stored preferences do not override the URL.
 
