@@ -7,8 +7,8 @@
   "sutras": [
     {
       "sutraId": "sutra_2_01",
-      "pronunciation": "ta-paḥ svā-dhyā-ya ī-śva-ra pra-ni-dhā-nā-ni kri-yā yo-gaḥ",
-      "initialPronunciation": "ta-paḥ",
+      "pronunciation": "tapaḥ svaadhyaaya iixvara praṇidhaanaani kriyaa yogaḥ",
+      "initialPronunciation": "tapaḥ",
       "wordMeanings": [
         {
           "term": "tapaḥ",
@@ -36,12 +36,20 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "tapaḥ",
+        "svaadhyaaya",
+        "iixvara",
+        "praṇidhaanaani",
+        "kriyaa",
+        "yogaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_02",
-      "pronunciation": "sa-mā-dhi bhā-va-nār-thaḥ kle-śa ta-nū-ka-ra-ṇār-thaś cha",
-      "initialPronunciation": "sa-mā-dhi",
+      "pronunciation": "samaadhi bhaavanaarthaḥ klexa tanuukaraṇaarthax ja",
+      "initialPronunciation": "samaadhi",
       "wordMeanings": [
         {
           "term": "samādhi",
@@ -65,12 +73,19 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "samaadhi",
+        "bhaavanaarthaḥ",
+        "klexa",
+        "tanuukaraṇaarthax",
+        "ja"
+      ]
     },
     {
       "sutraId": "sutra_2_03",
-      "pronunciation": "a-vid-yā as-mi-tā rā-ga dve-ṣa a-bhi-ni-ve-śāḥ kle-śāḥ",
-      "initialPronunciation": "a-vid-yā",
+      "pronunciation": "avidyaa asmitaa raaga dvesha abhinivexaaḥ klexaaḥ",
+      "initialPronunciation": "avidyaa",
       "wordMeanings": [
         {
           "term": "avidyā",
@@ -98,12 +113,20 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "avidyaa",
+        "asmitaa",
+        "raaga",
+        "dvesha",
+        "abhinivexaaḥ",
+        "klexaaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_04",
-      "pronunciation": "a-vid-yā kṣe-tram ut-ta-re-ṣām pra-sup-ta ta-nu vich-chhin-na u-dā-rā-ṇām",
-      "initialPronunciation": "a-vid-yā",
+      "pronunciation": "avidyaa kshetram uttareshaaṁ prasupta tanu vijqinna udaaraaṇaam",
+      "initialPronunciation": "avidyaa",
       "wordMeanings": [
         {
           "term": "avidyā",
@@ -135,12 +158,21 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "avidyaa",
+        "kshetram",
+        "uttareshaaṁ",
+        "prasupta",
+        "tanu",
+        "vijqinna",
+        "udaaraaṇaam"
+      ]
     },
     {
       "sutraId": "sutra_2_05",
-      "pronunciation": "a-ni-tya a-śu-chi duḥ-kha a-nāt-ma-su ni-tya śu-chi su-kha āt-ma khyā-tir a-vid-yā",
-      "initialPronunciation": "a-ni-tya",
+      "pronunciation": "anitya axuji duḥkha anaatmasu nitya xuji sukha aatma khyaatir avidyaa",
+      "initialPronunciation": "anitya",
       "wordMeanings": [
         {
           "term": "anitya",
@@ -184,11 +216,23 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "anitya",
+        "axuji",
+        "duḥkha",
+        "anaatmasu",
+        "nitya",
+        "xuji",
+        "sukha",
+        "aatma",
+        "khyaatir",
+        "avidyaa"
+      ]
     },
     {
       "sutraId": "sutra_2_06",
-      "pronunciation": "dṛg dar-śa-na śak-tyor e-kāt-ma-tā i-va as-mi-tā",
+      "pronunciation": "dṛg darxana xaktyor ekaatmataa iva asmitaa",
       "initialPronunciation": "dṛg",
       "wordMeanings": [
         {
@@ -217,12 +261,20 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "dṛg",
+        "darxana",
+        "xaktyor",
+        "ekaatmataa",
+        "iva",
+        "asmitaa"
+      ]
     },
     {
       "sutraId": "sutra_2_07",
-      "pronunciation": "su-kha a-nu-śa-yī rā-gaḥ",
-      "initialPronunciation": "su-kha",
+      "pronunciation": "sukha anuxayii raagaḥ",
+      "initialPronunciation": "sukha",
       "wordMeanings": [
         {
           "term": "sukha",
@@ -238,12 +290,17 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "sukha",
+        "anuxayii",
+        "raagaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_08",
-      "pronunciation": "duḥ-kha a-nu-śa-yī dve-ṣaḥ",
-      "initialPronunciation": "duḥ-kha",
+      "pronunciation": "duḥkha anuxayii dveshaḥ",
+      "initialPronunciation": "duḥkha",
       "wordMeanings": [
         {
           "term": "duḥkha",
@@ -259,11 +316,16 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "duḥkha",
+        "anuxayii",
+        "dveshaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_09",
-      "pronunciation": "sva ra-sa vā-hī vi-du-ṣo a-pi ta-thā rū-ḍhaḥ a-bhi-ni-ve-śaḥ",
+      "pronunciation": "sva rasa vaahii vidusho api tathaa ruuḍhaḥ abhinivexaḥ",
       "initialPronunciation": "sva",
       "wordMeanings": [
         {
@@ -292,11 +354,21 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "sva",
+        "rasa",
+        "vaahii",
+        "vidusho",
+        "api",
+        "tathaa",
+        "ruuḍhaḥ",
+        "abhinivexaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_10",
-      "pronunciation": "te pra-ti-pra-sa-va he-yāḥ sūk-ṣmāḥ",
+      "pronunciation": "te pratiprasava heyaaḥ suukshmaaḥ",
       "initialPronunciation": "te",
       "wordMeanings": [
         {
@@ -317,12 +389,18 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "te",
+        "pratiprasava",
+        "heyaaḥ",
+        "suukshmaaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_11",
-      "pronunciation": "dhyā-na he-yāḥ tat vrit-ta-yaḥ",
-      "initialPronunciation": "dhyā-na",
+      "pronunciation": "dhyaana heyaaḥ tat vṛttayaḥ",
+      "initialPronunciation": "dhyaana",
       "wordMeanings": [
         {
           "term": "dhyāna",
@@ -342,12 +420,18 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "dhyaana",
+        "heyaaḥ",
+        "tat",
+        "vṛttayaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_12",
-      "pronunciation": "kle-śa mū-laḥ kar-ma ā-śa-yaḥ dṛṣ-ṭa a-dṛṣ-ṭa jan-ma ve-da-nī-yaḥ",
-      "initialPronunciation": "kle-śa",
+      "pronunciation": "klexa muulaḥ karma aaxayaḥ dṛshṭa adṛshṭa djanma vedaniiyaḥ",
+      "initialPronunciation": "klexa",
       "wordMeanings": [
         {
           "term": "kleśa",
@@ -383,12 +467,22 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "klexa",
+        "muulaḥ",
+        "karma",
+        "aaxayaḥ",
+        "dṛshṭa",
+        "adṛshṭa",
+        "djanma",
+        "vedaniiyaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_13",
-      "pronunciation": "sa-ti mū-le tat vi-pā-kaḥ jā-ti ā-yuḥ bho-gāḥ",
-      "initialPronunciation": "sa-ti",
+      "pronunciation": "sati muule tat vipaakaḥ djaati aayuḥ bhogaaḥ",
+      "initialPronunciation": "sati",
       "wordMeanings": [
         {
           "term": "sati mūle",
@@ -416,11 +510,20 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "sati",
+        "muule",
+        "tat",
+        "vipaakaḥ",
+        "djaati",
+        "aayuḥ",
+        "bhogaaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_14",
-      "pronunciation": "te hlā-da pa-ri-tā-pa pha-lāḥ puṇ-ya a-puṇ-ya he-tut-vāt",
+      "pronunciation": "te hlaada paritaapa phalaaḥ puṇya apuṇya hetutvaat",
       "initialPronunciation": "te",
       "wordMeanings": [
         {
@@ -453,12 +556,21 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "te",
+        "hlaada",
+        "paritaapa",
+        "phalaaḥ",
+        "puṇya",
+        "apuṇya",
+        "hetutvaat"
+      ]
     },
     {
       "sutraId": "sutra_2_15",
-      "pronunciation": "pa-ri-ṇā-ma tā-pa sam-skā-ra duḥ-khaiḥ gu-ṇa vrit-ti vi-ro-dhāch cha duḥ-kham e-va sar-vam vi-ve-ki-naḥ",
-      "initialPronunciation": "pa-ri-ṇā-ma",
+      "pronunciation": "pariṇaama taapa saṁskaara duḥkhaiḥ guṇa vṛtti virodhaaj ja duḥkham eva sarvaṁ vivekinaḥ",
+      "initialPronunciation": "pariṇaama",
       "wordMeanings": [
         {
           "term": "pariṇāma",
@@ -510,12 +622,26 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "pariṇaama",
+        "taapa",
+        "saṁskaara",
+        "duḥkhaiḥ",
+        "guṇa",
+        "vṛtti",
+        "virodhaaj",
+        "ja",
+        "duḥkham",
+        "eva",
+        "sarvaṁ",
+        "vivekinaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_16",
-      "pronunciation": "he-yam duḥ-kham a-nā-ga-tam",
-      "initialPronunciation": "he-yam",
+      "pronunciation": "heyaṁ duḥkham anaagatam",
+      "initialPronunciation": "heyaṁ",
       "wordMeanings": [
         {
           "term": "heyam",
@@ -531,12 +657,17 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "heyaṁ",
+        "duḥkham",
+        "anaagatam"
+      ]
     },
     {
       "sutraId": "sutra_2_17",
-      "pronunciation": "dra-ṣṭri dṛś-ya-yoḥ sam-yo-gaḥ he-ya he-tuḥ",
-      "initialPronunciation": "dra-ṣṭri",
+      "pronunciation": "drashṭṛ dṛxyayoḥ saṁyogaḥ heya hetuḥ",
+      "initialPronunciation": "drashṭṛ",
       "wordMeanings": [
         {
           "term": "draṣṭṛ-dṛśyayoḥ",
@@ -556,12 +687,19 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "drashṭṛ",
+        "dṛxyayoḥ",
+        "saṁyogaḥ",
+        "heya",
+        "hetuḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_18",
-      "pronunciation": "pra-kā-śa kri-yā sthi-ti śī-lam bhū-ta in-dri-ya āt-ma-kam bho-ga a-pa-var-ga ar-tham dṛś-yam",
-      "initialPronunciation": "pra-kā-śa",
+      "pronunciation": "prakaaxa kriyaa sthiti xiilaṁ bhuuta indriya aatmakaṁ bhoga apavarga arthaṁ dṛxyam",
+      "initialPronunciation": "prakaaxa",
       "wordMeanings": [
         {
           "term": "prakāśa",
@@ -609,12 +747,25 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "prakaaxa",
+        "kriyaa",
+        "sthiti",
+        "xiilaṁ",
+        "bhuuta",
+        "indriya",
+        "aatmakaṁ",
+        "bhoga",
+        "apavarga",
+        "arthaṁ",
+        "dṛxyam"
+      ]
     },
     {
       "sutraId": "sutra_2_19",
-      "pronunciation": "vi-śe-ṣa a-vi-śe-ṣa lin-ga mā-tra a-lin-gā-ni gu-ṇa par-vā-ṇi",
-      "initialPronunciation": "vi-śe-ṣa",
+      "pronunciation": "vixesha avixesha lingga maatra alinggaani guṇa parvaaṇi",
+      "initialPronunciation": "vixesha",
       "wordMeanings": [
         {
           "term": "viśeṣa",
@@ -642,12 +793,21 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "vixesha",
+        "avixesha",
+        "lingga",
+        "maatra",
+        "alinggaani",
+        "guṇa",
+        "parvaaṇi"
+      ]
     },
     {
       "sutraId": "sutra_2_20",
-      "pronunciation": "dra-ṣṭā dṛ-śi mā-traḥ śud-dhaḥ a-pi prat-ya-ya a-nu-pa-śyaḥ",
-      "initialPronunciation": "dra-ṣṭā",
+      "pronunciation": "drashṭaa dṛxi maatraḥ xuddhaḥ api pratyaya anupaxyaḥ",
+      "initialPronunciation": "drashṭaa",
       "wordMeanings": [
         {
           "term": "draṣṭā",
@@ -675,11 +835,20 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "drashṭaa",
+        "dṛxi",
+        "maatraḥ",
+        "xuddhaḥ",
+        "api",
+        "pratyaya",
+        "anupaxyaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_21",
-      "pronunciation": "tad ar-tha e-va dṛś-ya-sya āt-mā",
+      "pronunciation": "tad artha eva dṛxyasya aatmaa",
       "initialPronunciation": "tad",
       "wordMeanings": [
         {
@@ -700,12 +869,19 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "tad",
+        "artha",
+        "eva",
+        "dṛxyasya",
+        "aatmaa"
+      ]
     },
     {
       "sutraId": "sutra_2_22",
-      "pronunciation": "kri-ta ar-tham pra-ti na-ṣṭam a-pi a-na-ṣṭam tad an-ya sā-dhā-ra-ṇa-tvāt",
-      "initialPronunciation": "kri-ta",
+      "pronunciation": "kṛta arthaṁ prati nashṭam api anashṭaṁ tad anya saadhaaraṇatvaat",
+      "initialPronunciation": "kṛta",
       "wordMeanings": [
         {
           "term": "kṛtārtham",
@@ -733,11 +909,22 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "kṛta",
+        "arthaṁ",
+        "prati",
+        "nashṭam",
+        "api",
+        "anashṭaṁ",
+        "tad",
+        "anya",
+        "saadhaaraṇatvaat"
+      ]
     },
     {
       "sutraId": "sutra_2_23",
-      "pronunciation": "sva svā-mi śak-tyoḥ sva-rū-pa u-pa-lab-dhi he-tuḥ sam-yo-gaḥ",
+      "pronunciation": "sva svaami xaktyoḥ svaruupa upalabdhi hetuḥ saṁyogaḥ",
       "initialPronunciation": "sva",
       "wordMeanings": [
         {
@@ -770,12 +957,21 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "sva",
+        "svaami",
+        "xaktyoḥ",
+        "svaruupa",
+        "upalabdhi",
+        "hetuḥ",
+        "saṁyogaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_24",
-      "pronunciation": "tas-ya he-tuḥ a-vid-yā",
-      "initialPronunciation": "tas-ya",
+      "pronunciation": "tasya hetuḥ avidyaa",
+      "initialPronunciation": "tasya",
       "wordMeanings": [
         {
           "term": "tasya",
@@ -791,11 +987,16 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "tasya",
+        "hetuḥ",
+        "avidyaa"
+      ]
     },
     {
       "sutraId": "sutra_2_25",
-      "pronunciation": "tad a-bhā-vāt sam-yo-ga a-bhā-vaḥ hā-nam tad dṛ-śeḥ kai-val-yam",
+      "pronunciation": "tad abhaavaat saṁyoga abhaavaḥ haanaṁ tad dṛxeḥ kaivalyam",
       "initialPronunciation": "tad",
       "wordMeanings": [
         {
@@ -828,12 +1029,22 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "tad",
+        "abhaavaat",
+        "saṁyoga",
+        "abhaavaḥ",
+        "haanaṁ",
+        "tad",
+        "dṛxeḥ",
+        "kaivalyam"
+      ]
     },
     {
       "sutraId": "sutra_2_26",
-      "pronunciation": "vi-ve-ka khyā-tiḥ a-vi-pla-vā hā-no-pā-yaḥ",
-      "initialPronunciation": "vi-ve-ka",
+      "pronunciation": "viveka khyaatiḥ aviplavaa haanopaayaḥ",
+      "initialPronunciation": "viveka",
       "wordMeanings": [
         {
           "term": "viveka",
@@ -857,12 +1068,18 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "viveka",
+        "khyaatiḥ",
+        "aviplavaa",
+        "haanopaayaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_27",
-      "pronunciation": "tas-ya sap-ta-dhā prān-ta bhū-miḥ praj-ñā",
-      "initialPronunciation": "tas-ya",
+      "pronunciation": "tasya saptadhaa praanta bhuumiḥ pradjnyaa",
+      "initialPronunciation": "tasya",
       "wordMeanings": [
         {
           "term": "tasya",
@@ -886,12 +1103,19 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "tasya",
+        "saptadhaa",
+        "praanta",
+        "bhuumiḥ",
+        "pradjnyaa"
+      ]
     },
     {
       "sutraId": "sutra_2_28",
-      "pronunciation": "yo-ga an-ga a-nu-ṣṭhā-nāt a-śud-dhi kṣa-ye jñā-na dīp-tiḥ ā vi-ve-ka khyā-teḥ",
-      "initialPronunciation": "yo-ga",
+      "pronunciation": "yoga angga anushṭhaanaat axuddhi kshaye djnyaana diiptiḥ aa viveka khyaateḥ",
+      "initialPronunciation": "yoga",
       "wordMeanings": [
         {
           "term": "yoga",
@@ -931,12 +1155,24 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "yoga",
+        "angga",
+        "anushṭhaanaat",
+        "axuddhi",
+        "kshaye",
+        "djnyaana",
+        "diiptiḥ",
+        "aa",
+        "viveka",
+        "khyaateḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_29",
-      "pronunciation": "ya-ma ni-ya-ma ā-sa-na prā-ṇā-yā-ma prat-yā-hā-ra dhā-ra-ṇā dhyā-na sa-mā-dhi aṣ-ṭān-gā-ni",
-      "initialPronunciation": "ya-ma",
+      "pronunciation": "yama niyama aasana praaṇaayaama pratyaahaara dhaaraṇaa dhyaana samaadhi ashṭaanggaani",
+      "initialPronunciation": "yama",
       "wordMeanings": [
         {
           "term": "yama",
@@ -976,12 +1212,23 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "yama",
+        "niyama",
+        "aasana",
+        "praaṇaayaama",
+        "pratyaahaara",
+        "dhaaraṇaa",
+        "dhyaana",
+        "samaadhi",
+        "ashṭaanggaani"
+      ]
     },
     {
       "sutraId": "sutra_2_30",
-      "pronunciation": "a-him-sā sat-ya a-ste-ya brah-ma-char-ya a-pa-ri-gra-hāḥ ya-māḥ",
-      "initialPronunciation": "a-him-sā",
+      "pronunciation": "ahiṁsaa satya asteya brahmajarya aparigrahaaḥ yamaaḥ",
+      "initialPronunciation": "ahiṁsaa",
       "wordMeanings": [
         {
           "term": "ahiṁsā",
@@ -1009,12 +1256,20 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "ahiṁsaa",
+        "satya",
+        "asteya",
+        "brahmajarya",
+        "aparigrahaaḥ",
+        "yamaaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_31",
-      "pronunciation": "jā-ti de-śa kā-la sa-ma-ya a-na-va-chhin-nāḥ sār-va-bhau-mā ma-hā-vra-tam",
-      "initialPronunciation": "jā-ti",
+      "pronunciation": "djaati dexa kaala samaya anavajqinnaaḥ saarvabhaumaa mahaavratam",
+      "initialPronunciation": "djaati",
       "wordMeanings": [
         {
           "term": "jāti",
@@ -1046,12 +1301,21 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "djaati",
+        "dexa",
+        "kaala",
+        "samaya",
+        "anavajqinnaaḥ",
+        "saarvabhaumaa",
+        "mahaavratam"
+      ]
     },
     {
       "sutraId": "sutra_2_32",
-      "pronunciation": "śau-cha san-to-ṣa ta-paḥ svā-dhyā-ya ī-śva-ra pra-ni-dhā-nā-ni ni-ya-māḥ",
-      "initialPronunciation": "śau-cha",
+      "pronunciation": "xauja santosha tapaḥ svaadhyaaya iixvara praṇidhaanaani niyamaaḥ",
+      "initialPronunciation": "xauja",
       "wordMeanings": [
         {
           "term": "śauca",
@@ -1083,12 +1347,21 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "xauja",
+        "santosha",
+        "tapaḥ",
+        "svaadhyaaya",
+        "iixvara",
+        "praṇidhaanaani",
+        "niyamaaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_33",
-      "pronunciation": "vi-tar-ka bā-dha-ne pra-ti-pak-ṣa bhā-va-nam",
-      "initialPronunciation": "vi-tar-ka",
+      "pronunciation": "vitarka baadhane pratipaksha bhaavanam",
+      "initialPronunciation": "vitarka",
       "wordMeanings": [
         {
           "term": "vitarka",
@@ -1108,12 +1381,18 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "vitarka",
+        "baadhane",
+        "pratipaksha",
+        "bhaavanam"
+      ]
     },
     {
       "sutraId": "sutra_2_34",
-      "pronunciation": "vi-tar-kā him-sā-da-yaḥ kri-ta kā-ri-ta a-nu-mo-di-tā lo-bha kro-dha mo-ha pūr-va-kāḥ mri-du madh-ya a-dhi-mā-trā duḥ-kha aj-ñā-na a-nan-ta pha-lā i-ti pra-ti-pak-ṣa bhā-va-nam",
-      "initialPronunciation": "vi-tar-kā",
+      "pronunciation": "vitarkaa hiṁsaadayaḥ kṛta kaarita anumoditaa lobha krodha moha puurvakaaḥ mṛdu madhya adhimaatraa duḥkha adjnyaana ananta phalaa iti pratipaksha bhaavanam",
+      "initialPronunciation": "vitarkaa",
       "wordMeanings": [
         {
           "term": "vitarkāḥ",
@@ -1193,12 +1472,33 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "vitarkaa",
+        "hiṁsaadayaḥ",
+        "kṛta",
+        "kaarita",
+        "anumoditaa",
+        "lobha",
+        "krodha",
+        "moha",
+        "puurvakaaḥ",
+        "mṛdu",
+        "madhya",
+        "adhimaatraa",
+        "duḥkha",
+        "adjnyaana",
+        "ananta",
+        "phalaa",
+        "iti",
+        "pratipaksha",
+        "bhaavanam"
+      ]
     },
     {
       "sutraId": "sutra_2_35",
-      "pronunciation": "a-him-sā pra-ti-ṣṭhā-yām tat san-ni-dhau vai-ra tyā-gaḥ",
-      "initialPronunciation": "a-him-sā",
+      "pronunciation": "ahiṁsaa pratishṭhaayaaṁ tat sannidhau vaira tyaagaḥ",
+      "initialPronunciation": "ahiṁsaa",
       "wordMeanings": [
         {
           "term": "ahiṁsā",
@@ -1226,12 +1526,20 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "ahiṁsaa",
+        "pratishṭhaayaaṁ",
+        "tat",
+        "sannidhau",
+        "vaira",
+        "tyaagaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_36",
-      "pronunciation": "sat-ya pra-ti-ṣṭhā-yām kri-yā pha-la ā-śra-yat-vam",
-      "initialPronunciation": "sat-ya",
+      "pronunciation": "satya pratishṭhaayaaṁ kriyaa phala aaxrayatvam",
+      "initialPronunciation": "satya",
       "wordMeanings": [
         {
           "term": "satya",
@@ -1255,12 +1563,19 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "satya",
+        "pratishṭhaayaaṁ",
+        "kriyaa",
+        "phala",
+        "aaxrayatvam"
+      ]
     },
     {
       "sutraId": "sutra_2_37",
-      "pronunciation": "a-ste-ya pra-ti-ṣṭhā-yām sar-va rat-na u-pas-thā-nam",
-      "initialPronunciation": "a-ste-ya",
+      "pronunciation": "asteya pratishṭhaayaaṁ sarva ratna upasthaanam",
+      "initialPronunciation": "asteya",
       "wordMeanings": [
         {
           "term": "asteya",
@@ -1284,12 +1599,19 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "asteya",
+        "pratishṭhaayaaṁ",
+        "sarva",
+        "ratna",
+        "upasthaanam"
+      ]
     },
     {
       "sutraId": "sutra_2_38",
-      "pronunciation": "brah-ma-char-ya pra-ti-ṣṭhā-yām vī-rya lā-bhaḥ",
-      "initialPronunciation": "brah-ma-char-ya",
+      "pronunciation": "brahmajarya pratishṭhaayaaṁ viirya laabhaḥ",
+      "initialPronunciation": "brahmajarya",
       "wordMeanings": [
         {
           "term": "brahmacarya",
@@ -1309,12 +1631,18 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "brahmajarya",
+        "pratishṭhaayaaṁ",
+        "viirya",
+        "laabhaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_39",
-      "pronunciation": "a-pa-ri-gra-ha sthai-rye jan-ma ka-than-tā sam-bo-dhaḥ",
-      "initialPronunciation": "a-pa-ri-gra-ha",
+      "pronunciation": "aparigraha sthairye djanma kathantaa saṁbodhaḥ",
+      "initialPronunciation": "aparigraha",
       "wordMeanings": [
         {
           "term": "aparigraha",
@@ -1338,12 +1666,19 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "aparigraha",
+        "sthairye",
+        "djanma",
+        "kathantaa",
+        "saṁbodhaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_40",
-      "pronunciation": "śau-chāt svān-ga ju-gup-sā pa-rair a-sam-sar-gaḥ",
-      "initialPronunciation": "śau-chāt",
+      "pronunciation": "xaujaat svaangga djugupsaa parair asaṁsargaḥ",
+      "initialPronunciation": "xaujaat",
       "wordMeanings": [
         {
           "term": "śaucāt",
@@ -1367,12 +1702,19 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "xaujaat",
+        "svaangga",
+        "djugupsaa",
+        "parair",
+        "asaṁsargaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_41",
-      "pronunciation": "sat-tva śud-dhi sau-ma-na-sya e-kā-grya in-dri-ya ja-ya āt-ma dar-śa-na yog-ya-tvān-i cha",
-      "initialPronunciation": "sat-tva",
+      "pronunciation": "sattva xuddhi saumanasya ekaagrya indriya djaya aatma darxana yogyatvaani ja",
+      "initialPronunciation": "sattva",
       "wordMeanings": [
         {
           "term": "sattva",
@@ -1416,12 +1758,24 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "sattva",
+        "xuddhi",
+        "saumanasya",
+        "ekaagrya",
+        "indriya",
+        "djaya",
+        "aatma",
+        "darxana",
+        "yogyatvaani",
+        "ja"
+      ]
     },
     {
       "sutraId": "sutra_2_42",
-      "pronunciation": "san-to-ṣāt a-nut-ta-maḥ su-kha lā-bhaḥ",
-      "initialPronunciation": "san-to-ṣāt",
+      "pronunciation": "santoshaat anuttamaḥ sukha laabhaḥ",
+      "initialPronunciation": "santoshaat",
       "wordMeanings": [
         {
           "term": "santoṣāt",
@@ -1441,12 +1795,18 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "santoshaat",
+        "anuttamaḥ",
+        "sukha",
+        "laabhaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_43",
-      "pronunciation": "kā-ya in-dri-ya sid-dhiḥ a-śud-dhi kṣa-yāt ta-pa-saḥ",
-      "initialPronunciation": "kā-ya",
+      "pronunciation": "kaaya indriya siddhiḥ axuddhi kshayaat tapasaḥ",
+      "initialPronunciation": "kaaya",
       "wordMeanings": [
         {
           "term": "kāya",
@@ -1474,12 +1834,20 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "kaaya",
+        "indriya",
+        "siddhiḥ",
+        "axuddhi",
+        "kshayaat",
+        "tapasaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_44",
-      "pronunciation": "svā-dhyā-yāt iṣ-ṭa de-va-tā sam-pra-yo-gaḥ",
-      "initialPronunciation": "svā-dhyā-yāt",
+      "pronunciation": "svaadhyaayaat ishṭa devataa samprayogaḥ",
+      "initialPronunciation": "svaadhyaayaat",
       "wordMeanings": [
         {
           "term": "svādhyāyāt",
@@ -1499,12 +1867,18 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "svaadhyaayaat",
+        "ishṭa",
+        "devataa",
+        "samprayogaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_45",
-      "pronunciation": "sa-mā-dhi sid-dhiḥ ī-śva-ra pra-ni-dhā-nāt",
-      "initialPronunciation": "sa-mā-dhi",
+      "pronunciation": "samaadhi siddhiḥ iixvara praṇidhaanaat",
+      "initialPronunciation": "samaadhi",
       "wordMeanings": [
         {
           "term": "samādhi",
@@ -1524,12 +1898,18 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "samaadhi",
+        "siddhiḥ",
+        "iixvara",
+        "praṇidhaanaat"
+      ]
     },
     {
       "sutraId": "sutra_2_46",
-      "pronunciation": "sthi-ra su-kham ā-sa-nam",
-      "initialPronunciation": "sthi-ra",
+      "pronunciation": "sthira sukham aasanam",
+      "initialPronunciation": "sthira",
       "wordMeanings": [
         {
           "term": "sthira",
@@ -1545,12 +1925,17 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "sthira",
+        "sukham",
+        "aasanam"
+      ]
     },
     {
       "sutraId": "sutra_2_47",
-      "pronunciation": "pra-yat-na śai-thil-ya a-nan-ta sa-mā-pat-ti-bhyām",
-      "initialPronunciation": "pra-yat-na",
+      "pronunciation": "prayatna xaithilya ananta samaapattibhyaam",
+      "initialPronunciation": "prayatna",
       "wordMeanings": [
         {
           "term": "prayatna-śaithilya-ananta-samāpattibhyām",
@@ -1558,12 +1943,18 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "prayatna",
+        "xaithilya",
+        "ananta",
+        "samaapattibhyaam"
+      ]
     },
     {
       "sutraId": "sutra_2_48",
-      "pronunciation": "ta-taḥ dvan-dva a-na-bhi-ghā-taḥ",
-      "initialPronunciation": "ta-taḥ",
+      "pronunciation": "tataḥ dvandva anabhighaataḥ",
+      "initialPronunciation": "tataḥ",
       "wordMeanings": [
         {
           "term": "tataḥ",
@@ -1579,12 +1970,17 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "tataḥ",
+        "dvandva",
+        "anabhighaataḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_49",
-      "pronunciation": "tas-min sa-ti śvā-sa pra-śvā-sa-yoḥ ga-ti vich-che-daḥ prā-ṇā-yā-maḥ",
-      "initialPronunciation": "tas-min",
+      "pronunciation": "tasmin sati xvaasa praxvaasayoḥ gati vijqedaḥ praaṇaayaamaḥ",
+      "initialPronunciation": "tasmin",
       "wordMeanings": [
         {
           "term": "tasmin",
@@ -1612,12 +2008,21 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "tasmin",
+        "sati",
+        "xvaasa",
+        "praxvaasayoḥ",
+        "gati",
+        "vijqedaḥ",
+        "praaṇaayaamaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_50",
-      "pronunciation": "bāh-ya a-bhyan-ta-ra stam-bha vrit-tiḥ de-śa kā-la sam-khyā-bhiḥ pa-ri-dṛṣ-ṭaḥ dīr-gha sūk-ṣmaḥ",
-      "initialPronunciation": "bāh-ya",
+      "pronunciation": "baahya abhyantara stambha vṛttiḥ dexa kaala saṁkhyaabhiḥ paridṛshṭaḥ diirgha suukshmaḥ",
+      "initialPronunciation": "baahya",
       "wordMeanings": [
         {
           "term": "bāhya",
@@ -1653,12 +2058,24 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "baahya",
+        "abhyantara",
+        "stambha",
+        "vṛttiḥ",
+        "dexa",
+        "kaala",
+        "saṁkhyaabhiḥ",
+        "paridṛshṭaḥ",
+        "diirgha",
+        "suukshmaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_51",
-      "pronunciation": "bāh-ya a-bhyan-ta-ra vi-sha-ya āk-ṣe-pī cha-tur-thaḥ",
-      "initialPronunciation": "bāh-ya",
+      "pronunciation": "baahya abhyantara vishaya aakshepii jaturthaḥ",
+      "initialPronunciation": "baahya",
       "wordMeanings": [
         {
           "term": "bāhya",
@@ -1682,12 +2099,19 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "baahya",
+        "abhyantara",
+        "vishaya",
+        "aakshepii",
+        "jaturthaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_52",
-      "pronunciation": "ta-taḥ kṣī-ya-te pra-kā-śa ā-va-ra-ṇam",
-      "initialPronunciation": "ta-taḥ",
+      "pronunciation": "tataḥ kshiiyate prakaaxa aavaraṇam",
+      "initialPronunciation": "tataḥ",
       "wordMeanings": [
         {
           "term": "tataḥ",
@@ -1707,12 +2131,18 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "tataḥ",
+        "kshiiyate",
+        "prakaaxa",
+        "aavaraṇam"
+      ]
     },
     {
       "sutraId": "sutra_2_53",
-      "pronunciation": "dhā-ra-ṇā-su cha yog-ya-tā ma-na-saḥ",
-      "initialPronunciation": "dhā-ra-ṇā-su",
+      "pronunciation": "dhaaraṇaasu ja yogyataa manasaḥ",
+      "initialPronunciation": "dhaaraṇaasu",
       "wordMeanings": [
         {
           "term": "dhāraṇāsu",
@@ -1732,11 +2162,17 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "dhaaraṇaasu",
+        "ja",
+        "yogyataa",
+        "manasaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_54",
-      "pronunciation": "sva vi-sha-ya a-sam-pra-yo-ge chit-tas-ya sva-rū-pa a-nu-kā-raḥ i-va in-dri-yā-ṇām prat-yā-hā-raḥ",
+      "pronunciation": "sva vishaya asaṁprayoge jittasya svaruupa anukaaraḥ iva indriyaaṇaaṁ pratyaahaaraḥ",
       "initialPronunciation": "sva",
       "wordMeanings": [
         {
@@ -1777,12 +2213,23 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "sva",
+        "vishaya",
+        "asaṁprayoge",
+        "jittasya",
+        "svaruupa",
+        "anukaaraḥ",
+        "iva",
+        "indriyaaṇaaṁ",
+        "pratyaahaaraḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_55",
-      "pronunciation": "ta-taḥ pa-ra-mā va-śya-tā in-dri-yā-ṇām",
-      "initialPronunciation": "ta-taḥ",
+      "pronunciation": "tataḥ paramaa vaxyataa indriyaaṇaam",
+      "initialPronunciation": "tataḥ",
       "wordMeanings": [
         {
           "term": "tataḥ",
@@ -1802,7 +2249,13 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "tataḥ",
+        "paramaa",
+        "vaxyataa",
+        "indriyaaṇaam"
+      ]
     }
   ],
   "detailsLocale": "it"

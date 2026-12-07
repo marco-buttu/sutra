@@ -116,7 +116,7 @@ class ContentRepository:
             localized_content[locale] = locale_chapters
 
         return {
-            "defaultLocale": catalog["defaultLocale"],
+            "defaultLocale": catalog["sourceLocale"],
             "sourceLocale": catalog["sourceLocale"],
             "locales": catalog["supportedLocales"],
             "content": localized_content,

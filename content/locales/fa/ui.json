@@ -7,10 +7,21 @@
   },
   "cover": {
     "kicker": "یوگا سوتراهای پاتانجلی",
-    "chapterCount": "{chapter} · {sutras}"
+    "chapterCount": "{chapter} · {sutras}",
+    "authorLabel": "نویسندگان:",
+    "authorSeparator": "و",
+    "voiceLabel": "برخوانی:",
+    "importantNoteTitle": "نکتهٔ مهم",
+    "importantNote": "سوتراها با صدای Guruji Vijay Kumar برخوانی شده‌اند. مسئولیت هرگونه نادرستی یا خطا تنها و تنها بر عهدهٔ من است. از این ابزار با آگاهی لازم به‌عنوان راهنمای مطالعه استفاده کنید. -- Marco Buttu",
+    "homeCount": "{chapters} فصل · {sutras} سوترا"
   },
   "home": {
-    "chapterLabel": "فصل {chapter}"
+    "chapterLabel": "فصل {chapter}",
+    "studyTitle": "مطالعه",
+    "studyDescription": "یک فصل را برای خواندن، شنیدن و مطالعهٔ سوتراها انتخاب کنید.",
+    "sutraCount": "{sutras} سوترا",
+    "continuousTitle": "برخوانی پیوسته",
+    "continuousDescription": "یک فصل، همهٔ سوتراها یا بازه‌ای مشخص را انتخاب کنید و به‌ترتیب، یک‌بار یا با تکرار پیوسته بشنوید."
   },
   "navigation": {
     "home": "بازگشت به صفحهٔ اصلی",
@@ -20,7 +31,8 @@
     "chapterPosition": "فصل {chapter} از {total}",
     "languageLabel": "زبان",
     "languageAvailability": "فصل‌های {chapters}",
-    "untranslatedNotice": "این صفحه در حال حاضر به ایتالیایی در دسترس است. می‌توانید فصل‌ها را به فارسی بخوانید."
+    "untranslatedNotice": "بخش‌های ترجمه‌نشده به ایتالیایی نمایش داده می‌شوند. ترجمهٔ فصل‌ها بر اساس محتوای موجود در دسترس است.",
+    "moreLanguages": "سایر زبان‌ها"
   },
   "chapter": {
     "aboutTitle": "دربارهٔ این فصل",
@@ -35,7 +47,9 @@
     "wordsLabel": "واژه‌ها:",
     "meaningLabel": "معنی:",
     "explanationLabel": "توضیح",
-    "playLabel": "شنیدن سوترای {number}"
+    "playLabel": "شنیدن سوترای {number}",
+    "pronunciationHelpLabel": "راهنمای خواندن آوایی",
+    "pronunciationHelp": "این راهنما از حروف لاتین با توضیح فارسی استفاده می‌کند و آوانگاری دقیق نیست. ch نزدیک چ، j نزدیک ج، sh نزدیک ش، y نزدیک ی، و ng و ny به‌ترتیب خیشومیِ نرم‌کامی و کامی‌اند؛ به آن‌ها واکه اضافه نکنید. ṣ، ṭ، ḍ و ṇ با برگشت نوک زبان به عقب ادا می‌شوند؛ t و d دندانی‌اند. a واکهٔ کوتاه میانی [ɐ~ə] است، نه اَ فارسی؛ aa نزدیک آ، i نزدیک ای کوتاه، u نزدیک او کوتاه است؛ ii و uu کشیده‌اند. aa، ii، uu حدود دو برابر واکهٔ کوتاه طول دارند؛ e نزدیک اِ و o نزدیک اُ است، اما هر دو بلند و خالص‌اند؛ ai و au را پیوسته بخوانید. در kh، gh، th، dh، ph، bh، chh، jh، ṭh و ḍh، حرف h نشانهٔ دمیدن هوا پس از همخوان است: این‌ها خ، غ، ث، ذ یا ف نیستند. k، t، p بی‌دمش‌اند؛ g، d، b واک‌دارند و gh، dh، bh هم واک‌دار و هم دمیده‌اند. ṛ یک r هجاساز است، نه ri؛ r با نوک زبان و v نزدیک صدایی میان و و w ادا می‌شود. ṁ (یا ṃ) نشانهٔ خیشومی است و با صدای مجاور سازگار می‌شود؛ ḥ بازدمی سبک است. میان همخوان‌های پیاپی واکه نگذارید؛ همخوان دوتایی را طولانی‌تر ادا کنید. خط تیره بخش‌های درون واژه را جدا می‌کند. برای صداهای بی‌معادل و جزئیات، به صوت رجوع کنید."
   },
   "audio": {
     "seekLabel": "موقعیت پخش صدای سوترای {number}",
@@ -43,9 +57,70 @@
     "play": "پخش",
     "pause": "مکث",
     "openingLabel": "{title}، {chapter}",
-    "closingLabel": "{title}، {chapter}"
+    "closingLabel": "{title}، {chapter}",
+    "seekSequenceLabel": "موقعیت پخش صدای سوترای فعلی"
   },
   "errors": {
-    "singlePlayback": "پخش صدا امکان‌پذیر نیست."
+    "singlePlayback": "پخش صدا امکان‌پذیر نیست.",
+    "sequenceTrack": "پخش سوترای {number} امکان‌پذیر نیست.",
+    "bellCue": "پخش زنگ امکان‌پذیر نیست.",
+    "resume": "ادامهٔ پخش امکان‌پذیر نیست.",
+    "missingContent": "داده‌های برنامه در دسترس نیستند."
+  },
+  "continuous": {
+    "chapterLabel": "فصل",
+    "selectionLabel": "محدودهٔ پخش",
+    "allOption": "همهٔ سوتراها",
+    "rangeOption": "بازهٔ مشخص",
+    "fromLabel": "از سوترای",
+    "toLabel": "تا سوترای",
+    "repeatLabel": "تکرار پیوسته",
+    "bellLabel": "زنگ",
+    "repetitionPauseLabel": "مکث برای تکرار",
+    "pauseNoneOption": "بدون مکث",
+    "pauseBeforeOption": "پیش از سوترا",
+    "pauseAfterOption": "پس از سوترا",
+    "start": "شروع",
+    "pause": "مکث",
+    "resume": "ادامه",
+    "stop": "توقف",
+    "repeatCurrent": "یک‌بار تکرار",
+    "ready": "آمادهٔ پخش.",
+    "bellPlaying": "در حال پخش زنگ…",
+    "bellPaused": "پخش زنگ در حالت مکث است.",
+    "pauseBefore": "مکث برای تکرار، پیش از سوترای {number}.",
+    "pauseAfter": "مکث برای تکرار، پس از سوترای {number}.",
+    "pauseBeforePaused": "مکث پیش از سوترا به حالت تعلیق درآمده است.",
+    "pauseAfterPaused": "مکث پس از سوترا به حالت تعلیق درآمده است.",
+    "completed": "پخش به پایان رسید.",
+    "trackStatus": "{state}: سوترای {number} · {current} از {total}",
+    "playingState": "در حال پخش",
+    "pausedState": "در حالت مکث",
+    "replayingState": "در حال تکرار",
+    "replayPausedState": "تکرار در حالت مکث",
+    "replayStatus": "{state}: سوترای {number}",
+    "noSutras": "سوترایی برای پخش موجود نیست."
+  },
+  "verification": {
+    "title": "خودآزمایی",
+    "selectionLabel": "محدودهٔ خودآزمایی",
+    "allOption": "همهٔ سوتراها",
+    "chapterOption": "یک فصل",
+    "rangeOption": "بازهٔ مشخص",
+    "chapterLabel": "فصل",
+    "fromLabel": "از سوترای",
+    "toLabel": "تا سوترای",
+    "start": "شروع",
+    "next": "سوترای بعدی",
+    "hint": "راهنمایی",
+    "showSolution": "نمایش پاسخ",
+    "ready": "محدوده را انتخاب کنید و «شروع» را بزنید.",
+    "prompt": "سوترای {number} را به یاد بیاورید",
+    "hintLabel": "راهنمایی",
+    "solutionLabel": "پاسخ",
+    "meaningLabel": "معنی:",
+    "playLabel": "پخش پاسخ سوترای {number}",
+    "noSutras": "در این محدوده سوترایی برای خودآزمایی موجود نیست.",
+    "untranslatedMeaning": "معنی کامل این سوترا به ایتالیایی در دسترس است."
   }
 }

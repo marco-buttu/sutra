@@ -7,7 +7,7 @@
   "sutras": [
     {
       "sutraId": "sutra_2_01",
-      "pronunciation": "ta-paḥ svā-dhyā-ya ī-śva-ra pra-ni-dhā-nā-ni kri-yā yo-gaḥ",
+      "pronunciation": "ta-paḥ svâdh-yâ-ya îch-va-ra pra-ṇi-dhâ-nâ-ni kri-yâ yô-gaḥ",
       "initialPronunciation": "ta-paḥ",
       "wordMeanings": [
         {
@@ -36,12 +36,20 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "ta-paḥ",
+        "svâdh-yâ-ya",
+        "îch-va-ra",
+        "pra-ṇi-dhâ-nâ-ni",
+        "kri-yâ",
+        "yô-gaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_02",
-      "pronunciation": "sa-mā-dhi bhā-va-nār-thaḥ kle-śa ta-nū-ka-ra-ṇār-thaś cha",
-      "initialPronunciation": "sa-mā-dhi",
+      "pronunciation": "sa-mâ-dhi bhâ-va-nâr-thaḥ klé-cha ta-noû-ka-ra-ṇâr-thach tcha",
+      "initialPronunciation": "sa-mâ-dhi",
       "wordMeanings": [
         {
           "term": "samādhi",
@@ -65,12 +73,19 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "sa-mâ-dhi",
+        "bhâ-va-nâr-thaḥ",
+        "klé-cha",
+        "ta-noû-ka-ra-ṇâr-thach",
+        "tcha"
+      ]
     },
     {
       "sutraId": "sutra_2_03",
-      "pronunciation": "a-vid-yā as-mi-tā rā-ga dve-ṣa a-bhi-ni-ve-śāḥ kle-śāḥ",
-      "initialPronunciation": "a-vid-yā",
+      "pronunciation": "a-vid-yâ as-mi-tâ râ-ga dvé-ṣa a-bhi-ni-vé-châḥ klé-châḥ",
+      "initialPronunciation": "a-vid-yâ",
       "wordMeanings": [
         {
           "term": "avidyā",
@@ -98,12 +113,20 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "a-vid-yâ",
+        "as-mi-tâ",
+        "râ-ga",
+        "dvé-ṣa",
+        "a-bhi-ni-vé-châḥ",
+        "klé-châḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_04",
-      "pronunciation": "a-vid-yā kṣe-tram ut-ta-re-ṣām pra-sup-ta ta-nu vich-chhin-na u-dā-rā-ṇām",
-      "initialPronunciation": "a-vid-yā",
+      "pronunciation": "a-vid-yâ kṣét-ram out-ta-ré-ṣâṁ pra-ssoup-ta ta-nou vitch-tchhin-na ou-dâ-râ-ṇâm",
+      "initialPronunciation": "a-vid-yâ",
       "wordMeanings": [
         {
           "term": "avidyā",
@@ -135,12 +158,21 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "a-vid-yâ",
+        "kṣét-ram",
+        "out-ta-ré-ṣâṁ",
+        "pra-ssoup-ta",
+        "ta-nou",
+        "vitch-tchhin-na",
+        "ou-dâ-râ-ṇâm"
+      ]
     },
     {
       "sutraId": "sutra_2_05",
-      "pronunciation": "a-ni-tya a-śu-chi duḥ-kha a-nāt-ma-su ni-tya śu-chi su-kha āt-ma khyā-tir a-vid-yā",
-      "initialPronunciation": "a-ni-tya",
+      "pronunciation": "a-nit-ya a-chou-tchi douḥ-kha a-nât-ma-ssou nit-ya chou-tchi sou-kha ât-ma khyâ-tir a-vid-yâ",
+      "initialPronunciation": "a-nit-ya",
       "wordMeanings": [
         {
           "term": "anitya",
@@ -184,11 +216,23 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "a-nit-ya",
+        "a-chou-tchi",
+        "douḥ-kha",
+        "a-nât-ma-ssou",
+        "nit-ya",
+        "chou-tchi",
+        "sou-kha",
+        "ât-ma",
+        "khyâ-tir",
+        "a-vid-yâ"
+      ]
     },
     {
       "sutraId": "sutra_2_06",
-      "pronunciation": "dṛg dar-śa-na śak-tyor e-kāt-ma-tā i-va as-mi-tā",
+      "pronunciation": "dṛg dar-cha-na chakt-yôr é-kât-ma-tâ i-va as-mi-tâ",
       "initialPronunciation": "dṛg",
       "wordMeanings": [
         {
@@ -217,12 +261,20 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "dṛg",
+        "dar-cha-na",
+        "chakt-yôr",
+        "é-kât-ma-tâ",
+        "i-va",
+        "as-mi-tâ"
+      ]
     },
     {
       "sutraId": "sutra_2_07",
-      "pronunciation": "su-kha a-nu-śa-yī rā-gaḥ",
-      "initialPronunciation": "su-kha",
+      "pronunciation": "sou-kha a-nou-cha-yî râ-gaḥ",
+      "initialPronunciation": "sou-kha",
       "wordMeanings": [
         {
           "term": "sukha",
@@ -238,12 +290,17 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "sou-kha",
+        "a-nou-cha-yî",
+        "râ-gaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_08",
-      "pronunciation": "duḥ-kha a-nu-śa-yī dve-ṣaḥ",
-      "initialPronunciation": "duḥ-kha",
+      "pronunciation": "douḥ-kha a-nou-cha-yî dvé-ṣaḥ",
+      "initialPronunciation": "douḥ-kha",
       "wordMeanings": [
         {
           "term": "duḥkha",
@@ -259,11 +316,16 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "douḥ-kha",
+        "a-nou-cha-yî",
+        "dvé-ṣaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_09",
-      "pronunciation": "sva ra-sa vā-hī vi-du-ṣo a-pi ta-thā rū-ḍhaḥ a-bhi-ni-ve-śaḥ",
+      "pronunciation": "sva ra-ssa vâ-hî vi-dou-ṣô a-pi ta-thâ roû-ḍhaḥ a-bhi-ni-vé-chaḥ",
       "initialPronunciation": "sva",
       "wordMeanings": [
         {
@@ -292,12 +354,22 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "sva",
+        "ra-ssa",
+        "vâ-hî",
+        "vi-dou-ṣô",
+        "a-pi",
+        "ta-thâ",
+        "roû-ḍhaḥ",
+        "a-bhi-ni-vé-chaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_10",
-      "pronunciation": "te pra-ti-pra-sa-va he-yāḥ sūk-ṣmāḥ",
-      "initialPronunciation": "te",
+      "pronunciation": "té pra-tip-ra-ssa-va hé-yâḥ soûkṣ-mâḥ",
+      "initialPronunciation": "té",
       "wordMeanings": [
         {
           "term": "te",
@@ -317,12 +389,18 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "té",
+        "pra-tip-ra-ssa-va",
+        "hé-yâḥ",
+        "soûkṣ-mâḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_11",
-      "pronunciation": "dhyā-na he-yāḥ tat vrit-ta-yaḥ",
-      "initialPronunciation": "dhyā-na",
+      "pronunciation": "dhyâ-na hé-yâḥ tat vṛt-ta-yaḥ",
+      "initialPronunciation": "dhyâ-na",
       "wordMeanings": [
         {
           "term": "dhyāna",
@@ -342,12 +420,18 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "dhyâ-na",
+        "hé-yâḥ",
+        "tat",
+        "vṛt-ta-yaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_12",
-      "pronunciation": "kle-śa mū-laḥ kar-ma ā-śa-yaḥ dṛṣ-ṭa a-dṛṣ-ṭa jan-ma ve-da-nī-yaḥ",
-      "initialPronunciation": "kle-śa",
+      "pronunciation": "klé-cha moû-laḥ kar-ma â-cha-yaḥ dṛṣ-ṭa a-dṛṣ-ṭa djan-ma vé-da-nî-yaḥ",
+      "initialPronunciation": "klé-cha",
       "wordMeanings": [
         {
           "term": "kleśa",
@@ -383,11 +467,21 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "klé-cha",
+        "moû-laḥ",
+        "kar-ma",
+        "â-cha-yaḥ",
+        "dṛṣ-ṭa",
+        "a-dṛṣ-ṭa",
+        "djan-ma",
+        "vé-da-nî-yaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_13",
-      "pronunciation": "sa-ti mū-le tat vi-pā-kaḥ jā-ti ā-yuḥ bho-gāḥ",
+      "pronunciation": "sa-ti moû-lé tat vi-pâ-kaḥ djâ-ti â-youḥ bhô-gâḥ",
       "initialPronunciation": "sa-ti",
       "wordMeanings": [
         {
@@ -416,12 +510,21 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "sa-ti",
+        "moû-lé",
+        "tat",
+        "vi-pâ-kaḥ",
+        "djâ-ti",
+        "â-youḥ",
+        "bhô-gâḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_14",
-      "pronunciation": "te hlā-da pa-ri-tā-pa pha-lāḥ puṇ-ya a-puṇ-ya he-tut-vāt",
-      "initialPronunciation": "te",
+      "pronunciation": "té hlâ-da pa-ri-tâ-pa pha-lâḥ pouṇ-ya a-pouṇ-ya hé-tout-vât",
+      "initialPronunciation": "té",
       "wordMeanings": [
         {
           "term": "te",
@@ -453,12 +556,21 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "té",
+        "hlâ-da",
+        "pa-ri-tâ-pa",
+        "pha-lâḥ",
+        "pouṇ-ya",
+        "a-pouṇ-ya",
+        "hé-tout-vât"
+      ]
     },
     {
       "sutraId": "sutra_2_15",
-      "pronunciation": "pa-ri-ṇā-ma tā-pa sam-skā-ra duḥ-khaiḥ gu-ṇa vrit-ti vi-ro-dhāch cha duḥ-kham e-va sar-vam vi-ve-ki-naḥ",
-      "initialPronunciation": "pa-ri-ṇā-ma",
+      "pronunciation": "pa-ri-ṇâ-ma tâ-pa saṁs-kâ-ra douḥ-khaïḥ gou-ṇa vṛt-ti vi-rô-dhâtch tcha douḥ-kham é-va sar-vaṁ vi-vé-ki-naḥ",
+      "initialPronunciation": "pa-ri-ṇâ-ma",
       "wordMeanings": [
         {
           "term": "pariṇāma",
@@ -510,12 +622,26 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "pa-ri-ṇâ-ma",
+        "tâ-pa",
+        "saṁs-kâ-ra",
+        "douḥ-khaïḥ",
+        "gou-ṇa",
+        "vṛt-ti",
+        "vi-rô-dhâtch",
+        "tcha",
+        "douḥ-kham",
+        "é-va",
+        "sar-vaṁ",
+        "vi-vé-ki-naḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_16",
-      "pronunciation": "he-yam duḥ-kham a-nā-ga-tam",
-      "initialPronunciation": "he-yam",
+      "pronunciation": "hé-yaṁ douḥ-kham a-nâ-ga-tam",
+      "initialPronunciation": "hé-yaṁ",
       "wordMeanings": [
         {
           "term": "heyam",
@@ -531,12 +657,17 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "hé-yaṁ",
+        "douḥ-kham",
+        "a-nâ-ga-tam"
+      ]
     },
     {
       "sutraId": "sutra_2_17",
-      "pronunciation": "dra-ṣṭri dṛś-ya-yoḥ sam-yo-gaḥ he-ya he-tuḥ",
-      "initialPronunciation": "dra-ṣṭri",
+      "pronunciation": "draṣ-ṭṛ dṛch-ya-yôḥ saṁ-yô-gaḥ hé-ya hé-touḥ",
+      "initialPronunciation": "draṣ-ṭṛ",
       "wordMeanings": [
         {
           "term": "draṣṭṛ-dṛśyayoḥ",
@@ -556,12 +687,19 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "draṣ-ṭṛ",
+        "dṛch-ya-yôḥ",
+        "saṁ-yô-gaḥ",
+        "hé-ya",
+        "hé-touḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_18",
-      "pronunciation": "pra-kā-śa kri-yā sthi-ti śī-lam bhū-ta in-dri-ya āt-ma-kam bho-ga a-pa-var-ga ar-tham dṛś-yam",
-      "initialPronunciation": "pra-kā-śa",
+      "pronunciation": "pra-kâ-cha kri-yâ sthi-ti chî-laṁ bhoû-ta ind-ri-ya ât-ma-kaṁ bhô-ga a-pa-var-ga ar-thaṁ dṛch-yam",
+      "initialPronunciation": "pra-kâ-cha",
       "wordMeanings": [
         {
           "term": "prakāśa",
@@ -609,12 +747,25 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "pra-kâ-cha",
+        "kri-yâ",
+        "sthi-ti",
+        "chî-laṁ",
+        "bhoû-ta",
+        "ind-ri-ya",
+        "ât-ma-kaṁ",
+        "bhô-ga",
+        "a-pa-var-ga",
+        "ar-thaṁ",
+        "dṛch-yam"
+      ]
     },
     {
       "sutraId": "sutra_2_19",
-      "pronunciation": "vi-śe-ṣa a-vi-śe-ṣa lin-ga mā-tra a-lin-gā-ni gu-ṇa par-vā-ṇi",
-      "initialPronunciation": "vi-śe-ṣa",
+      "pronunciation": "vi-ché-ṣa a-vi-ché-ṣa ling-ga mât-ra a-ling-gâ-ni gou-ṇa par-vâ-ṇi",
+      "initialPronunciation": "vi-ché-ṣa",
       "wordMeanings": [
         {
           "term": "viśeṣa",
@@ -642,12 +793,21 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "vi-ché-ṣa",
+        "a-vi-ché-ṣa",
+        "ling-ga",
+        "mât-ra",
+        "a-ling-gâ-ni",
+        "gou-ṇa",
+        "par-vâ-ṇi"
+      ]
     },
     {
       "sutraId": "sutra_2_20",
-      "pronunciation": "dra-ṣṭā dṛ-śi mā-traḥ śud-dhaḥ a-pi prat-ya-ya a-nu-pa-śyaḥ",
-      "initialPronunciation": "dra-ṣṭā",
+      "pronunciation": "draṣ-ṭâ dṛ-chi mât-raḥ choud-dhaḥ a-pi prat-ya-ya a-nou-pach-yaḥ",
+      "initialPronunciation": "draṣ-ṭâ",
       "wordMeanings": [
         {
           "term": "draṣṭā",
@@ -675,11 +835,20 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "draṣ-ṭâ",
+        "dṛ-chi",
+        "mât-raḥ",
+        "choud-dhaḥ",
+        "a-pi",
+        "prat-ya-ya",
+        "a-nou-pach-yaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_21",
-      "pronunciation": "tad ar-tha e-va dṛś-ya-sya āt-mā",
+      "pronunciation": "tad ar-tha é-va dṛch-yas-ya ât-mâ",
       "initialPronunciation": "tad",
       "wordMeanings": [
         {
@@ -700,12 +869,19 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "tad",
+        "ar-tha",
+        "é-va",
+        "dṛch-yas-ya",
+        "ât-mâ"
+      ]
     },
     {
       "sutraId": "sutra_2_22",
-      "pronunciation": "kri-ta ar-tham pra-ti na-ṣṭam a-pi a-na-ṣṭam tad an-ya sā-dhā-ra-ṇa-tvāt",
-      "initialPronunciation": "kri-ta",
+      "pronunciation": "kṛ-ta ar-thaṁ pra-ti naṣ-ṭam a-pi a-naṣ-ṭaṁ tad an-ya sâ-dhâ-ra-ṇat-vât",
+      "initialPronunciation": "kṛ-ta",
       "wordMeanings": [
         {
           "term": "kṛtārtham",
@@ -733,11 +909,22 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "kṛ-ta",
+        "ar-thaṁ",
+        "pra-ti",
+        "naṣ-ṭam",
+        "a-pi",
+        "a-naṣ-ṭaṁ",
+        "tad",
+        "an-ya",
+        "sâ-dhâ-ra-ṇat-vât"
+      ]
     },
     {
       "sutraId": "sutra_2_23",
-      "pronunciation": "sva svā-mi śak-tyoḥ sva-rū-pa u-pa-lab-dhi he-tuḥ sam-yo-gaḥ",
+      "pronunciation": "sva svâ-mi chakt-yôḥ sva-roû-pa ou-pa-lab-dhi hé-touḥ saṁ-yô-gaḥ",
       "initialPronunciation": "sva",
       "wordMeanings": [
         {
@@ -770,11 +957,20 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "sva",
+        "svâ-mi",
+        "chakt-yôḥ",
+        "sva-roû-pa",
+        "ou-pa-lab-dhi",
+        "hé-touḥ",
+        "saṁ-yô-gaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_24",
-      "pronunciation": "tas-ya he-tuḥ a-vid-yā",
+      "pronunciation": "tas-ya hé-touḥ a-vid-yâ",
       "initialPronunciation": "tas-ya",
       "wordMeanings": [
         {
@@ -791,11 +987,16 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "tas-ya",
+        "hé-touḥ",
+        "a-vid-yâ"
+      ]
     },
     {
       "sutraId": "sutra_2_25",
-      "pronunciation": "tad a-bhā-vāt sam-yo-ga a-bhā-vaḥ hā-nam tad dṛ-śeḥ kai-val-yam",
+      "pronunciation": "tad a-bhâ-vât saṁ-yô-ga a-bhâ-vaḥ hâ-naṁ tad dṛ-chéḥ kaï-val-yam",
       "initialPronunciation": "tad",
       "wordMeanings": [
         {
@@ -828,12 +1029,22 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "tad",
+        "a-bhâ-vât",
+        "saṁ-yô-ga",
+        "a-bhâ-vaḥ",
+        "hâ-naṁ",
+        "tad",
+        "dṛ-chéḥ",
+        "kaï-val-yam"
+      ]
     },
     {
       "sutraId": "sutra_2_26",
-      "pronunciation": "vi-ve-ka khyā-tiḥ a-vi-pla-vā hā-no-pā-yaḥ",
-      "initialPronunciation": "vi-ve-ka",
+      "pronunciation": "vi-vé-ka khyâ-tiḥ a-vip-la-vâ hâ-nô-pâ-yaḥ",
+      "initialPronunciation": "vi-vé-ka",
       "wordMeanings": [
         {
           "term": "viveka",
@@ -857,11 +1068,17 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "vi-vé-ka",
+        "khyâ-tiḥ",
+        "a-vip-la-vâ",
+        "hâ-nô-pâ-yaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_27",
-      "pronunciation": "tas-ya sap-ta-dhā prān-ta bhū-miḥ praj-ñā",
+      "pronunciation": "tas-ya sap-ta-dhâ prân-ta bhoû-miḥ pradj-gnâ",
       "initialPronunciation": "tas-ya",
       "wordMeanings": [
         {
@@ -886,12 +1103,19 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "tas-ya",
+        "sap-ta-dhâ",
+        "prân-ta",
+        "bhoû-miḥ",
+        "pradj-gnâ"
+      ]
     },
     {
       "sutraId": "sutra_2_28",
-      "pronunciation": "yo-ga an-ga a-nu-ṣṭhā-nāt a-śud-dhi kṣa-ye jñā-na dīp-tiḥ ā vi-ve-ka khyā-teḥ",
-      "initialPronunciation": "yo-ga",
+      "pronunciation": "yô-ga ang-ga a-nouṣ-ṭhâ-nât a-choud-dhi kṣa-yé djgnâ-na dîp-tiḥ â vi-vé-ka khyâ-téḥ",
+      "initialPronunciation": "yô-ga",
       "wordMeanings": [
         {
           "term": "yoga",
@@ -931,11 +1155,23 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "yô-ga",
+        "ang-ga",
+        "a-nouṣ-ṭhâ-nât",
+        "a-choud-dhi",
+        "kṣa-yé",
+        "djgnâ-na",
+        "dîp-tiḥ",
+        "â",
+        "vi-vé-ka",
+        "khyâ-téḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_29",
-      "pronunciation": "ya-ma ni-ya-ma ā-sa-na prā-ṇā-yā-ma prat-yā-hā-ra dhā-ra-ṇā dhyā-na sa-mā-dhi aṣ-ṭān-gā-ni",
+      "pronunciation": "ya-ma ni-ya-ma â-ssa-na prâ-ṇâ-yâ-ma prat-yâ-hâ-ra dhâ-ra-ṇâ dhyâ-na sa-mâ-dhi aṣ-ṭâng-gâ-ni",
       "initialPronunciation": "ya-ma",
       "wordMeanings": [
         {
@@ -976,12 +1212,23 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "ya-ma",
+        "ni-ya-ma",
+        "â-ssa-na",
+        "prâ-ṇâ-yâ-ma",
+        "prat-yâ-hâ-ra",
+        "dhâ-ra-ṇâ",
+        "dhyâ-na",
+        "sa-mâ-dhi",
+        "aṣ-ṭâng-gâ-ni"
+      ]
     },
     {
       "sutraId": "sutra_2_30",
-      "pronunciation": "a-him-sā sat-ya a-ste-ya brah-ma-char-ya a-pa-ri-gra-hāḥ ya-māḥ",
-      "initialPronunciation": "a-him-sā",
+      "pronunciation": "a-hiṁ-sâ sat-ya as-té-ya brah-ma-tchar-ya a-pa-rig-ra-hâḥ ya-mâḥ",
+      "initialPronunciation": "a-hiṁ-sâ",
       "wordMeanings": [
         {
           "term": "ahiṁsā",
@@ -1009,12 +1256,20 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "a-hiṁ-sâ",
+        "sat-ya",
+        "as-té-ya",
+        "brah-ma-tchar-ya",
+        "a-pa-rig-ra-hâḥ",
+        "ya-mâḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_31",
-      "pronunciation": "jā-ti de-śa kā-la sa-ma-ya a-na-va-chhin-nāḥ sār-va-bhau-mā ma-hā-vra-tam",
-      "initialPronunciation": "jā-ti",
+      "pronunciation": "djâ-ti dé-cha kâ-la sa-ma-ya a-na-vatch-tchhin-nâḥ sâr-va-bhaou-mâ ma-hâv-ra-tam",
+      "initialPronunciation": "djâ-ti",
       "wordMeanings": [
         {
           "term": "jāti",
@@ -1046,12 +1301,21 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "djâ-ti",
+        "dé-cha",
+        "kâ-la",
+        "sa-ma-ya",
+        "a-na-vatch-tchhin-nâḥ",
+        "sâr-va-bhaou-mâ",
+        "ma-hâv-ra-tam"
+      ]
     },
     {
       "sutraId": "sutra_2_32",
-      "pronunciation": "śau-cha san-to-ṣa ta-paḥ svā-dhyā-ya ī-śva-ra pra-ni-dhā-nā-ni ni-ya-māḥ",
-      "initialPronunciation": "śau-cha",
+      "pronunciation": "chaou-tcha san-tô-ṣa ta-paḥ svâdh-yâ-ya îch-va-ra pra-ṇi-dhâ-nâ-ni ni-ya-mâḥ",
+      "initialPronunciation": "chaou-tcha",
       "wordMeanings": [
         {
           "term": "śauca",
@@ -1083,11 +1347,20 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "chaou-tcha",
+        "san-tô-ṣa",
+        "ta-paḥ",
+        "svâdh-yâ-ya",
+        "îch-va-ra",
+        "pra-ṇi-dhâ-nâ-ni",
+        "ni-ya-mâḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_33",
-      "pronunciation": "vi-tar-ka bā-dha-ne pra-ti-pak-ṣa bhā-va-nam",
+      "pronunciation": "vi-tar-ka bâ-dha-né pra-ti-pak-ṣa bhâ-va-nam",
       "initialPronunciation": "vi-tar-ka",
       "wordMeanings": [
         {
@@ -1108,12 +1381,18 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "vi-tar-ka",
+        "bâ-dha-né",
+        "pra-ti-pak-ṣa",
+        "bhâ-va-nam"
+      ]
     },
     {
       "sutraId": "sutra_2_34",
-      "pronunciation": "vi-tar-kā him-sā-da-yaḥ kri-ta kā-ri-ta a-nu-mo-di-tā lo-bha kro-dha mo-ha pūr-va-kāḥ mri-du madh-ya a-dhi-mā-trā duḥ-kha aj-ñā-na a-nan-ta pha-lā i-ti pra-ti-pak-ṣa bhā-va-nam",
-      "initialPronunciation": "vi-tar-kā",
+      "pronunciation": "vi-tar-kâ hiṁ-sâ-da-yaḥ kṛ-ta kâ-ri-ta a-nou-mô-di-tâ lô-bha krô-dha mô-ha poûr-va-kâḥ mṛ-dou madh-ya a-dhi-mât-râ douḥ-kha adj-gnâ-na a-nan-ta pha-lâ i-ti pra-ti-pak-ṣa bhâ-va-nam",
+      "initialPronunciation": "vi-tar-kâ",
       "wordMeanings": [
         {
           "term": "vitarkāḥ",
@@ -1193,12 +1472,33 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "vi-tar-kâ",
+        "hiṁ-sâ-da-yaḥ",
+        "kṛ-ta",
+        "kâ-ri-ta",
+        "a-nou-mô-di-tâ",
+        "lô-bha",
+        "krô-dha",
+        "mô-ha",
+        "poûr-va-kâḥ",
+        "mṛ-dou",
+        "madh-ya",
+        "a-dhi-mât-râ",
+        "douḥ-kha",
+        "adj-gnâ-na",
+        "a-nan-ta",
+        "pha-lâ",
+        "i-ti",
+        "pra-ti-pak-ṣa",
+        "bhâ-va-nam"
+      ]
     },
     {
       "sutraId": "sutra_2_35",
-      "pronunciation": "a-him-sā pra-ti-ṣṭhā-yām tat san-ni-dhau vai-ra tyā-gaḥ",
-      "initialPronunciation": "a-him-sā",
+      "pronunciation": "a-hiṁ-sâ pra-tiṣ-ṭhâ-yâṁ tat san-ni-dhaou vaï-ra tyâ-gaḥ",
+      "initialPronunciation": "a-hiṁ-sâ",
       "wordMeanings": [
         {
           "term": "ahiṁsā",
@@ -1226,11 +1526,19 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "a-hiṁ-sâ",
+        "pra-tiṣ-ṭhâ-yâṁ",
+        "tat",
+        "san-ni-dhaou",
+        "vaï-ra",
+        "tyâ-gaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_36",
-      "pronunciation": "sat-ya pra-ti-ṣṭhā-yām kri-yā pha-la ā-śra-yat-vam",
+      "pronunciation": "sat-ya pra-tiṣ-ṭhâ-yâṁ kri-yâ pha-la âch-ra-yat-vam",
       "initialPronunciation": "sat-ya",
       "wordMeanings": [
         {
@@ -1255,12 +1563,19 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "sat-ya",
+        "pra-tiṣ-ṭhâ-yâṁ",
+        "kri-yâ",
+        "pha-la",
+        "âch-ra-yat-vam"
+      ]
     },
     {
       "sutraId": "sutra_2_37",
-      "pronunciation": "a-ste-ya pra-ti-ṣṭhā-yām sar-va rat-na u-pas-thā-nam",
-      "initialPronunciation": "a-ste-ya",
+      "pronunciation": "as-té-ya pra-tiṣ-ṭhâ-yâṁ sar-va rat-na ou-pas-thâ-nam",
+      "initialPronunciation": "as-té-ya",
       "wordMeanings": [
         {
           "term": "asteya",
@@ -1284,12 +1599,19 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "as-té-ya",
+        "pra-tiṣ-ṭhâ-yâṁ",
+        "sar-va",
+        "rat-na",
+        "ou-pas-thâ-nam"
+      ]
     },
     {
       "sutraId": "sutra_2_38",
-      "pronunciation": "brah-ma-char-ya pra-ti-ṣṭhā-yām vī-rya lā-bhaḥ",
-      "initialPronunciation": "brah-ma-char-ya",
+      "pronunciation": "brah-ma-tchar-ya pra-tiṣ-ṭhâ-yâṁ vîr-ya lâ-bhaḥ",
+      "initialPronunciation": "brah-ma-tchar-ya",
       "wordMeanings": [
         {
           "term": "brahmacarya",
@@ -1309,12 +1631,18 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "brah-ma-tchar-ya",
+        "pra-tiṣ-ṭhâ-yâṁ",
+        "vîr-ya",
+        "lâ-bhaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_39",
-      "pronunciation": "a-pa-ri-gra-ha sthai-rye jan-ma ka-than-tā sam-bo-dhaḥ",
-      "initialPronunciation": "a-pa-ri-gra-ha",
+      "pronunciation": "a-pa-rig-ra-ha sthaïr-yé djan-ma ka-than-tâ saṁ-bô-dhaḥ",
+      "initialPronunciation": "a-pa-rig-ra-ha",
       "wordMeanings": [
         {
           "term": "aparigraha",
@@ -1338,12 +1666,19 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "a-pa-rig-ra-ha",
+        "sthaïr-yé",
+        "djan-ma",
+        "ka-than-tâ",
+        "saṁ-bô-dhaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_40",
-      "pronunciation": "śau-chāt svān-ga ju-gup-sā pa-rair a-sam-sar-gaḥ",
-      "initialPronunciation": "śau-chāt",
+      "pronunciation": "chaou-tchât svâng-ga djou-goup-sâ pa-raïr a-ssaṁ-sar-gaḥ",
+      "initialPronunciation": "chaou-tchât",
       "wordMeanings": [
         {
           "term": "śaucāt",
@@ -1367,12 +1702,19 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "chaou-tchât",
+        "svâng-ga",
+        "djou-goup-sâ",
+        "pa-raïr",
+        "a-ssaṁ-sar-gaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_41",
-      "pronunciation": "sat-tva śud-dhi sau-ma-na-sya e-kā-grya in-dri-ya ja-ya āt-ma dar-śa-na yog-ya-tvān-i cha",
-      "initialPronunciation": "sat-tva",
+      "pronunciation": "satt-va choud-dhi saou-ma-nas-ya é-kâgr-ya ind-ri-ya dja-ya ât-ma dar-cha-na yôg-yat-vâ-ni tcha",
+      "initialPronunciation": "satt-va",
       "wordMeanings": [
         {
           "term": "sattva",
@@ -1416,12 +1758,24 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "satt-va",
+        "choud-dhi",
+        "saou-ma-nas-ya",
+        "é-kâgr-ya",
+        "ind-ri-ya",
+        "dja-ya",
+        "ât-ma",
+        "dar-cha-na",
+        "yôg-yat-vâ-ni",
+        "tcha"
+      ]
     },
     {
       "sutraId": "sutra_2_42",
-      "pronunciation": "san-to-ṣāt a-nut-ta-maḥ su-kha lā-bhaḥ",
-      "initialPronunciation": "san-to-ṣāt",
+      "pronunciation": "san-tô-ṣât a-nout-ta-maḥ sou-kha lâ-bhaḥ",
+      "initialPronunciation": "san-tô-ṣât",
       "wordMeanings": [
         {
           "term": "santoṣāt",
@@ -1441,12 +1795,18 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "san-tô-ṣât",
+        "a-nout-ta-maḥ",
+        "sou-kha",
+        "lâ-bhaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_43",
-      "pronunciation": "kā-ya in-dri-ya sid-dhiḥ a-śud-dhi kṣa-yāt ta-pa-saḥ",
-      "initialPronunciation": "kā-ya",
+      "pronunciation": "kâ-ya ind-ri-ya sid-dhiḥ a-choud-dhi kṣa-yât ta-pa-ssaḥ",
+      "initialPronunciation": "kâ-ya",
       "wordMeanings": [
         {
           "term": "kāya",
@@ -1474,12 +1834,20 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "kâ-ya",
+        "ind-ri-ya",
+        "sid-dhiḥ",
+        "a-choud-dhi",
+        "kṣa-yât",
+        "ta-pa-ssaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_44",
-      "pronunciation": "svā-dhyā-yāt iṣ-ṭa de-va-tā sam-pra-yo-gaḥ",
-      "initialPronunciation": "svā-dhyā-yāt",
+      "pronunciation": "svâdh-yâ-yât iṣ-ṭa dé-va-tâ samp-ra-yô-gaḥ",
+      "initialPronunciation": "svâdh-yâ-yât",
       "wordMeanings": [
         {
           "term": "svādhyāyāt",
@@ -1499,12 +1867,18 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "svâdh-yâ-yât",
+        "iṣ-ṭa",
+        "dé-va-tâ",
+        "samp-ra-yô-gaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_45",
-      "pronunciation": "sa-mā-dhi sid-dhiḥ ī-śva-ra pra-ni-dhā-nāt",
-      "initialPronunciation": "sa-mā-dhi",
+      "pronunciation": "sa-mâ-dhi sid-dhiḥ îch-va-ra pra-ṇi-dhâ-nât",
+      "initialPronunciation": "sa-mâ-dhi",
       "wordMeanings": [
         {
           "term": "samādhi",
@@ -1524,11 +1898,17 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "sa-mâ-dhi",
+        "sid-dhiḥ",
+        "îch-va-ra",
+        "pra-ṇi-dhâ-nât"
+      ]
     },
     {
       "sutraId": "sutra_2_46",
-      "pronunciation": "sthi-ra su-kham ā-sa-nam",
+      "pronunciation": "sthi-ra sou-kham â-ssa-nam",
       "initialPronunciation": "sthi-ra",
       "wordMeanings": [
         {
@@ -1545,11 +1925,16 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "sthi-ra",
+        "sou-kham",
+        "â-ssa-nam"
+      ]
     },
     {
       "sutraId": "sutra_2_47",
-      "pronunciation": "pra-yat-na śai-thil-ya a-nan-ta sa-mā-pat-ti-bhyām",
+      "pronunciation": "pra-yat-na chaï-thil-ya a-nan-ta sa-mâ-pat-tibh-yâm",
       "initialPronunciation": "pra-yat-na",
       "wordMeanings": [
         {
@@ -1558,11 +1943,17 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "pra-yat-na",
+        "chaï-thil-ya",
+        "a-nan-ta",
+        "sa-mâ-pat-tibh-yâm"
+      ]
     },
     {
       "sutraId": "sutra_2_48",
-      "pronunciation": "ta-taḥ dvan-dva a-na-bhi-ghā-taḥ",
+      "pronunciation": "ta-taḥ dvand-va a-na-bhi-ghâ-taḥ",
       "initialPronunciation": "ta-taḥ",
       "wordMeanings": [
         {
@@ -1579,11 +1970,16 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "ta-taḥ",
+        "dvand-va",
+        "a-na-bhi-ghâ-taḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_49",
-      "pronunciation": "tas-min sa-ti śvā-sa pra-śvā-sa-yoḥ ga-ti vich-che-daḥ prā-ṇā-yā-maḥ",
+      "pronunciation": "tas-min sa-ti chvâ-ssa prach-vâ-ssa-yôḥ ga-ti vitch-tchhé-daḥ prâ-ṇâ-yâ-maḥ",
       "initialPronunciation": "tas-min",
       "wordMeanings": [
         {
@@ -1612,12 +2008,21 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "tas-min",
+        "sa-ti",
+        "chvâ-ssa",
+        "prach-vâ-ssa-yôḥ",
+        "ga-ti",
+        "vitch-tchhé-daḥ",
+        "prâ-ṇâ-yâ-maḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_50",
-      "pronunciation": "bāh-ya a-bhyan-ta-ra stam-bha vrit-tiḥ de-śa kā-la sam-khyā-bhiḥ pa-ri-dṛṣ-ṭaḥ dīr-gha sūk-ṣmaḥ",
-      "initialPronunciation": "bāh-ya",
+      "pronunciation": "bâh-ya abh-yan-ta-ra stam-bha vṛt-tiḥ dé-cha kâ-la saṁkh-yâ-bhiḥ pa-ri-dṛṣ-ṭaḥ dîr-gha soûkṣ-maḥ",
+      "initialPronunciation": "bâh-ya",
       "wordMeanings": [
         {
           "term": "bāhya",
@@ -1653,12 +2058,24 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "bâh-ya",
+        "abh-yan-ta-ra",
+        "stam-bha",
+        "vṛt-tiḥ",
+        "dé-cha",
+        "kâ-la",
+        "saṁkh-yâ-bhiḥ",
+        "pa-ri-dṛṣ-ṭaḥ",
+        "dîr-gha",
+        "soûkṣ-maḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_51",
-      "pronunciation": "bāh-ya a-bhyan-ta-ra vi-sha-ya āk-ṣe-pī cha-tur-thaḥ",
-      "initialPronunciation": "bāh-ya",
+      "pronunciation": "bâh-ya abh-yan-ta-ra vi-ṣa-ya âk-ṣé-pî tcha-tour-thaḥ",
+      "initialPronunciation": "bâh-ya",
       "wordMeanings": [
         {
           "term": "bāhya",
@@ -1682,11 +2099,18 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "bâh-ya",
+        "abh-yan-ta-ra",
+        "vi-ṣa-ya",
+        "âk-ṣé-pî",
+        "tcha-tour-thaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_52",
-      "pronunciation": "ta-taḥ kṣī-ya-te pra-kā-śa ā-va-ra-ṇam",
+      "pronunciation": "ta-taḥ kṣî-ya-té pra-kâ-cha â-va-ra-ṇam",
       "initialPronunciation": "ta-taḥ",
       "wordMeanings": [
         {
@@ -1707,12 +2131,18 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "ta-taḥ",
+        "kṣî-ya-té",
+        "pra-kâ-cha",
+        "â-va-ra-ṇam"
+      ]
     },
     {
       "sutraId": "sutra_2_53",
-      "pronunciation": "dhā-ra-ṇā-su cha yog-ya-tā ma-na-saḥ",
-      "initialPronunciation": "dhā-ra-ṇā-su",
+      "pronunciation": "dhâ-ra-ṇâ-ssou tcha yôg-ya-tâ ma-na-ssaḥ",
+      "initialPronunciation": "dhâ-ra-ṇâ-ssou",
       "wordMeanings": [
         {
           "term": "dhāraṇāsu",
@@ -1732,11 +2162,17 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "dhâ-ra-ṇâ-ssou",
+        "tcha",
+        "yôg-ya-tâ",
+        "ma-na-ssaḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_54",
-      "pronunciation": "sva vi-sha-ya a-sam-pra-yo-ge chit-tas-ya sva-rū-pa a-nu-kā-raḥ i-va in-dri-yā-ṇām prat-yā-hā-raḥ",
+      "pronunciation": "sva vi-ṣa-ya a-ssaṁp-ra-yô-gé tchit-tas-ya sva-roû-pa a-nou-kâ-raḥ i-va ind-ri-yâ-ṇâṁ prat-yâ-hâ-raḥ",
       "initialPronunciation": "sva",
       "wordMeanings": [
         {
@@ -1777,11 +2213,22 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "sva",
+        "vi-ṣa-ya",
+        "a-ssaṁp-ra-yô-gé",
+        "tchit-tas-ya",
+        "sva-roû-pa",
+        "a-nou-kâ-raḥ",
+        "i-va",
+        "ind-ri-yâ-ṇâṁ",
+        "prat-yâ-hâ-raḥ"
+      ]
     },
     {
       "sutraId": "sutra_2_55",
-      "pronunciation": "ta-taḥ pa-ra-mā va-śya-tā in-dri-yā-ṇām",
+      "pronunciation": "ta-taḥ pa-ra-mâ vach-ya-tâ ind-ri-yâ-ṇâm",
       "initialPronunciation": "ta-taḥ",
       "wordMeanings": [
         {
@@ -1802,7 +2249,13 @@
         }
       ],
       "meaning": null,
-      "explanation": null
+      "explanation": null,
+      "hintPronunciations": [
+        "ta-taḥ",
+        "pa-ra-mâ",
+        "vach-ya-tâ",
+        "ind-ri-yâ-ṇâm"
+      ]
     }
   ],
   "detailsLocale": "it"

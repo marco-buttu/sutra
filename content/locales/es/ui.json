@@ -6,10 +6,21 @@
   },
   "cover": {
     "kicker": "Los Yoga Sutras de Patanjali",
-    "chapterCount": "{chapter} · {sutras}"
+    "chapterCount": "{chapter} · {sutras}",
+    "authorLabel": "Autores:",
+    "authorSeparator": "y",
+    "voiceLabel": "Voz:",
+    "importantNoteTitle": "Nota importante",
+    "importantNote": "Los sutras están cantados por Guruji Vijay Kumar. Si encuentras imprecisiones o errores, la responsabilidad es única y exclusivamente mía. Usa esta herramienta como guía de estudio, con la debida atención. -- Marco Buttu",
+    "homeCount": "{chapters} capítulos · {sutras} sutras"
   },
   "home": {
-    "chapterLabel": "Capítulo {chapter}"
+    "chapterLabel": "Capítulo {chapter}",
+    "studyTitle": "Estudio",
+    "studyDescription": "Elige un capítulo para leer, escuchar y estudiar los sutras.",
+    "sutraCount": "{sutras} sutras",
+    "continuousTitle": "Recitación continua",
+    "continuousDescription": "Elige un capítulo, todos los sutras o un intervalo y escúchalos en secuencia, una vez o en bucle."
   },
   "navigation": {
     "home": "Volver al inicio",
@@ -19,7 +30,8 @@
     "chapterPosition": "Capítulo {chapter} de {total}",
     "languageLabel": "Idioma",
     "languageAvailability": "capítulos {chapters}",
-    "untranslatedNotice": "Esta página está disponible actualmente en italiano. Puedes leer los capítulos en español."
+    "untranslatedNotice": "Esta página está disponible actualmente en italiano. Puedes leer los capítulos en español.",
+    "moreLanguages": "Otros idiomas"
   },
   "chapter": {
     "aboutTitle": "Acerca de este capítulo",
@@ -34,7 +46,9 @@
     "wordsLabel": "Palabras:",
     "meaningLabel": "Significado:",
     "explanationLabel": "Explicación",
-    "playLabel": "Escuchar el sutra {number}"
+    "playLabel": "Escuchar el sutra {number}",
+    "pronunciationHelpLabel": "Cómo leer la pronunciación",
+    "pronunciationHelp": "Guía aproximada: el audio es la referencia. Se pronuncian todas las letras; los guiones ayudan a segmentar y no marcan acentos. a breve y relajada; i, u como en español; aa, ii, uu, ee y oo son vocales largas, sin separarlas; ai y au en un solo movimiento. ch como chico; sh como en el préstamo show; dj como d seguida de la j inglesa de jazz, en un solo sonido; g siempre como gato, s siempre sorda, y como una i breve; v entre la v inglesa y u, no b; r suave. h se oye: kh, th, dh, ph, bh y chh añaden aire a la consonante, nunca f para ph. ṛ: r vocálica, aproximable a ri breve; ṭ, ḍ, ṇ y ṣ: lengua curvada hacia atrás, ṣ próxima a sh; ng nasal, sin g separada; ṁ/ṃ: resonancia nasal; ḥ: soplo final. Las consonantes dobles se sostienen más."
   },
   "audio": {
     "seekLabel": "Posición del audio del sutra {number}",
@@ -42,9 +56,70 @@
     "play": "Escuchar",
     "pause": "Pausa",
     "openingLabel": "{title}, {chapter}",
-    "closingLabel": "{title}, {chapter}"
+    "closingLabel": "{title}, {chapter}",
+    "seekSequenceLabel": "Posición del audio del sutra actual"
   },
   "errors": {
-    "singlePlayback": "No se puede reproducir el audio."
+    "singlePlayback": "No se puede reproducir el audio.",
+    "sequenceTrack": "No se puede reproducir el sutra {number}.",
+    "bellCue": "No se puede reproducir la campana.",
+    "resume": "No se puede reanudar la reproducción.",
+    "missingContent": "Los datos de la aplicación no están disponibles."
+  },
+  "continuous": {
+    "chapterLabel": "Capítulo",
+    "selectionLabel": "Selección",
+    "allOption": "Todos los sutras",
+    "rangeOption": "Intervalo",
+    "fromLabel": "Desde",
+    "toLabel": "Hasta",
+    "repeatLabel": "Repetir en bucle",
+    "bellLabel": "Campana",
+    "repetitionPauseLabel": "Pausa para practicar",
+    "pauseNoneOption": "Ninguna",
+    "pauseBeforeOption": "Antes",
+    "pauseAfterOption": "Después",
+    "start": "Iniciar",
+    "pause": "Pausar",
+    "resume": "Reanudar",
+    "stop": "Detener",
+    "repeatCurrent": "Repetir una vez",
+    "ready": "Listo para reproducir.",
+    "bellPlaying": "Suena la campana...",
+    "bellPaused": "Campana en pausa.",
+    "pauseBefore": "Pausa antes del sutra {number}.",
+    "pauseAfter": "Pausa después del sutra {number}.",
+    "pauseBeforePaused": "Pausa anterior al sutra suspendida.",
+    "pauseAfterPaused": "Pausa posterior al sutra suspendida.",
+    "completed": "Reproducción finalizada.",
+    "trackStatus": "{state}: sutra {number} · {current} de {total}",
+    "playingState": "Reproduciendo",
+    "pausedState": "En pausa",
+    "replayingState": "Repitiendo",
+    "replayPausedState": "Repetición en pausa",
+    "replayStatus": "{state}: sutra {number}",
+    "noSutras": "No hay sutras disponibles."
+  },
+  "verification": {
+    "untranslatedMeaning": "El significado completo de este sutra está disponible en italiano.",
+    "title": "Autoevaluación",
+    "selectionLabel": "Selección",
+    "allOption": "Todos los sutras",
+    "chapterOption": "Un capítulo",
+    "rangeOption": "Intervalo",
+    "chapterLabel": "Capítulo",
+    "fromLabel": "Desde",
+    "toLabel": "Hasta",
+    "start": "Empezar",
+    "next": "Siguiente sutra",
+    "hint": "Pista",
+    "showSolution": "Mostrar solución",
+    "ready": "Elige los sutras y pulsa Empezar.",
+    "prompt": "Recuerda el sutra {number}",
+    "hintLabel": "Pista",
+    "solutionLabel": "Solución",
+    "meaningLabel": "Significado:",
+    "playLabel": "Escuchar la solución del sutra {number}",
+    "noSutras": "No hay sutras disponibles para esta selección."
   }
 }

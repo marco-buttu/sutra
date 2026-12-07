@@ -6,10 +6,21 @@
   },
   "cover": {
     "kicker": "帕坦伽利《瑜伽经》",
-    "chapterCount": "第{chapter}章 · 共{sutras}则经文"
+    "chapterCount": "第{chapter}章 · 共{sutras}则经文",
+    "authorLabel": "作者：",
+    "authorSeparator": "和",
+    "voiceLabel": "诵唱：",
+    "importantNoteTitle": "重要说明",
+    "importantNote": "经文由 Guruji Vijay Kumar 诵唱。如有疏漏或错误，责任完全由我承担。请将本工具作为学习辅助，审慎使用。 -- Marco Buttu",
+    "homeCount": "{chapters}章 · {sutras}则经文"
   },
   "home": {
-    "chapterLabel": "第{chapter}章"
+    "chapterLabel": "第{chapter}章",
+    "studyTitle": "学习",
+    "studyDescription": "选择一章，阅读、聆听并学习经文。",
+    "sutraCount": "{sutras}则经文",
+    "continuousTitle": "连续诵唱",
+    "continuousDescription": "选择一章、全部经文或指定范围，按顺序播放一遍或循环播放。"
   },
   "navigation": {
     "home": "返回首页",
@@ -19,7 +30,8 @@
     "chapterPosition": "第{chapter}章，共{total}章",
     "languageLabel": "语言",
     "languageAvailability": "第{chapters}章",
-    "untranslatedNotice": "本页目前以意大利语显示。各章的逐词释义可用简体中文阅读。"
+    "untranslatedNotice": "尚未翻译的内容以意大利语显示。各章提供的译文以当前可用内容为准。",
+    "moreLanguages": "其他语言"
   },
   "chapter": {
     "aboutTitle": "本章简介",
@@ -34,7 +46,9 @@
     "wordsLabel": "词义：",
     "meaningLabel": "经文大意：",
     "explanationLabel": "讲解",
-    "playLabel": "播放经文 {number}"
+    "playLabel": "播放经文 {number}",
+    "pronunciationHelpLabel": "发音辅助说明",
+    "pronunciationHelp": "这是参考汉语拼音习惯的梵语拉丁字母辅助读法，并非完整拼音，也不标汉语声调。j、q、x分别近似拼音j、q、x；dj是j的浊音（声带振动），djh再送气；sh近似拼音sh。a是短促的中央元音[ɐ~ə]，不是拼音a；aa、ii、uu分别是长a、i、u，约为短音两倍；i始终近似衣，不是拼音zhi、shi中的韵母；u读乌，不读ü；e、o是长的单元音，不按拼音e读，也不滑向ei、ou；ai、au连读。k、t、p不送气，kh、th、ph送气；g、d、b是浊音，不同于拼音g、d、b，gh、dh、bh仍是浊音并送气；ṭh、ḍh也送气；h不可另读一个音节。ṭ、ḍ、ṇ须卷舌，t、d、n舌尖触上齿；ṛ是能自成音节的r，不是ri，也不是拼音r；r用舌尖轻弹；v近似v与w之间的音，不是ü。ng是鼻音，ny是舌面鼻音，均不另加元音；ṁ（亦写作ṃ）表示鼻音，随相邻音调整；ḥ表示轻呼气。连续辅音之间不加元音，双写辅音要延长；连字符仅分隔词内部分。以上均为辅助近似，细节请对照音频。"
   },
   "audio": {
     "seekLabel": "经文 {number} 的播放进度",
@@ -42,9 +56,70 @@
     "play": "播放",
     "pause": "暂停",
     "openingLabel": "《{chapter}》{title}",
-    "closingLabel": "《{chapter}》{title}"
+    "closingLabel": "《{chapter}》{title}",
+    "seekSequenceLabel": "当前经文的播放进度"
   },
   "errors": {
-    "singlePlayback": "无法播放音频。"
+    "singlePlayback": "无法播放音频。",
+    "sequenceTrack": "无法播放经文 {number}。",
+    "bellCue": "无法播放铃声。",
+    "resume": "无法继续播放。",
+    "missingContent": "应用数据不可用。"
+  },
+  "continuous": {
+    "chapterLabel": "章节",
+    "selectionLabel": "播放范围",
+    "allOption": "全部经文",
+    "rangeOption": "指定范围",
+    "fromLabel": "起始经文",
+    "toLabel": "结束经文",
+    "repeatLabel": "循环播放",
+    "bellLabel": "铃声",
+    "repetitionPauseLabel": "跟读停顿",
+    "pauseNoneOption": "无",
+    "pauseBeforeOption": "经文之前",
+    "pauseAfterOption": "经文之后",
+    "start": "开始",
+    "pause": "暂停",
+    "resume": "继续",
+    "stop": "停止",
+    "repeatCurrent": "重播当前经文",
+    "ready": "已准备好播放。",
+    "bellPlaying": "正在播放铃声…",
+    "bellPaused": "铃声已暂停。",
+    "pauseBefore": "跟读停顿：经文 {number} 之前。",
+    "pauseAfter": "跟读停顿：经文 {number} 之后。",
+    "pauseBeforePaused": "经文前的跟读停顿已暂停。",
+    "pauseAfterPaused": "经文后的跟读停顿已暂停。",
+    "completed": "播放完毕。",
+    "trackStatus": "{state}：经文 {number} · 第{current}则，共{total}则",
+    "playingState": "正在播放",
+    "pausedState": "已暂停",
+    "replayingState": "正在重播",
+    "replayPausedState": "重播已暂停",
+    "replayStatus": "{state}：经文 {number}",
+    "noSutras": "没有可播放的经文。"
+  },
+  "verification": {
+    "title": "自测",
+    "selectionLabel": "自测范围",
+    "allOption": "全部经文",
+    "chapterOption": "选择一章",
+    "rangeOption": "指定范围",
+    "chapterLabel": "章节",
+    "fromLabel": "起始经文",
+    "toLabel": "结束经文",
+    "start": "开始",
+    "next": "下一则经文",
+    "hint": "提示",
+    "showSolution": "显示答案",
+    "ready": "选择自测范围，然后点击“开始”。",
+    "prompt": "回想经文 {number}",
+    "hintLabel": "提示",
+    "solutionLabel": "答案",
+    "meaningLabel": "经文大意：",
+    "playLabel": "播放经文 {number} 的答案",
+    "noSutras": "此范围内没有可供自测的经文。",
+    "untranslatedMeaning": "此经文的大意目前以意大利语提供。"
   }
 }

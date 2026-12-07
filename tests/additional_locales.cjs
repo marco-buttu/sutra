@@ -37,7 +37,8 @@ for (const locale of locales) for (const embedded of [false,true]) for (const de
     translated.sutras.forEach((sutra,index)=>{
       const article=document.getElementById(sutra.sutraId);
       assert.deepEqual([...article.querySelectorAll('.word-term')].map(e=>e.textContent),Array.from(source.sutras[index].wordMeanings,e=>e.term));
-      assert.equal(article.querySelector('.pronunciation').hidden,!details);
+      assert.equal(article.querySelector('.pronunciation').hidden,false);
+      assert.equal(article.querySelector('.pronunciation').textContent,sutra.pronunciation);
       assert.equal(sutra.meaning,null);
       assert.equal(sutra.explanation,null);
       assert.ok(article.querySelector('.words').textContent.includes(sutra.wordMeanings[0].meaning));
@@ -73,9 +74,9 @@ for (const locale of locales) for (const embedded of [false,true]) for (const de
 for(const locale of locales) {
   const dom=page(locale,null,false,false);
   try {
-    assert.equal(dom.window.document.documentElement.lang,'it');
-    assert.ok(dom.window.document.querySelector('.locale-notice'));
-    assert.equal(dom.window.document.documentElement.dir || 'ltr','ltr');
+    assert.equal(dom.window.document.documentElement.lang,locale);
+    assert.equal(dom.window.document.querySelector('.locale-notice'),null);
+    assert.equal(dom.window.document.documentElement.dir,locale==='fa'?'rtl':'ltr');
   } finally {dom.window.close();}
 }
 console.log(`${cases} translated chapter cases passed for ${locales.join(', ')} (public/details; separate/embedded).`);

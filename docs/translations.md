@@ -1,6 +1,6 @@
 # Translations
 
-Italian is the editorial source and default language. Sanskrit terms, recitation text, sutra identifiers and recordings are shared.
+Italian is the editorial source and initial editor language. English is the default for visitors. Sanskrit terms, recitation text, sutra identifiers and recordings are shared.
 
 | Locale | Display name | Chapters | Full meanings and explanations | Direction |
 | --- | --- | --- | --- | --- |
@@ -12,12 +12,12 @@ Italian is the editorial source and default language. Sanskrit terms, recitation
 | zh-CN | 简体中文 | 1 and 2 | Italian inherited | Left to right |
 | fa | فارسی | 1 and 2 | Italian inherited | Right to left |
 
-Translations other than English chapter 1 cover individual word meanings and the chapter interface. Home remains Italian. Chinese uses Simplified characters. Arabic was canceled before implementation.
+All seven locales cover the full home interface, playback controls, self-test, statuses and errors. Translations other than English chapter 1 cover individual word meanings and the chapter interface, with full meanings and explanations inherited from Italian. Chinese uses Simplified characters. Arabic was canceled before implementation.
 
 ## Content and availability
 
 - `content/catalog.json` lists supported locale codes and the source/default locale.
-- `content/locales/<locale>/ui.json` contains interface messages. Every message used on a chapter page is required; home-only messages can wait until home is translated. `metadata.direction` is `rtl` for Persian and otherwise defaults to `ltr`.
+- `content/locales/<locale>/ui.json` contains interface messages. Every source message is required in every locale, including the home; placeholder names and counts must match the source. `metadata.direction` is `rtl` for Persian and otherwise defaults to `ltr`.
 - `chapter_<number>.json` contains a complete, ordered set of sutra identifiers and word glosses for that chapter. A missing chapter file means that translation is unavailable; incomplete published chapters fail validation.
 - `source-revisions.json` records SHA-256 hashes of the Italian chapter files used for the translation.
 
@@ -27,11 +27,13 @@ The editor lists only available chapters. It allows word-gloss edits for partial
 
 ## Links and display
 
+Language navigation sits at the bottom of each cover: English and Italiano, followed by a menu containing Français, Español, 简体中文, فارسی and Deutsch. The menu shows the active secondary language, opens upward, and closes on Escape or an outside click. All seven languages are available on the home as well as both chapters. The Important note is rendered only on the home with `approfondimenti=1`, translated into the selected language, with the same linked voice attribution.
+
 `?lang=de#chapter=1`, `?lang=zh-CN#chapter=2`, `?lang=fa#chapter=1` select a chapter and language. Language links retain the route and `approfondimenti=1` parameter. The requested language survives chapter navigation. Untranslated routes use Italian and show a bilingual notice. Unknown language codes use the default. Browser-language detection and stored preferences do not override the URL.
 
-Pronunciation guides appear **only in study-notes mode**, including continuous recitation and verification hints/solutions. Public pages show Sanskrit and word meanings without the phonetic line. Guides are syllabified learning aids, not IPA; recordings are the pronunciation reference. The first two Italian-specific guides of chapter 1 are replaced with neutral syllabified transliteration in the newer locales. English retains its earlier sh/ri spelling convention. Progressive hints must match the number of space-separated Sanskrit tokens.
+Pronunciation guides appear below each Sanskrit sutra on public chapter pages and in study-notes mode, using the selected locale's pronunciation field. Continuous recitation and verification hints/solutions retain their pronunciation line only in study-notes mode. Guides are approximate learning aids, not IPA or an acoustic transcription of the singer. All seven languages now have their own reading conventions, explained in a collapsed legend on each chapter. Italian uses contextual ci/gi/sc (kle-scia), English ch/j/sh, French tch/dj/ch and ou, Spanish ch/dj/sh, German tsch/dsch/sch and w/j. Chinese uses a pinyin-informed Latin aid with explicit exceptions; Persian uses Latin sh/ch/j with Persian instructions. Latin guides stay left to right. Sounds without exact local equivalents retain explained symbols rather than silently losing the distinction. Vowel length and aspiration are marked. Guide tokens and progressive hints follow canonical Sanskrit whitespace; compound hyphens remain inside a token. See the pronunciation review reports under docs/translation-reviews/2026-12-07/.
 
-In Persian, the page and translated prose read right to left. Sanskrit, pronunciation, numeric references, audio timing and controls keep left-to-right direction. Inherited Italian notes remain left to right, and returning to the Italian home resets page direction.
+In Persian, the page and translated prose read right to left. Sanskrit, pronunciation, numeric references, audio timing and controls keep left-to-right direction. Inherited Italian notes remain left to right, and home/chapter navigation keeps the selected language and direction. Opening an Italian link returns to left-to-right layout. Hidden self-test solutions mark inherited Italian meanings separately and show a localized notice.
 
 ## Editorial method and review
 
@@ -55,6 +57,9 @@ npm run test:admin
 npm run test:locales
 npm run test:additional-locales
 npm run test:rtl
+npm run test:language-menu
+npm run test:pronunciation
+npm run test:home-locales
 python3 tests/validate_build.py
 ```
 

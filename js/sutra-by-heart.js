@@ -80,6 +80,7 @@
             ...localizedContent,
             meaning: localizedContent.meaning ?? fallbackContent.meaning,
             explanation: localizedContent.explanation ?? fallbackContent.explanation,
+            detailsLocale: localized.detailsLocale || localized.locale,
             audio: chapterAudio.sutras[identifier]
           };
         });
@@ -136,26 +137,26 @@
 
   function homeCreditsMarkup() {
     const credits = catalog.credits;
-    const voiceLink = `<a href="${escapeHtml(credits.voiceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(credits.voiceName)}</a>`;
+    const voiceLink = `<a href="${escapeHtml(credits.voiceUrl)}" dir="auto" target="_blank" rel="noopener noreferrer">${escapeHtml(credits.voiceName)}</a>`;
     return `
       <div class="cover-credits">
         <div class="cover-credit cover-credit-authors">
           <span>${escapeHtml(message("cover.authorLabel"))}</span>
           <span class="cover-author-list">
             ${credits.authors.map((author) => `
-              <a href="${escapeHtml(author.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(author.name)}</a>
-            `).join('<span class="cover-author-separator">e</span>')}
+              <a href="${escapeHtml(author.url)}" dir="auto" target="_blank" rel="noopener noreferrer">${escapeHtml(author.name)}</a>
+            `).join(`<span class="cover-author-separator">${escapeHtml(message("cover.authorSeparator"))}</span>`)}
           </span>
         </div>
         <p class="cover-credit">
           <span>${escapeHtml(message("cover.voiceLabel"))}</span>
-          <span>${escapeHtml(credits.voiceHonorific)}</span>
+          <span dir="auto">${escapeHtml(credits.voiceHonorific)}</span>
           ${voiceLink}
         </p>
-        <details class="cover-note">
+        ${showDetails ? `<details class="cover-note">
           <summary>${escapeHtml(message("cover.importantNoteTitle"))}</summary>
           <p>${escapeHtml(message("cover.importantNote")).replace(escapeHtml(credits.voiceName), () => voiceLink)}</p>
-        </details>
+        </details>` : ""}
       </div>`;
   }
 
@@ -169,7 +170,6 @@
     const detailsLabel = message(showDetails ? "navigation.hideDetails" : "navigation.showDetails");
     return `
       <header class="cover ${home ? "home-cover" : "chapter-cover"}">
-        ${languageSwitcherMarkup(home)}
         <a class="details-link" href="${escapeHtml(detailsUrl.href)}"
           aria-label="${escapeHtml(detailsLabel)}" title="${escapeHtml(detailsLabel)}"></a>
         <div class="cover-inner">
@@ -178,6 +178,7 @@
           <h1 dir="ltr">${escapeHtml(title)}</h1>
           ${home ? homeCreditsMarkup() : ""}
           <p class="cover-count" dir="${/\p{L}/u.test(count) ? "auto" : "ltr"}">${escapeHtml(count)}</p>
+          ${languageSwitcherMarkup(home)}
         </div>
       </header>
       ${localeNoticeMarkup()}`;
@@ -185,21 +186,36 @@
 
   function languageSwitcherMarkup(home) {
     const chapter = home ? null : chapters.find((item) => `#chapter=${item.number}` === window.location.hash);
-    const links = catalog.supportedLocales.map((locale) => {
+    function languageLink(locale, primary = false) {
       const localeData = data.locales[locale];
       const name = localeData.ui.metadata.languageName || locale;
-      const available = locale === sourceLocale || (chapter && localizedChapterById(localeData, chapter.id));
+      const available = home || locale === sourceLocale || (chapter && localizedChapterById(localeData, chapter.id));
       if (!available) {
         const availability = message("navigation.languageAvailability", {
           chapters: localeData.chapters.map((item) => data.chapters.find((core) => core.id === item.chapterId).number).join(", ")
         });
-        return `<span lang="${escapeHtml(locale)}" dir="auto" aria-disabled="true" title="${escapeHtml(availability)}">${escapeHtml(name)} <small lang="${escapeHtml(currentLocale)}">(${escapeHtml(availability)})</small></span>`;
+        return `<span ${primary ? 'class="language-primary"' : ""} lang="${escapeHtml(locale)}" dir="auto" aria-disabled="true" title="${escapeHtml(availability)}">${escapeHtml(name)} <small lang="${escapeHtml(currentLocale)}">(${escapeHtml(availability)})</small></span>`;
       }
       const url = new URL(window.location.href);
       url.searchParams.set("lang", locale);
-      return `<a href="${escapeHtml(url.href)}" lang="${escapeHtml(locale)}" dir="auto" hreflang="${escapeHtml(locale)}" ${locale === currentLocale ? 'aria-current="true"' : ""}>${escapeHtml(name)}</a>`;
-    }).join("");
-    return `<nav class="language-switcher" aria-label="${escapeHtml(message("navigation.languageLabel"))}">${links}</nav>`;
+      return `<a ${primary ? 'class="language-primary"' : ""} href="${escapeHtml(url.href)}" lang="${escapeHtml(locale)}" dir="auto" hreflang="${escapeHtml(locale)}" ${locale === currentLocale ? 'aria-current="true"' : ""}>${escapeHtml(name)}</a>`;
+    }
+    const primaryLocales = ["en", "it"].filter((locale) => catalog.supportedLocales.includes(locale));
+    const orderedLocales = [...new Set(["fr", "es", "zh-CN", "fa", "de", ...catalog.supportedLocales])]
+      .filter((locale) => catalog.supportedLocales.includes(locale) && !primaryLocales.includes(locale));
+    const secondaryActive = orderedLocales.includes(currentLocale);
+    const menuLabel = secondaryActive
+      ? currentUi.metadata.languageName : message("navigation.moreLanguages");
+    return `
+      <nav class="language-switcher" dir="ltr" aria-label="${escapeHtml(message("navigation.languageLabel"))}">
+        ${primaryLocales.map((locale) => languageLink(locale, true)).join("")}
+        <details class="language-menu">
+          <summary class="${secondaryActive ? "is-current" : ""}" lang="${escapeHtml(currentLocale)}" dir="auto" title="${escapeHtml(message("navigation.moreLanguages"))}">
+            <span class="language-menu-label">${escapeHtml(menuLabel)}</span><span aria-hidden="true">▾</span>
+          </summary>
+          <div class="language-options">${orderedLocales.map((locale) => languageLink(locale)).join("")}</div>
+        </details>
+      </nav>`;
   }
 
   function localeNoticeMarkup() {
@@ -477,7 +493,7 @@
         <div class="sutra-content">
           ${audioProgressMarkup(sutra.audio, message("sutra.playLabel", {number: sutra.number}), message("audio.seekLabel", {number: sutra.number}))}
           <p class="sanskrit" lang="sa-Latn" dir="ltr">${escapeHtml(sutra.sanskrit)}</p>
-          <p class="pronunciation" dir="ltr"${showDetails ? "" : " hidden"}>${escapeHtml(sutra.pronunciation)}</p>
+          <p class="pronunciation" dir="ltr">${escapeHtml(sutra.pronunciation)}</p>
           <p class="words"><span class="label">${escapeHtml(message("sutra.wordsLabel"))}</span> ${wordsMarkup(sutra.wordMeanings)}</p>
           ${showDetails ? `<p class="meaning" lang="${escapeHtml(detailsLocale)}" dir="${textDirection(detailsLocale)}"><span class="label" lang="${escapeHtml(currentLocale)}" dir="auto">${escapeHtml(message("sutra.meaningLabel"))}</span> ${escapeHtml(sutra.meaning)}</p>` : ""}
           ${explanationMarkup(sutra.explanation, detailsLocale)}
@@ -538,6 +554,11 @@
           <span class="document-heading-title">${escapeHtml(chapter.title)}</span>
           <span class="document-heading-detail">${escapeHtml(message("chapter.documentDetail"))}</span>
         </div>
+
+        <details class="pronunciation-help">
+          <summary>${escapeHtml(message("sutra.pronunciationHelpLabel"))}</summary>
+          <p lang="${escapeHtml(currentLocale)}" dir="${textDirection(currentLocale)}">${escapeHtml(message("sutra.pronunciationHelp"))}</p>
+        </details>
 
         <div class="sutra-list">
           ${chapter.sutras.map((sutra) => sutraMarkup(sutra, chapter.detailsLocale || currentLocale)).join("")}
@@ -890,7 +911,8 @@
       solutionSanskrit.textContent = sutra.sanskrit;
       solutionPronunciation.textContent = sutra.pronunciation;
       if (solutionMeaning) {
-        solutionMeaning.textContent = `${message("verification.meaningLabel")} ${sutra.meaning}`;
+        const detailsLocale = sutra.detailsLocale;
+        solutionMeaning.innerHTML = `<span lang="${escapeHtml(currentLocale)}" dir="${textDirection(currentLocale)}">${escapeHtml(message("verification.meaningLabel"))}</span> <span class="verification-meaning-text" lang="${escapeHtml(detailsLocale)}" dir="${textDirection(detailsLocale)}">${escapeHtml(sutra.meaning)}</span>${detailsLocale !== currentLocale ? `<small class="verification-details-notice">${escapeHtml(message("verification.untranslatedMeaning"))}</small>` : ""}`;
       }
       solutionAudio.innerHTML = audioProgressMarkup(
         sutra.audio,
@@ -1552,7 +1574,7 @@
     const match = window.location.hash.match(/^#chapter=(\d+)$/);
     const coreChapter = match
       ? data.chapters.find((item) => item.number === Number(match[1])) : null;
-    currentLocale = coreChapter && localizedChapterById(data.locales[requestedLocale], coreChapter.id)
+    currentLocale = !coreChapter || localizedChapterById(data.locales[requestedLocale], coreChapter.id)
       ? requestedLocale : sourceLocale;
     currentLocaleData = data.locales[currentLocale];
     currentUi = currentLocaleData.ui;
@@ -1574,6 +1596,18 @@
     window.scrollTo(0, 0);
   }
 
+  document.addEventListener("click", (event) => {
+    const menu = app.querySelector(".language-menu[open]");
+    if (menu && !menu.contains(event.target)) menu.open = false;
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+    const menu = app.querySelector(".language-menu[open]");
+    if (menu) {
+      menu.open = false;
+      menu.querySelector("summary").focus();
+    }
+  });
   window.addEventListener("hashchange", renderRoute);
   renderRoute();
 })();

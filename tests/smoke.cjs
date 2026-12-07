@@ -85,7 +85,7 @@ async function verifyPage(filePath) {
     beforeParse: installBrowserStubs,
     resources: "usable",
     runScripts: "dangerously",
-    url: pathToFileURL(filePath).href,
+    url: `${pathToFileURL(filePath).href}?lang=it`,
     virtualConsole
   });
 
@@ -131,24 +131,8 @@ async function verifyPage(filePath) {
     if (authorText !== "Autori: Marco Buttu e Arianna Macciantelli") {
       throw new Error("The authors are not displayed on the requested line.");
     }
-    const importantNote = document.querySelector(".cover-note");
-    if (!importantNote || !importantNote.textContent.includes("solo ed esclusivamente mia")) {
-      throw new Error("The important note is missing.");
-    }
-    const noteVoiceLink = importantNote.querySelector("p a");
-    if (!noteVoiceLink || noteVoiceLink.textContent !== "Vijay Kumar" || noteVoiceLink.href !== coverLinks[2].href) {
-      throw new Error("The note must link Vijay Kumar to the same address as the voice credit.");
-    }
-    if (importantNote.tagName !== "DETAILS" || importantNote.open) {
-      throw new Error("The important note must be collapsible and closed by default.");
-    }
-    const importantNoteSummary = importantNote.querySelector("summary");
-    if (!importantNoteSummary || importantNoteSummary.textContent.trim() !== "Nota importante") {
-      throw new Error("The important note summary is missing or incorrect.");
-    }
-    importantNoteSummary.click();
-    if (!importantNote.open) {
-      throw new Error("The important note does not expand.");
+    if (document.querySelector(".cover-note")) {
+      throw new Error("The important note must appear only in the hidden home.");
     }
 
     const verificationPanel = document.querySelector(".verification-panel");
@@ -190,7 +174,7 @@ async function verifyPage(filePath) {
     if (verificationCard.querySelector(".verification-hint-sanskrit").textContent !== "atha") {
       throw new Error("The first progressive Sanskrit hint is incorrect.");
     }
-    if (verificationCard.querySelector(".verification-hint-pronunciation").textContent !== "àta") {
+    if (verificationCard.querySelector(".verification-hint-pronunciation").textContent !== "a-tʰa") {
       throw new Error("The first progressive pronunciation hint is incorrect.");
     }
     verificationPanel.querySelector("#verification-hint").click();
@@ -230,7 +214,7 @@ async function verifyPage(filePath) {
     verificationPanel.querySelector("#verification-hint").click();
     if (
       verificationCard.querySelector(".verification-hint-pronunciation").textContent !==
-      "yogas citta vritti nirodaa"
+      "io-gash cit-ta-vṛt-ti-ni-ro-dʰaḥ"
     ) {
       throw new Error("A compound progressive pronunciation hint is incorrect.");
     }
@@ -795,7 +779,7 @@ async function verifyDetailsPage(filePath) {
     beforeParse: installBrowserStubs,
     resources: "usable",
     runScripts: "dangerously",
-    url: `${pathToFileURL(filePath).href}?approfondimenti=1#chapter=1`,
+    url: `${pathToFileURL(filePath).href}?lang=it&approfondimenti=1#chapter=1`,
     virtualConsole
   });
   try {

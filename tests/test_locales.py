@@ -79,7 +79,19 @@ class LocaleTests(unittest.TestCase):
         path = self.root / 'content/locales/en/ui.json'
         data = json.loads(path.read_text()); del data['audio']['pause']
         self.write(str(path.relative_to(self.root)), data)
-        with self.assertRaisesRegex(ValueError, 'Missing chapter UI message'): self.validate()
+        with self.assertRaisesRegex(ValueError, 'Missing UI message'): self.validate()
+
+    def test_missing_home_ui_message_is_rejected(self):
+        path = self.root / 'content/locales/en/ui.json'
+        data = json.loads(path.read_text()); del data['continuous']['resume']
+        self.write(str(path.relative_to(self.root)), data)
+        with self.assertRaisesRegex(ValueError, 'Missing UI message continuous.resume'): self.validate()
+
+    def test_wrong_ui_placeholder_is_rejected(self):
+        path = self.root / 'content/locales/en/ui.json'
+        data = json.loads(path.read_text()); data['continuous']['trackStatus'] = '{state}: {number}, {current} of {count}'
+        self.write(str(path.relative_to(self.root)), data)
+        with self.assertRaisesRegex(ValueError, 'Mismatched UI placeholders continuous.trackStatus'): self.validate()
 
     def test_empty_translation_is_rejected(self):
         (self.root / 'content/locales/en/chapter_1.json').unlink()

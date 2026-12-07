@@ -6,7 +6,10 @@
     "test:admin": "node tests/admin_smoke.cjs",
     "test:locales": "node tests/locales.cjs",
     "test:additional-locales": "node tests/additional_locales.cjs",
-    "test:rtl": "node tests/rtl.cjs"
+    "test:rtl": "node tests/rtl.cjs",
+    "test:language-menu": "node tests/language_menu.cjs",
+    "test:pronunciation": "node tests/pronunciation.cjs",
+    "test:home-locales": "node tests/home_locales.cjs"
   },
   "devDependencies": {
     "jsdom": "^29.1.1"

@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import json
 import hashlib
+import re
+from collections import Counter
 from pathlib import Path
 from typing import Any
 
@@ -114,20 +116,15 @@ def main() -> None:
             if set(required_sections) - set(ui):
                 raise ValueError("The source UI must contain every section.")
         source_ui = read_json(content / "locales" / catalog["sourceLocale"] / "ui.json")
-        chapter_ui_keys = {
-            "metadata": ("language", "languageName", "pageTitle"),
-            "cover": ("kicker", "chapterCount"),
-            "home": ("chapterLabel",),
-            "navigation": tuple(source_ui["navigation"]),
-            "chapter": tuple(source_ui["chapter"]),
-            "sutra": tuple(source_ui["sutra"]),
-            "audio": tuple(key for key in source_ui["audio"] if key != "seekSequenceLabel"),
-            "errors": ("singlePlayback",),
-        }
-        for section, keys in chapter_ui_keys.items():
-            for key in keys:
-                if not ui.get(section, {}).get(key):
-                    raise ValueError(f"Missing chapter UI message {section}.{key} for {locale}")
+        for section, messages in source_ui.items():
+            for key, source_message in messages.items():
+                translated_message = ui.get(section, {}).get(key)
+                if not translated_message:
+                    raise ValueError(f"Missing UI message {section}.{key} for {locale}")
+                source_placeholders = Counter(re.findall(r"\{[A-Za-z][A-Za-z0-9]*\}", source_message))
+                translated_placeholders = Counter(re.findall(r"\{[A-Za-z][A-Za-z0-9]*\}", translated_message))
+                if translated_placeholders != source_placeholders:
+                    raise ValueError(f"Mismatched UI placeholders {section}.{key} for {locale}")
 
         revisions_path = locale_root / "source-revisions.json"
         revisions = read_json(revisions_path) if revisions_path.exists() else None

@@ -6,10 +6,21 @@
   },
   "cover": {
     "kicker": "The Yoga Sutras of Patanjali",
-    "chapterCount": "{chapter} · {sutras}"
+    "chapterCount": "{chapter} · {sutras}",
+    "authorLabel": "Authors:",
+    "authorSeparator": "and",
+    "voiceLabel": "Voice:",
+    "importantNoteTitle": "Important note",
+    "importantNote": "The sutras are chanted by Guruji Vijay Kumar. If you find inaccuracies or errors, responsibility is solely and entirely mine. Use this tool as a study guide, with due awareness. -- Marco Buttu",
+    "homeCount": "{chapters} chapters · {sutras} sutras"
   },
   "home": {
-    "chapterLabel": "Chapter {chapter}"
+    "chapterLabel": "Chapter {chapter}",
+    "studyTitle": "Study",
+    "studyDescription": "Choose a chapter to read, listen to and study the sutras.",
+    "sutraCount": "{sutras} sutras",
+    "continuousTitle": "Continuous recitation",
+    "continuousDescription": "Choose a chapter, all sutras or a range, and listen in sequence, once or on repeat."
   },
   "navigation": {
     "home": "Back to home",
@@ -19,7 +30,8 @@
     "chapterPosition": "Chapter {chapter} of {total}",
     "languageLabel": "Language",
     "languageAvailability": "chapters {chapters}",
-    "untranslatedNotice": "This page is currently available in Italian. You can read the chapters in English."
+    "untranslatedNotice": "This page is currently available in Italian. You can read the chapters in English.",
+    "moreLanguages": "Other languages"
   },
   "chapter": {
     "aboutTitle": "About this chapter",
@@ -34,7 +46,9 @@
     "wordsLabel": "Words:",
     "meaningLabel": "Meaning:",
     "explanationLabel": "Explanation",
-    "playLabel": "Play sutra {number}"
+    "playLabel": "Play sutra {number}",
+    "pronunciationHelpLabel": "How to read the pronunciation",
+    "pronunciationHelp": "Approximate guide: always follow the audio. Hyphens divide syllables, not stress. uh = a in about; aa = a in father, i = i in bit, ee = ee in see, u = u in put, oo = oo in food. aa/ee/oo last twice as long as short vowels; ay/oh are long, pure e/o sounds without the English glide; ai = i in aisle, ow = ow in cow. ch/j/sh approximate Sanskrit c/j/ś; ṣ is sh with the tongue tip curled back, s is unvoiced as in see. Plain k/t/p have no puff of air; r is tapped or rolled with the tongue tip. g is always hard; y = y in yes, ny = n+y, ng = ng in sing. ṛ is a syllabic r, without a full added i; ṭ/ḍ/ṇ use a curled-back tongue tip, t/d touch the teeth. ʰ marks a breath release immediately after a stop: tʰ is t plus breath, never th in thin; pʰ is p plus breath, never f. h/ḥ are audible; final ḥ is a breath release. ṁ marks nasal resonance; v lies between English v and w. These are approximations, not exact English equivalents."
   },
   "audio": {
     "seekLabel": "Audio position for sutra {number}",
@@ -42,9 +56,70 @@
     "play": "Play",
     "pause": "Pause",
     "openingLabel": "{title}, {chapter}",
-    "closingLabel": "{title}, {chapter}"
+    "closingLabel": "{title}, {chapter}",
+    "seekSequenceLabel": "Audio position of the current sutra"
   },
   "errors": {
-    "singlePlayback": "Unable to play the audio."
+    "singlePlayback": "Unable to play the audio.",
+    "sequenceTrack": "Unable to play sutra {number}.",
+    "bellCue": "Unable to play the bell.",
+    "resume": "Unable to resume playback.",
+    "missingContent": "App data is unavailable."
+  },
+  "continuous": {
+    "chapterLabel": "Chapter",
+    "selectionLabel": "Selection",
+    "allOption": "All sutras",
+    "rangeOption": "Range",
+    "fromLabel": "From",
+    "toLabel": "To",
+    "repeatLabel": "Loop playback",
+    "bellLabel": "Bell",
+    "repetitionPauseLabel": "Pause to recite",
+    "pauseNoneOption": "None",
+    "pauseBeforeOption": "Before",
+    "pauseAfterOption": "After",
+    "start": "Start",
+    "pause": "Pause",
+    "resume": "Resume",
+    "stop": "Stop",
+    "repeatCurrent": "Replay",
+    "ready": "Ready to play.",
+    "bellPlaying": "Bell...",
+    "bellPaused": "Bell paused.",
+    "pauseBefore": "Pause before sutra {number}.",
+    "pauseAfter": "Pause after sutra {number}.",
+    "pauseBeforePaused": "Pause before the sutra suspended.",
+    "pauseAfterPaused": "Pause after the sutra suspended.",
+    "completed": "Playback complete.",
+    "trackStatus": "{state}: sutra {number} · {current} of {total}",
+    "playingState": "Playing",
+    "pausedState": "Paused",
+    "replayingState": "Replaying",
+    "replayPausedState": "Replay paused",
+    "replayStatus": "{state}: sutra {number}",
+    "noSutras": "No sutras available."
+  },
+  "verification": {
+    "title": "Self-test",
+    "selectionLabel": "Selection",
+    "allOption": "All sutras",
+    "chapterOption": "One chapter",
+    "rangeOption": "Range",
+    "chapterLabel": "Chapter",
+    "fromLabel": "From",
+    "toLabel": "To",
+    "start": "Start",
+    "next": "Next sutra",
+    "hint": "Hint",
+    "showSolution": "Show answer",
+    "ready": "Choose a selection, then press Start.",
+    "prompt": "Recall sutra {number}",
+    "hintLabel": "Hint",
+    "solutionLabel": "Answer",
+    "meaningLabel": "Meaning:",
+    "playLabel": "Play the answer to sutra {number}",
+    "noSutras": "No sutras available for this selection.",
+    "untranslatedMeaning": "The full meaning of this sutra is available in Italian."
   }
 }

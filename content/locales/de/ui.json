@@ -6,10 +6,21 @@
   },
   "cover": {
     "kicker": "Die Yoga Sutras von Patanjali",
-    "chapterCount": "{chapter} · {sutras}"
+    "chapterCount": "{chapter} · {sutras}",
+    "authorLabel": "Autoren:",
+    "authorSeparator": "und",
+    "voiceLabel": "Stimme:",
+    "importantNoteTitle": "Wichtiger Hinweis",
+    "importantNote": "Die Sutras werden von Guruji Vijay Kumar gesungen. Falls du Ungenauigkeiten oder Fehler findest, liegt die Verantwortung allein und ausschließlich bei mir. Nutze dieses Hilfsmittel als Lernhilfe und mit der gebotenen Aufmerksamkeit. -- Marco Buttu",
+    "homeCount": "{chapters} Kapitel · {sutras} Sutras"
   },
   "home": {
-    "chapterLabel": "Kapitel {chapter}"
+    "chapterLabel": "Kapitel {chapter}",
+    "studyTitle": "Lernen",
+    "studyDescription": "Wähle ein Kapitel aus, um die Sutras zu lesen, anzuhören und zu lernen.",
+    "sutraCount": "{sutras} Sutras",
+    "continuousTitle": "Fortlaufende Rezitation",
+    "continuousDescription": "Wähle ein Kapitel, alle Sutras oder einen Bereich aus und höre sie der Reihe nach an, einmal oder in einer Schleife."
   },
   "navigation": {
     "home": "Zur Startseite",
@@ -19,7 +30,8 @@
     "chapterPosition": "Kapitel {chapter} von {total}",
     "languageLabel": "Sprache",
     "languageAvailability": "Kapitel {chapters}",
-    "untranslatedNotice": "Diese Seite ist derzeit auf Italienisch verfügbar. Die Kapitel kannst du auf Deutsch lesen."
+    "untranslatedNotice": "Diese Seite ist derzeit auf Italienisch verfügbar. Die Kapitel kannst du auf Deutsch lesen.",
+    "moreLanguages": "Weitere Sprachen"
   },
   "chapter": {
     "aboutTitle": "Über dieses Kapitel",
@@ -34,7 +46,9 @@
     "wordsLabel": "Wörter:",
     "meaningLabel": "Bedeutung:",
     "explanationLabel": "Erläuterung",
-    "playLabel": "Sutra {number} anhören"
+    "playLabel": "Sutra {number} anhören",
+    "pronunciationHelpLabel": "Aussprachehilfe lesen",
+    "pronunciationHelp": "Annäherung: Die Audioaufnahme bleibt die Referenz. Alle Buchstaben hörbar sprechen; Bindestriche gliedern und zeigen keine Betonung. a kurz und entspannt; i und u kurz; aa, ii, uu, ee und oo sind lange, reine Vokale; ai und au als Gleitlaute. sch wie Schule, tsch wie Tschechien, dsch wie Dschungel, nj wie in Cognac, j wie ja, w wie Wasser, g immer wie gut, s immer stimmlos wie in Bus; r gerollt. k/t/p ohne Luftstoß sprechen; b/d/g bleiben auch am Silben- und Wortende stimmhaft, ohne Auslautverhärtung. h ist hörbar: kh, th, dh, ph, bh und tschh ergänzen den Konsonanten um einen Luftstoß, ph ist kein f. ṛ: vokalisches r, ungefähr kurzes ri; ṭ, ḍ, ṇ und ṣ mit zurückgebogener Zunge, ṣ ähnlich sch; ng nasal wie in lang, ohne eigenes g; ṁ/ṃ: nasaler Ausklang; ḥ: abschließender Hauch. Doppelte Konsonanten länger halten."
   },
   "audio": {
     "seekLabel": "Audioposition von Sutra {number}",
@@ -42,9 +56,70 @@
     "play": "Anhören",
     "pause": "Pause",
     "openingLabel": "{title}, {chapter}",
-    "closingLabel": "{title}, {chapter}"
+    "closingLabel": "{title}, {chapter}",
+    "seekSequenceLabel": "Audioposition des aktuellen Sutras"
   },
   "errors": {
-    "singlePlayback": "Die Audiodatei kann nicht abgespielt werden."
+    "singlePlayback": "Die Audiodatei kann nicht abgespielt werden.",
+    "sequenceTrack": "Sutra {number} kann nicht abgespielt werden.",
+    "bellCue": "Die Glocke kann nicht abgespielt werden.",
+    "resume": "Die Wiedergabe kann nicht fortgesetzt werden.",
+    "missingContent": "Die Daten der App sind nicht verfügbar."
+  },
+  "continuous": {
+    "chapterLabel": "Kapitel",
+    "selectionLabel": "Auswahl",
+    "allOption": "Alle Sutras",
+    "rangeOption": "Bereich",
+    "fromLabel": "Von",
+    "toLabel": "Bis",
+    "repeatLabel": "In Endlosschleife wiederholen",
+    "bellLabel": "Glocke",
+    "repetitionPauseLabel": "Pause zum Üben",
+    "pauseNoneOption": "Keine",
+    "pauseBeforeOption": "Davor",
+    "pauseAfterOption": "Danach",
+    "start": "Starten",
+    "pause": "Pausieren",
+    "resume": "Fortsetzen",
+    "stop": "Beenden",
+    "repeatCurrent": "Noch einmal abspielen",
+    "ready": "Bereit zur Wiedergabe.",
+    "bellPlaying": "Die Glocke erklingt...",
+    "bellPaused": "Glocke pausiert.",
+    "pauseBefore": "Übungspause vor Sutra {number}.",
+    "pauseAfter": "Übungspause nach Sutra {number}.",
+    "pauseBeforePaused": "Übungspause vor dem Sutra angehalten.",
+    "pauseAfterPaused": "Übungspause nach dem Sutra angehalten.",
+    "completed": "Wiedergabe abgeschlossen.",
+    "trackStatus": "{state}: Sutra {number} · {current} von {total}",
+    "playingState": "Wiedergabe läuft",
+    "pausedState": "Pausiert",
+    "replayingState": "Erneute Wiedergabe läuft",
+    "replayPausedState": "Erneute Wiedergabe pausiert",
+    "replayStatus": "{state}: Sutra {number}",
+    "noSutras": "Keine Sutras verfügbar."
+  },
+  "verification": {
+    "untranslatedMeaning": "Die vollständige Bedeutung dieses Sutras ist auf Italienisch verfügbar.",
+    "title": "Selbsttest",
+    "selectionLabel": "Auswahl",
+    "allOption": "Alle Sutras",
+    "chapterOption": "Ein Kapitel",
+    "rangeOption": "Bereich",
+    "chapterLabel": "Kapitel",
+    "fromLabel": "Von",
+    "toLabel": "Bis",
+    "start": "Beginnen",
+    "next": "Nächstes Sutra",
+    "hint": "Hinweis",
+    "showSolution": "Lösung anzeigen",
+    "ready": "Wähle die Sutras aus und drücke Beginnen.",
+    "prompt": "Erinnere dich an Sutra {number}",
+    "hintLabel": "Hinweis",
+    "solutionLabel": "Lösung",
+    "meaningLabel": "Bedeutung:",
+    "playLabel": "Lösung zu Sutra {number} anhören",
+    "noSutras": "Für diese Auswahl sind keine Sutras verfügbar."
   }
 }

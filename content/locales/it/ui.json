@@ -11,7 +11,8 @@
     "importantNoteTitle": "Nota importante",
     "importantNote": "I sutra sono cantati da Guruji Vijay Kumar. Se trovi imprecisioni o errori, la colpa è solo ed esclusivamente mia. Usa questo strumento come una guida per lo studio, con la dovuta consapevolezza. -- Marco Buttu",
     "homeCount": "{chapters} capitoli · {sutras} sutra",
-    "chapterCount": "{chapter} · {sutras}"
+    "chapterCount": "{chapter} · {sutras}",
+    "authorSeparator": "e"
   },
   "home": {
     "studyTitle": "Studio",
@@ -29,7 +30,8 @@
     "chapterPosition": "Capitolo {chapter} di {total}",
     "languageLabel": "Lingua",
     "languageAvailability": "capitoli {chapters}",
-    "untranslatedNotice": "Questa pagina è disponibile in italiano. Le altre lingue sono disponibili solo nei capitoli già tradotti."
+    "untranslatedNotice": "Questa pagina è disponibile in italiano. Le altre lingue sono disponibili solo nei capitoli già tradotti.",
+    "moreLanguages": "Altre lingue"
   },
   "chapter": {
     "aboutTitle": "Il capitolo",
@@ -44,7 +46,9 @@
     "wordsLabel": "Parole:",
     "meaningLabel": "Significato:",
     "explanationLabel": "Spiegazione",
-    "playLabel": "Riproduci il sutra {number}"
+    "playLabel": "Riproduci il sutra {number}",
+    "pronunciationHelpLabel": "Come leggere la pronuncia",
+    "pronunciationHelp": "Guida approssimativa: ascolta sempre l'audio. I trattini separano le sillabe, non indicano l'accento. aa/ii/uu durano il doppio di a/i/u; anche e/o/ai/au sono lunghe (e/o pure). c/ci (anche c finale) e g/gi sono dolci come in cena/ciao e giro/gioco; gh, gʰ e k sono duri. sc/sci e sh = sc di scena/sciame (sanscrito ś); sh mantiene questo suono davanti a consonante o a fine parola; ṣ è simile ma con lingua arretrata, s è sorda come in sole. i davanti a vocale e y valgono la i di ieri; j = g di giro, ñ = gn di gnomo, ṅ = n di anche. ṛ è una r sillabica, senza aggiungere una i piena. ṭ/ḍ/ṇ richiedono la punta della lingua arretrata; t/d sono dentali. ʰ indica un soffio subito dopo la consonante, senza una vocale aggiunta; h/ḥ sono udibili, ḥ finale è un'espirazione. ṁ indica risonanza nasale; v è intermedia fra v e w. Per questi suoni l'italiano non offre equivalenti esatti."
   },
   "continuous": {
     "chapterLabel": "Capitolo",
@@ -99,7 +103,8 @@
     "solutionLabel": "Soluzione",
     "meaningLabel": "Significato:",
     "playLabel": "Riproduci la soluzione del sutra {number}",
-    "noSutras": "Nessun sutra disponibile per questa selezione."
+    "noSutras": "Nessun sutra disponibile per questa selezione.",
+    "untranslatedMeaning": "Il significato complessivo di questo sutra è disponibile in italiano."
   },
   "audio": {
     "seekLabel": "Posizione audio del sutra {number}",
