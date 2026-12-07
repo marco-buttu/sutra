@@ -37,7 +37,7 @@ for (const locale of locales) for (const embedded of [false,true]) for (const de
     translated.sutras.forEach((sutra,index)=>{
       const article=document.getElementById(sutra.sutraId);
       assert.deepEqual([...article.querySelectorAll('.word-term')].map(e=>e.textContent),Array.from(source.sutras[index].wordMeanings,e=>e.term));
-      assert.equal(article.querySelector('.pronunciation').hidden,false);
+      assert.equal(article.querySelector('.pronunciation').hidden,!details);
       assert.equal(article.querySelector('.pronunciation').textContent,sutra.pronunciation);
       assert.equal(sutra.meaning,null);
       assert.equal(sutra.explanation,null);

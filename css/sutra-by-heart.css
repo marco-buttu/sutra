@@ -1205,13 +1205,6 @@ button {
   line-height: 1.28;
 }
 
-.pronunciation-help {
-  margin: 0 0 26px;
-  font-family: var(--sans);
-  font-size: 13px;
-  line-height: 1.7;
-}
-
 .verification-details-notice {
   display: block;
   margin-top: 6px;
@@ -1221,15 +1214,6 @@ button {
 .verification-meaning-text {
   display: block;
   unicode-bidi: isolate;
-}
-
-.pronunciation-help summary {
-  cursor: pointer;
-  color: var(--muted);
-}
-
-.pronunciation-help p {
-  margin: 10px 0 0;
 }
 
 .pronunciation {

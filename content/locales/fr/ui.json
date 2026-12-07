@@ -46,9 +46,7 @@
     "wordsLabel": "Mots :",
     "meaningLabel": "Sens :",
     "explanationLabel": "Explication",
-    "playLabel": "Écouter le sutra {number}",
-    "pronunciationHelpLabel": "Lire la prononciation",
-    "pronunciationHelp": "Guide approximatif : l'audio reste la référence. Prononcer toutes les lettres, sans voyelles nasales ni lettres muettes ; les tirets aident à découper. a bref et relâché ; i comme ici ; ou comme sous ; â, î, oû prolongés ; é et ô longs ; aï et aou en un seul mouvement. ch comme chat, tch comme tchèque, dj comme Djibouti, gn comme montagne ; g toujours dur, s toujours sourd, r roulé, y comme yoga ; v entre v et w. h s'entend : kh, th, dh, ph, bh, tchh ajoutent un souffle à la consonne, jamais f pour ph. ṛ : r vocalique, proche de ri bref ; ṭ, ḍ, ṇ et ṣ : langue recourbée, ṣ proche de ch ; ng nasal, sans g distinct ; ṁ/ṃ : résonance nasale ; ḥ : souffle final. Les consonnes doubles se tiennent davantage, sauf ss, qui garde simplement le son s."
+    "playLabel": "Écouter le sutra {number}"
   },
   "audio": {
     "seekLabel": "Position audio du sutra {number}",

@@ -137,7 +137,7 @@ for (const embedded of [false, true]) for (const details of [false, true]) {
     assert.match(document.querySelector('#sutra_1_02 .words').textContent, /mente/);
     assert.match(document.querySelector('#sutra_1_12 .words').textContent, /desapego/);
     assert.match(document.querySelector('#sutra_1_51 .words').textContent, /sin semilla/);
-    assert.equal(document.querySelector('#sutra_1_02 .pronunciation').hidden, false);
+    assert.equal(document.querySelector('#sutra_1_02 .pronunciation').hidden, !details);
     if (details) {
       assert.equal(document.querySelector('#sutra_1_02 .meaning').lang, 'it');
       assert.match(document.querySelector('#sutra_1_02 .meaning').textContent, /Lo yoga/);
@@ -155,7 +155,7 @@ for (const embedded of [false, true]) for (const details of [false, true]) {
     assert.equal(document.querySelectorAll('.sutra').length, 55);
     assert.match(document.querySelector('#sutra_2_01 .words').textContent, /disciplina, ascesis/);
     assert.match(document.querySelector('#sutra_2_55 .words').textContent, /dominio, control/);
-    assert.equal(document.querySelector('#sutra_2_01 .pronunciation').hidden, false);
+    assert.equal(document.querySelector('#sutra_2_01 .pronunciation').hidden, !details);
     if (details) {
       assert.equal(document.querySelector('#sutra_2_01 .meaning').lang, 'it');
       assert.match(document.querySelector('#sutra_2_01 .meaning').textContent, /La disciplina/);

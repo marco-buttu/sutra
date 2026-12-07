@@ -201,7 +201,7 @@
       return `<a ${primary ? 'class="language-primary"' : ""} href="${escapeHtml(url.href)}" lang="${escapeHtml(locale)}" dir="auto" hreflang="${escapeHtml(locale)}" ${locale === currentLocale ? 'aria-current="true"' : ""}>${escapeHtml(name)}</a>`;
     }
     const primaryLocales = ["en", "it"].filter((locale) => catalog.supportedLocales.includes(locale));
-    const orderedLocales = [...new Set(["fr", "es", "zh-CN", "fa", "de", ...catalog.supportedLocales])]
+    const orderedLocales = [...new Set(["fr", "es", "zh-CN", "de", "fa", ...catalog.supportedLocales])]
       .filter((locale) => catalog.supportedLocales.includes(locale) && !primaryLocales.includes(locale));
     const secondaryActive = orderedLocales.includes(currentLocale);
     const menuLabel = secondaryActive
@@ -493,7 +493,7 @@
         <div class="sutra-content">
           ${audioProgressMarkup(sutra.audio, message("sutra.playLabel", {number: sutra.number}), message("audio.seekLabel", {number: sutra.number}))}
           <p class="sanskrit" lang="sa-Latn" dir="ltr">${escapeHtml(sutra.sanskrit)}</p>
-          <p class="pronunciation" dir="ltr">${escapeHtml(sutra.pronunciation)}</p>
+          <p class="pronunciation" dir="ltr"${showDetails ? "" : " hidden"}>${escapeHtml(sutra.pronunciation)}</p>
           <p class="words"><span class="label">${escapeHtml(message("sutra.wordsLabel"))}</span> ${wordsMarkup(sutra.wordMeanings)}</p>
           ${showDetails ? `<p class="meaning" lang="${escapeHtml(detailsLocale)}" dir="${textDirection(detailsLocale)}"><span class="label" lang="${escapeHtml(currentLocale)}" dir="auto">${escapeHtml(message("sutra.meaningLabel"))}</span> ${escapeHtml(sutra.meaning)}</p>` : ""}
           ${explanationMarkup(sutra.explanation, detailsLocale)}
@@ -554,11 +554,6 @@
           <span class="document-heading-title">${escapeHtml(chapter.title)}</span>
           <span class="document-heading-detail">${escapeHtml(message("chapter.documentDetail"))}</span>
         </div>
-
-        <details class="pronunciation-help">
-          <summary>${escapeHtml(message("sutra.pronunciationHelpLabel"))}</summary>
-          <p lang="${escapeHtml(currentLocale)}" dir="${textDirection(currentLocale)}">${escapeHtml(message("sutra.pronunciationHelp"))}</p>
-        </details>
 
         <div class="sutra-list">
           ${chapter.sutras.map((sutra) => sutraMarkup(sutra, chapter.detailsLocale || currentLocale)).join("")}

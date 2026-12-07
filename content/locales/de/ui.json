@@ -46,9 +46,7 @@
     "wordsLabel": "Wörter:",
     "meaningLabel": "Bedeutung:",
     "explanationLabel": "Erläuterung",
-    "playLabel": "Sutra {number} anhören",
-    "pronunciationHelpLabel": "Aussprachehilfe lesen",
-    "pronunciationHelp": "Annäherung: Die Audioaufnahme bleibt die Referenz. Alle Buchstaben hörbar sprechen; Bindestriche gliedern und zeigen keine Betonung. a kurz und entspannt; i und u kurz; aa, ii, uu, ee und oo sind lange, reine Vokale; ai und au als Gleitlaute. sch wie Schule, tsch wie Tschechien, dsch wie Dschungel, nj wie in Cognac, j wie ja, w wie Wasser, g immer wie gut, s immer stimmlos wie in Bus; r gerollt. k/t/p ohne Luftstoß sprechen; b/d/g bleiben auch am Silben- und Wortende stimmhaft, ohne Auslautverhärtung. h ist hörbar: kh, th, dh, ph, bh und tschh ergänzen den Konsonanten um einen Luftstoß, ph ist kein f. ṛ: vokalisches r, ungefähr kurzes ri; ṭ, ḍ, ṇ und ṣ mit zurückgebogener Zunge, ṣ ähnlich sch; ng nasal wie in lang, ohne eigenes g; ṁ/ṃ: nasaler Ausklang; ḥ: abschließender Hauch. Doppelte Konsonanten länger halten."
+    "playLabel": "Sutra {number} anhören"
   },
   "audio": {
     "seekLabel": "Audioposition von Sutra {number}",

@@ -46,9 +46,7 @@
     "wordsLabel": "Words:",
     "meaningLabel": "Meaning:",
     "explanationLabel": "Explanation",
-    "playLabel": "Play sutra {number}",
-    "pronunciationHelpLabel": "How to read the pronunciation",
-    "pronunciationHelp": "Approximate guide: always follow the audio. Hyphens divide syllables, not stress. uh = a in about; aa = a in father, i = i in bit, ee = ee in see, u = u in put, oo = oo in food. aa/ee/oo last twice as long as short vowels; ay/oh are long, pure e/o sounds without the English glide; ai = i in aisle, ow = ow in cow. ch/j/sh approximate Sanskrit c/j/ś; ṣ is sh with the tongue tip curled back, s is unvoiced as in see. Plain k/t/p have no puff of air; r is tapped or rolled with the tongue tip. g is always hard; y = y in yes, ny = n+y, ng = ng in sing. ṛ is a syllabic r, without a full added i; ṭ/ḍ/ṇ use a curled-back tongue tip, t/d touch the teeth. ʰ marks a breath release immediately after a stop: tʰ is t plus breath, never th in thin; pʰ is p plus breath, never f. h/ḥ are audible; final ḥ is a breath release. ṁ marks nasal resonance; v lies between English v and w. These are approximations, not exact English equivalents."
+    "playLabel": "Play sutra {number}"
   },
   "audio": {
     "seekLabel": "Audio position for sutra {number}",

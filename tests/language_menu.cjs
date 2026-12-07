@@ -14,7 +14,7 @@ for(const embedded of [false,true])for(const query of ['#chapter=1','?lang=it#ch
   const d=dom.window.document,nav=d.querySelector('.language-switcher');
   assert.equal(d.querySelector('.cover-inner').lastElementChild,nav,'Language picker must be last in cover');
   assert.deepEqual([...nav.querySelectorAll(':scope > .language-primary')].map(e=>e.lang),['en','it']);
-  assert.deepEqual([...nav.querySelector('.language-options').children].map(e=>e.lang),['fr','es','zh-CN','fa','de']);
+  assert.deepEqual([...nav.querySelector('.language-options').children].map(e=>e.lang),['fr','es','zh-CN','de','fa']);
   assert.equal(nav.children.length,3,'Only two primary languages plus the menu');
   const menu=nav.querySelector('details'),summary=menu.querySelector('summary');
   assert.equal(menu.open,false);

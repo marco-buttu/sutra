@@ -5,9 +5,9 @@ const {JSDOM} = require('jsdom');
 const root = path.resolve(__dirname, '..');
 const bundle = fs.readFileSync(path.join(root, 'data/content.bundle.js'), 'utf8');
 const app = fs.readFileSync(path.join(root, 'js/sutra-by-heart.js'), 'utf8');
-for (const embedded of [false, true]) for (const locale of ['it','en','fr','es','de','zh-CN','fa']) {
+for (const details of [false, true]) for (const embedded of [false, true]) for (const locale of ['it','en','fr','es','de','zh-CN','fa']) {
   const dom = new JSDOM(embedded ? fs.readFileSync(path.join(root, 'dist/sutra_by_heart_embedded.html'), 'utf8') : '<div id="app"></div>', {
-    url: `https://example.org/sutra/?lang=${locale}#chapter=1`,
+    url: `https://example.org/sutra/?lang=${locale}${details ? '&approfondimenti=1' : ''}#chapter=1`,
     runScripts: embedded ? 'dangerously' : 'outside-only',
     beforeParse(w) { w.scrollTo = () => {}; w.Audio = class extends w.EventTarget { pause() {} load() {} removeAttribute() {} }; }
   });
@@ -18,15 +18,12 @@ for (const embedded of [false, true]) for (const locale of ['it','en','fr','es',
     for (const chapter of [1,2]) {
       if (chapter === 2) { w.location.hash = 'chapter=2'; w.dispatchEvent(new w.HashChangeEvent('hashchange')); }
       const localized = data.locales[locale].chapters.find(c => c.chapterId === `chapter_${chapter}`);
-      const help = d.querySelector('.pronunciation-help');
-      assert.equal(help.open, false, 'Pronunciation legend starts collapsed');
-      assert.equal(help.querySelector('p').lang, locale);
-      assert.equal(help.querySelector('p').textContent, data.locales[locale].ui.sutra.pronunciationHelp);
-      assert.ok(help.querySelector('p').textContent.length > 80, 'Readers need a localized convention explanation');
-      help.querySelector('summary').click(); assert.equal(help.open, true);
+      assert.equal(d.querySelector('.pronunciation-help'), null);
+      assert.equal(data.locales[locale].ui.sutra.pronunciationHelpLabel, undefined);
+      assert.equal(data.locales[locale].ui.sutra.pronunciationHelp, undefined);
       for (const sutra of localized.sutras) {
         const article = d.getElementById(sutra.sutraId), guide = article.querySelector('.pronunciation');
-        assert.equal(guide.hidden, false);
+        assert.equal(guide.hidden, !details);
         assert.equal(guide.dir, 'ltr', 'Latin pronunciation aids remain LTR in Persian');
         assert.equal(guide.previousElementSibling.className, 'sanskrit');
         assert.equal(guide.textContent, sutra.pronunciation);
@@ -35,10 +32,10 @@ for (const embedded of [false, true]) for (const locale of ['it','en','fr','es',
         assert.equal(article.querySelector('.sanskrit').textContent, canonical.sanskrit);
         assert.equal(sutra.pronunciation.split(/\s+/).length, canonical.sanskrit.split(/\s+/).length);
         assert.equal(Array.from(sutra.hintPronunciations).join(' '), sutra.pronunciation);
-        assert.equal(article.querySelector('.meaning'), null);
-        assert.equal(article.querySelector('.sutra-explanation'), null);
+        assert.equal(!!article.querySelector('.meaning'), details);
+        assert.equal(!!article.querySelector('.sutra-explanation'), details);
       }
     }
   } finally { dom.window.close(); }
 }
-console.log('Localized pronunciation, legends and hint alignment passed for both chapters, seven languages, and both builds.');
+console.log('Hidden-only pronunciation, removed legends and hint alignment passed for both chapters, seven languages, and both builds.');

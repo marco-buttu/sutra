@@ -46,9 +46,7 @@
     "wordsLabel": "Palabras:",
     "meaningLabel": "Significado:",
     "explanationLabel": "Explicación",
-    "playLabel": "Escuchar el sutra {number}",
-    "pronunciationHelpLabel": "Cómo leer la pronunciación",
-    "pronunciationHelp": "Guía aproximada: el audio es la referencia. Se pronuncian todas las letras; los guiones ayudan a segmentar y no marcan acentos. a breve y relajada; i, u como en español; aa, ii, uu, ee y oo son vocales largas, sin separarlas; ai y au en un solo movimiento. ch como chico; sh como en el préstamo show; dj como d seguida de la j inglesa de jazz, en un solo sonido; g siempre como gato, s siempre sorda, y como una i breve; v entre la v inglesa y u, no b; r suave. h se oye: kh, th, dh, ph, bh y chh añaden aire a la consonante, nunca f para ph. ṛ: r vocálica, aproximable a ri breve; ṭ, ḍ, ṇ y ṣ: lengua curvada hacia atrás, ṣ próxima a sh; ng nasal, sin g separada; ṁ/ṃ: resonancia nasal; ḥ: soplo final. Las consonantes dobles se sostienen más."
+    "playLabel": "Escuchar el sutra {number}"
   },
   "audio": {
     "seekLabel": "Posición del audio del sutra {number}",

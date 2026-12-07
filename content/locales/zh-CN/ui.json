@@ -46,9 +46,7 @@
     "wordsLabel": "词义：",
     "meaningLabel": "经文大意：",
     "explanationLabel": "讲解",
-    "playLabel": "播放经文 {number}",
-    "pronunciationHelpLabel": "发音辅助说明",
-    "pronunciationHelp": "这是参考汉语拼音习惯的梵语拉丁字母辅助读法，并非完整拼音，也不标汉语声调。j、q、x分别近似拼音j、q、x；dj是j的浊音（声带振动），djh再送气；sh近似拼音sh。a是短促的中央元音[ɐ~ə]，不是拼音a；aa、ii、uu分别是长a、i、u，约为短音两倍；i始终近似衣，不是拼音zhi、shi中的韵母；u读乌，不读ü；e、o是长的单元音，不按拼音e读，也不滑向ei、ou；ai、au连读。k、t、p不送气，kh、th、ph送气；g、d、b是浊音，不同于拼音g、d、b，gh、dh、bh仍是浊音并送气；ṭh、ḍh也送气；h不可另读一个音节。ṭ、ḍ、ṇ须卷舌，t、d、n舌尖触上齿；ṛ是能自成音节的r，不是ri，也不是拼音r；r用舌尖轻弹；v近似v与w之间的音，不是ü。ng是鼻音，ny是舌面鼻音，均不另加元音；ṁ（亦写作ṃ）表示鼻音，随相邻音调整；ḥ表示轻呼气。连续辅音之间不加元音，双写辅音要延长；连字符仅分隔词内部分。以上均为辅助近似，细节请对照音频。"
+    "playLabel": "播放经文 {number}"
   },
   "audio": {
     "seekLabel": "经文 {number} 的播放进度",
