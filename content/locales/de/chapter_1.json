@@ -1,0 +1,1642 @@
+{
+  "locale": "de",
+  "chapterId": "chapter_1",
+  "title": "Samadhi Pada",
+  "subtitle": "Wortbedeutungen",
+  "description": null,
+  "sutras": [
+    {
+      "sutraId": "sutra_1_01",
+      "pronunciation": "a-tha yo-gā-nu-śā-sa-nam",
+      "initialPronunciation": "a-tha",
+      "wordMeanings": [
+        {
+          "term": "atha",
+          "meaning": "jetzt"
+        },
+        {
+          "term": "yoga",
+          "meaning": "Yoga"
+        },
+        {
+          "term": "anuśāsanam",
+          "meaning": "systematische Unterweisung, Darlegung"
+        }
+      ],
+      "meaning": null,
+      "explanation": null,
+      "hintPronunciations": [
+        "a-tha",
+        "yo-gā-nu-śā-sa-nam"
+      ]
+    },
+    {
+      "sutraId": "sutra_1_02",
+      "pronunciation": "yo-gaś cit-ta-vṛt-ti-ni-ro-dhaḥ",
+      "initialPronunciation": "yo-gaś",
+      "hintPronunciations": [
+        "yo-gaś",
+        "cit-ta-vṛt-ti-ni-ro-dhaḥ"
+      ],
+      "wordMeanings": [
+        {
+          "term": "yogaḥ",
+          "meaning": "Yoga"
+        },
+        {
+          "term": "citta",
+          "meaning": "Geist"
+        },
+        {
+          "term": "vṛtti",
+          "meaning": "Bewegungen des Geistes"
+        },
+        {
+          "term": "nirodhaḥ",
+          "meaning": "Zur-Ruhe-Kommen"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_03",
+      "pronunciation": "ta-dā dra-shṭuḥ sva-rū-pe a-va-sthā-nam",
+      "initialPronunciation": "ta-dā",
+      "wordMeanings": [
+        {
+          "term": "tadā",
+          "meaning": "dann"
+        },
+        {
+          "term": "draṣṭuḥ",
+          "meaning": "des Sehenden, des Zeugen"
+        },
+        {
+          "term": "svarūpe",
+          "meaning": "in der eigenen Natur"
+        },
+        {
+          "term": "avasthānam",
+          "meaning": "das Verweilen, das Sichfestigen"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_04",
+      "pronunciation": "vrit-ti sā-rū-pyam i-ta-ra-tra",
+      "initialPronunciation": "vrit-ti",
+      "hintPronunciations": [
+        "vrit-ti sā-rū-pyam",
+        "i-ta-ra-tra"
+      ],
+      "wordMeanings": [
+        {
+          "term": "vṛtti",
+          "meaning": "die mentalen Bewegungen"
+        },
+        {
+          "term": "sārūpyam",
+          "meaning": "die Identifikation, das Annehmen derselben Form"
+        },
+        {
+          "term": "itaratra",
+          "meaning": "andernfalls, in den anderen Zuständen"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_05",
+      "pronunciation": "vrit-ta-yaḥ pan-cha-tay-yaḥ kliṣ-ṭā a-kliṣ-ṭāḥ",
+      "initialPronunciation": "vrit-ta-yaḥ",
+      "wordMeanings": [
+        {
+          "term": "vṛttayaḥ",
+          "meaning": "die Veränderungen des Geistes"
+        },
+        {
+          "term": "pañcatayyaḥ",
+          "meaning": "von fünf Arten"
+        },
+        {
+          "term": "kliṣṭāḥ",
+          "meaning": "leidbringend, mit den leidbringenden Faktoren verbunden"
+        },
+        {
+          "term": "akliṣṭāḥ",
+          "meaning": "nicht leidbringend, ohne Verbindung zu den leidbringenden Faktoren"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_06",
+      "pronunciation": "pra-mā-ṇa vi-par-ya-ya vi-kal-pa ni-drā smri-ta-yaḥ",
+      "initialPronunciation": "pra-mā-ṇa",
+      "wordMeanings": [
+        {
+          "term": "pramāṇa",
+          "meaning": "gültige Erkenntnis"
+        },
+        {
+          "term": "viparyaya",
+          "meaning": "Irrtum"
+        },
+        {
+          "term": "vikalpa",
+          "meaning": "begriffliche Konstruktion"
+        },
+        {
+          "term": "nidrā",
+          "meaning": "Schlaf"
+        },
+        {
+          "term": "smṛtayaḥ",
+          "meaning": "Erinnerungen"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_07",
+      "pronunciation": "prat-yak-sha a-nu-mā-na ā-ga-māḥ pra-mā-ṇā-ni",
+      "initialPronunciation": "prat-yak-sha",
+      "wordMeanings": [
+        {
+          "term": "pratyakṣa",
+          "meaning": "unmittelbare Wahrnehmung"
+        },
+        {
+          "term": "anumāna",
+          "meaning": "Schlussfolgerung"
+        },
+        {
+          "term": "āgamāḥ",
+          "meaning": "glaubwürdiges Zeugnis"
+        },
+        {
+          "term": "pramāṇāni",
+          "meaning": "Mittel gültiger Erkenntnis"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_08",
+      "pronunciation": "vi-par-ya-yo mith-yā jñā-nam a-ta-drū-pa pra-ti-ṣṭham",
+      "initialPronunciation": "vi-par-ya-yo",
+      "hintPronunciations": [
+        "vi-par-ya-yo",
+        "mith-yā jñā-nam",
+        "a-ta-drū-pa",
+        "pra-ti-ṣṭham"
+      ],
+      "wordMeanings": [
+        {
+          "term": "viparyayaḥ",
+          "meaning": "Irrtum"
+        },
+        {
+          "term": "mithyā",
+          "meaning": "falsch"
+        },
+        {
+          "term": "jñānam",
+          "meaning": "Erkenntnis"
+        },
+        {
+          "term": "atadrūpa",
+          "meaning": "der tatsächlichen Gestalt nicht entsprechend"
+        },
+        {
+          "term": "pratiṣṭham",
+          "meaning": "gegründet"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_09",
+      "pronunciation": "śab-da jñā-na a-nu-pā-tī va-stu śūn-yo vi-kal-paḥ",
+      "initialPronunciation": "śab-da",
+      "hintPronunciations": [
+        "śab-da jñā-na",
+        "a-nu-pā-tī",
+        "va-stu śūn-yo",
+        "vi-kal-paḥ"
+      ],
+      "wordMeanings": [
+        {
+          "term": "śabda",
+          "meaning": "Wort"
+        },
+        {
+          "term": "jñāna",
+          "meaning": "Erkenntnis"
+        },
+        {
+          "term": "anupātī",
+          "meaning": "folgend"
+        },
+        {
+          "term": "vastu",
+          "meaning": "wirklicher Gegenstand"
+        },
+        {
+          "term": "śūnyaḥ",
+          "meaning": "frei von, leer"
+        },
+        {
+          "term": "vikalpaḥ",
+          "meaning": "begriffliche Konstruktion"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_10",
+      "pronunciation": "a-bhā-va prat-ya-ya ā-lam-ba-nā vrit-tir ni-drā",
+      "initialPronunciation": "a-bhā-va",
+      "wordMeanings": [
+        {
+          "term": "abhāva",
+          "meaning": "Abwesenheit"
+        },
+        {
+          "term": "pratyaya",
+          "meaning": "Erkenntnisinhalt, mentaler Inhalt"
+        },
+        {
+          "term": "ālambanā",
+          "meaning": "als Grundlage habend"
+        },
+        {
+          "term": "vṛttiḥ",
+          "meaning": "mentale Bewegung"
+        },
+        {
+          "term": "nidrā",
+          "meaning": "Schlaf"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_11",
+      "pronunciation": "a-nu-bhū-ta vi-sha-ya a-sam-pra-mo-shaḥ smri-tiḥ",
+      "initialPronunciation": "a-nu-bhū-ta",
+      "wordMeanings": [
+        {
+          "term": "anubhūta",
+          "meaning": "erfahren"
+        },
+        {
+          "term": "viṣaya",
+          "meaning": "Gegenstand"
+        },
+        {
+          "term": "asaṁpramoṣaḥ",
+          "meaning": "Nichtverlorengehen, Bewahrung"
+        },
+        {
+          "term": "smṛtiḥ",
+          "meaning": "Erinnerung"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_12",
+      "pronunciation": "ab-hyā-sa vai-rāg-yā-bhyām tan ni-ro-dhah",
+      "initialPronunciation": "ab-hyā-sa",
+      "wordMeanings": [
+        {
+          "term": "abhyāsa-vairāgyābhyām",
+          "meaning": "durch Übung und Nichtanhaften"
+        },
+        {
+          "term": "tat",
+          "meaning": "ihrer, jener mentalen Bewegungen"
+        },
+        {
+          "term": "nirodhaḥ",
+          "meaning": "Zur-Ruhe-Kommen, Aufhören"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_13",
+      "pronunciation": "ta-tra sthi-tau yat-no ab-hyā-saḥ",
+      "initialPronunciation": "ta-tra",
+      "wordMeanings": [
+        {
+          "term": "tatra",
+          "meaning": "darin, in jenem Zustand"
+        },
+        {
+          "term": "sthitau",
+          "meaning": "in der Beständigkeit"
+        },
+        {
+          "term": "yatnaḥ",
+          "meaning": "Bemühung"
+        },
+        {
+          "term": "abhyāsaḥ",
+          "meaning": "Übung"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_14",
+      "pronunciation": "sa tu dīr-gha kā-la nai-ran-tar-ya sat-kā-rā-se-vi-to dṛ-ḍha bhū-miḥ",
+      "initialPronunciation": "sa",
+      "hintPronunciations": [
+        "sa",
+        "tu",
+        "dīr-gha",
+        "kā-la",
+        "nai-ran-tar-ya",
+        "sat-kā-rā-se-vi-to",
+        "dṛ-ḍha bhū-miḥ"
+      ],
+      "wordMeanings": [
+        {
+          "term": "sa",
+          "meaning": "sie"
+        },
+        {
+          "term": "tu",
+          "meaning": "wahrlich"
+        },
+        {
+          "term": "dīrgha",
+          "meaning": "lang"
+        },
+        {
+          "term": "kāla",
+          "meaning": "Zeit"
+        },
+        {
+          "term": "nairantarya",
+          "meaning": "Kontinuität, Ununterbrochenheit"
+        },
+        {
+          "term": "satkāra",
+          "meaning": "Hingabe, Achtung"
+        },
+        {
+          "term": "āsevitaḥ",
+          "meaning": "gepflegt"
+        },
+        {
+          "term": "dṛḍha-bhūmiḥ",
+          "meaning": "fest gegründet"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_15",
+      "pronunciation": "dṛṣ-ṭā-nu-śra-vi-ka vi-sha-ya vi-triṣ-ṇa-sya va-śī-kā-ra sam-jñā vai-rāg-yam",
+      "initialPronunciation": "dṛṣ-ṭā-nu-śra-vi-ka",
+      "wordMeanings": [
+        {
+          "term": "dṛṣṭa",
+          "meaning": "gesehen, erfahren"
+        },
+        {
+          "term": "ānuśravika",
+          "meaning": "mündlich überliefert, auf die Tradition bezogen"
+        },
+        {
+          "term": "viṣaya",
+          "meaning": "Gegenstand"
+        },
+        {
+          "term": "vitṛṣṇasya",
+          "meaning": "dessen, der frei von Durst und Verlangen ist"
+        },
+        {
+          "term": "vaśīkāra",
+          "meaning": "Meisterschaft"
+        },
+        {
+          "term": "saṁjñā",
+          "meaning": "Bezeichnung, Bewusstsein"
+        },
+        {
+          "term": "vairāgyam",
+          "meaning": "Nichtanhaften"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_16",
+      "pronunciation": "tat pa-ram pu-ru-ṣa khyā-ter gu-ṇa vai-triṣ-ṇyam",
+      "initialPronunciation": "tat",
+      "wordMeanings": [
+        {
+          "term": "tat",
+          "meaning": "jenes"
+        },
+        {
+          "term": "param",
+          "meaning": "höchstes"
+        },
+        {
+          "term": "puruṣa",
+          "meaning": "reines Bewusstsein"
+        },
+        {
+          "term": "khyāteḥ",
+          "meaning": "aus der Erkenntnis, aus dem Unterscheidungsvermögen"
+        },
+        {
+          "term": "guṇa",
+          "meaning": "Bestandteile der Natur"
+        },
+        {
+          "term": "vaitṛṣṇyam",
+          "meaning": "Freiheit von Verlangen"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_17",
+      "pronunciation": "vi-tar-ka vi-chā-ra ā-nan-da as-mi-tā rū-pa a-nu-ga-māt sam-praj-ñā-taḥ",
+      "initialPronunciation": "vi-tar-ka",
+      "wordMeanings": [
+        {
+          "term": "vitarka",
+          "meaning": "Untersuchung des grobstofflichen Gegenstands"
+        },
+        {
+          "term": "vicāra",
+          "meaning": "Erforschung des feinstofflichen Gegenstands"
+        },
+        {
+          "term": "ānanda",
+          "meaning": "Glückseligkeit"
+        },
+        {
+          "term": "asmitā",
+          "meaning": "Ichgefühl"
+        },
+        {
+          "term": "rūpa",
+          "meaning": "Form"
+        },
+        {
+          "term": "anugamāt",
+          "meaning": "weil begleitet von"
+        },
+        {
+          "term": "samprajñātaḥ",
+          "meaning": "Samādhi mit klarer Erkenntnis des Gegenstands"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_18",
+      "pronunciation": "vi-rā-ma prat-ya-ya ab-hyā-sa pūr-vaḥ sam-skā-ra śe-ṣo an-yaḥ",
+      "initialPronunciation": "vi-rā-ma",
+      "wordMeanings": [
+        {
+          "term": "virāma",
+          "meaning": "Aufhören"
+        },
+        {
+          "term": "pratyaya",
+          "meaning": "mentaler Inhalt"
+        },
+        {
+          "term": "abhyāsa",
+          "meaning": "Übung"
+        },
+        {
+          "term": "pūrvaḥ",
+          "meaning": "auf ... folgend"
+        },
+        {
+          "term": "saṁskāra",
+          "meaning": "latente Prägungen"
+        },
+        {
+          "term": "śeṣaḥ",
+          "meaning": "Rest"
+        },
+        {
+          "term": "anyaḥ",
+          "meaning": "anderer"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_19",
+      "pronunciation": "bha-va prat-ya-yo vi-de-ha pra-kṛ-ti la-yā-nām",
+      "initialPronunciation": "bha-va",
+      "wordMeanings": [
+        {
+          "term": "bhava",
+          "meaning": "Dasein, Geburtszustand"
+        },
+        {
+          "term": "pratyayaḥ",
+          "meaning": "Bedingung, Ursache"
+        },
+        {
+          "term": "videha",
+          "meaning": "Körperlose"
+        },
+        {
+          "term": "prakṛti",
+          "meaning": "Natur"
+        },
+        {
+          "term": "layānām",
+          "meaning": "derer, die darin aufgegangen sind"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_20",
+      "pronunciation": "śrad-dhā vī-rya smri-ti sa-mā-dhi praj-ñā pūr-va-ka i-ta-re-ṣām",
+      "initialPronunciation": "śrad-dhā",
+      "wordMeanings": [
+        {
+          "term": "śraddhā",
+          "meaning": "Vertrauen, Glaube"
+        },
+        {
+          "term": "vīrya",
+          "meaning": "Kraft, Energie"
+        },
+        {
+          "term": "smṛti",
+          "meaning": "Erinnerung, Achtsamkeit"
+        },
+        {
+          "term": "samādhi",
+          "meaning": "meditative Versenkung"
+        },
+        {
+          "term": "prajñā",
+          "meaning": "unterscheidende Erkenntnis, Weisheit"
+        },
+        {
+          "term": "pūrvakaḥ",
+          "meaning": "auf ... folgend"
+        },
+        {
+          "term": "itareṣām",
+          "meaning": "für die anderen"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_21",
+      "pronunciation": "tī-vra sam-ve-gā-nām ā-san-naḥ",
+      "initialPronunciation": "tī-vra",
+      "wordMeanings": [
+        {
+          "term": "tīvra",
+          "meaning": "intensiv"
+        },
+        {
+          "term": "saṁvegānām",
+          "meaning": "derer, die glühenden Eifer und Antrieb haben"
+        },
+        {
+          "term": "āsannaḥ",
+          "meaning": "nahe"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_22",
+      "pronunciation": "mri-du madh-ya a-dhi-mā-trat-vāt ta-to a-pi vi-śe-ṣaḥ",
+      "initialPronunciation": "mri-du",
+      "wordMeanings": [
+        {
+          "term": "mṛdu",
+          "meaning": "schwach"
+        },
+        {
+          "term": "madhya",
+          "meaning": "mittel"
+        },
+        {
+          "term": "adhimātratvāt",
+          "meaning": "aufgrund des hohen, sehr intensiven Grades"
+        },
+        {
+          "term": "tataḥ",
+          "meaning": "daraus"
+        },
+        {
+          "term": "api",
+          "meaning": "auch"
+        },
+        {
+          "term": "viśeṣaḥ",
+          "meaning": "Unterschied"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_23",
+      "pronunciation": "ī-śva-ra pra-ni-dhā-nād vā",
+      "initialPronunciation": "ī-śva-ra",
+      "wordMeanings": [
+        {
+          "term": "īśvara",
+          "meaning": "der Herr"
+        },
+        {
+          "term": "praṇidhānāt",
+          "meaning": "durch Hingabe, Sichanvertrauen"
+        },
+        {
+          "term": "vā",
+          "meaning": "oder"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_24",
+      "pronunciation": "kle-śa kar-ma vi-pā-ka ā-śa-yair a-pa-rā-mriṣ-ṭaḥ pu-ru-ṣa vi-śe-ṣa ī-śva-raḥ",
+      "initialPronunciation": "kle-śa",
+      "wordMeanings": [
+        {
+          "term": "kleśa",
+          "meaning": "leidbringende Faktoren"
+        },
+        {
+          "term": "karma",
+          "meaning": "Handlungen"
+        },
+        {
+          "term": "vipāka",
+          "meaning": "Reifung, Früchte der Handlungen"
+        },
+        {
+          "term": "āśayaiḥ",
+          "meaning": "latente karmische Speicher"
+        },
+        {
+          "term": "aparāmṛṣṭaḥ",
+          "meaning": "unberührt"
+        },
+        {
+          "term": "puruṣa",
+          "meaning": "reines Bewusstsein"
+        },
+        {
+          "term": "viśeṣaḥ",
+          "meaning": "besonderes"
+        },
+        {
+          "term": "īśvaraḥ",
+          "meaning": "der Herr"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_25",
+      "pronunciation": "ta-tra ni-ra-ti-śa-yam sar-va-jña bī-jam",
+      "initialPronunciation": "ta-tra",
+      "wordMeanings": [
+        {
+          "term": "tatra",
+          "meaning": "in ihm"
+        },
+        {
+          "term": "niratiśayam",
+          "meaning": "unübertroffen, unbegrenzt"
+        },
+        {
+          "term": "sarvajña",
+          "meaning": "allwissend"
+        },
+        {
+          "term": "bījam",
+          "meaning": "Same"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_26",
+      "pronunciation": "sa pūr-ve-ṣām a-pi gu-ruḥ kā-le-na a-na-va-chhe-dāt",
+      "initialPronunciation": "sa",
+      "wordMeanings": [
+        {
+          "term": "sa",
+          "meaning": "er"
+        },
+        {
+          "term": "pūrveṣām",
+          "meaning": "der Früheren, der Vorangegangenen"
+        },
+        {
+          "term": "api",
+          "meaning": "auch"
+        },
+        {
+          "term": "guruḥ",
+          "meaning": "Lehrer"
+        },
+        {
+          "term": "kālena",
+          "meaning": "durch die Zeit"
+        },
+        {
+          "term": "anavacchedāt",
+          "meaning": "weil nicht begrenzt"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_27",
+      "pronunciation": "tas-ya vā-cha-kaḥ pra-na-vaḥ",
+      "initialPronunciation": "tas-ya",
+      "wordMeanings": [
+        {
+          "term": "tasya",
+          "meaning": "seiner"
+        },
+        {
+          "term": "vācakaḥ",
+          "meaning": "Bezeichnung, Ausdruck"
+        },
+        {
+          "term": "praṇavaḥ",
+          "meaning": "heilige Silbe Oṃ"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_28",
+      "pronunciation": "taj ja-pas tad ar-tha bhā-va-nam",
+      "initialPronunciation": "taj",
+      "wordMeanings": [
+        {
+          "term": "tat",
+          "meaning": "jenes, Oṃ"
+        },
+        {
+          "term": "japaḥ",
+          "meaning": "Wiederholung"
+        },
+        {
+          "term": "tad",
+          "meaning": "sein"
+        },
+        {
+          "term": "artha",
+          "meaning": "Bedeutung"
+        },
+        {
+          "term": "bhāvanam",
+          "meaning": "Kontemplation"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_29",
+      "pronunciation": "ta-taḥ prat-yak che-ta-na ad-hi-ga-mo a-pi an-ta-rā-ya a-bhā-vaś cha",
+      "initialPronunciation": "ta-taḥ",
+      "wordMeanings": [
+        {
+          "term": "tataḥ",
+          "meaning": "daraus"
+        },
+        {
+          "term": "pratyak",
+          "meaning": "innerlich, nach innen gewandt"
+        },
+        {
+          "term": "cetana",
+          "meaning": "Bewusstsein"
+        },
+        {
+          "term": "adhigamaḥ",
+          "meaning": "Erlangung, Erkenntnis"
+        },
+        {
+          "term": "api",
+          "meaning": "auch"
+        },
+        {
+          "term": "antarāya",
+          "meaning": "Hindernisse"
+        },
+        {
+          "term": "abhāvaḥ",
+          "meaning": "Abwesenheit"
+        },
+        {
+          "term": "ca",
+          "meaning": "und"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_30",
+      "pronunciation": "vyā-dhi styā-na sam-śa-ya pra-mā-da ā-las-ya a-vi-ra-ti bhrān-ti dar-śa-na a-lab-dha bhū-mi-kat-va a-na-va-sthi-tat-vā-ni chit-ta vik-she-pāḥ te an-ta-rā-yāḥ",
+      "initialPronunciation": "vyā-dhi",
+      "wordMeanings": [
+        {
+          "term": "vyādhi",
+          "meaning": "Krankheit"
+        },
+        {
+          "term": "styāna",
+          "meaning": "Apathie, geistige Trägheit"
+        },
+        {
+          "term": "saṁśaya",
+          "meaning": "Zweifel"
+        },
+        {
+          "term": "pramāda",
+          "meaning": "Nachlässigkeit"
+        },
+        {
+          "term": "ālasya",
+          "meaning": "Faulheit"
+        },
+        {
+          "term": "avirati",
+          "meaning": "Unmäßigkeit, Anhaften an den Sinnen"
+        },
+        {
+          "term": "bhrānti-darśana",
+          "meaning": "falsche Sicht"
+        },
+        {
+          "term": "alabdha-bhūmikatva",
+          "meaning": "Nichterreichen einer Stufe"
+        },
+        {
+          "term": "anavasthitatvāni",
+          "meaning": "Unfähigkeit, auf ihr zu verweilen"
+        },
+        {
+          "term": "citta-vikṣepāḥ",
+          "meaning": "Zerstreuungen des Geistes"
+        },
+        {
+          "term": "te",
+          "meaning": "diese"
+        },
+        {
+          "term": "antarāyāḥ",
+          "meaning": "Hindernisse"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_31",
+      "pronunciation": "duḥ-kha daur-ma-na-sya an-ga-me-ja-yat-va śvā-sa pra-śvā-sā vik-she-pa sa-ha-bhu-vaḥ",
+      "initialPronunciation": "duḥ-kha",
+      "wordMeanings": [
+        {
+          "term": "duḥkha",
+          "meaning": "Leid"
+        },
+        {
+          "term": "daurmanasya",
+          "meaning": "Mutlosigkeit, Niedergeschlagenheit"
+        },
+        {
+          "term": "aṅgamejayatva",
+          "meaning": "Zittern des Körpers"
+        },
+        {
+          "term": "śvāsa",
+          "meaning": "Einatmen"
+        },
+        {
+          "term": "praśvāsa",
+          "meaning": "Ausatmen"
+        },
+        {
+          "term": "vikṣepa",
+          "meaning": "Zerstreuung"
+        },
+        {
+          "term": "sahabhuvaḥ",
+          "meaning": "begleitend"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_32",
+      "pronunciation": "tat pra-ti-ṣe-dhār-tham e-ka tat-tva ab-hyā-saḥ",
+      "initialPronunciation": "tat",
+      "wordMeanings": [
+        {
+          "term": "tat",
+          "meaning": "dessen, dieser Hindernisse"
+        },
+        {
+          "term": "pratiṣedhārtham",
+          "meaning": "um sie zu verhindern"
+        },
+        {
+          "term": "eka",
+          "meaning": "ein"
+        },
+        {
+          "term": "tattva",
+          "meaning": "Prinzip, Wirklichkeit"
+        },
+        {
+          "term": "abhyāsaḥ",
+          "meaning": "Übung"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_33",
+      "pronunciation": "mai-trī ka-ru-ṇā mu-di-tā u-pek-ṣā-ṇām su-kha duḥ-kha puṇ-ya a-puṇ-ya vi-sha-yā-ṇām bhā-va-nā-taḥ chit-ta pra-sā-da-nam",
+      "initialPronunciation": "mai-trī",
+      "wordMeanings": [
+        {
+          "term": "maitrī",
+          "meaning": "Freundschaft"
+        },
+        {
+          "term": "karuṇā",
+          "meaning": "Mitgefühl"
+        },
+        {
+          "term": "muditā",
+          "meaning": "Mitfreude"
+        },
+        {
+          "term": "upekṣāṇām",
+          "meaning": "Gleichmut, Unparteilichkeit"
+        },
+        {
+          "term": "sukha",
+          "meaning": "Glück"
+        },
+        {
+          "term": "duḥkha",
+          "meaning": "Leid"
+        },
+        {
+          "term": "puṇya",
+          "meaning": "Tugend"
+        },
+        {
+          "term": "apuṇya",
+          "meaning": "Untugend"
+        },
+        {
+          "term": "viṣayāṇām",
+          "meaning": "zum Gegenstand habend"
+        },
+        {
+          "term": "bhāvanātaḥ",
+          "meaning": "durch die Pflege"
+        },
+        {
+          "term": "citta-prasādanam",
+          "meaning": "Heiterkeit, Klarheit des Geistes"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_34",
+      "pronunciation": "prach-chhar-da-na vi-dhā-ra-ṇā-bhyām vā prā-ṇa-sya",
+      "initialPronunciation": "prach-chhar-da-na",
+      "wordMeanings": [
+        {
+          "term": "pracchardana-vidhāraṇābhyām",
+          "meaning": "durch Ausatmen und Anhalten"
+        },
+        {
+          "term": "vā",
+          "meaning": "oder"
+        },
+        {
+          "term": "prāṇasya",
+          "meaning": "des Atems, der Lebensenergie"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_35",
+      "pronunciation": "vi-sha-ya-va-tī vā pra-vrit-tir ut-pan-nā ma-na-saḥ sthi-ti ni-ban-dhi-nī",
+      "initialPronunciation": "vi-sha-ya-va-tī",
+      "wordMeanings": [
+        {
+          "term": "viṣayavatī",
+          "meaning": "auf einen Sinnesgegenstand bezogen"
+        },
+        {
+          "term": "vā",
+          "meaning": "oder"
+        },
+        {
+          "term": "pravṛttiḥ",
+          "meaning": "Aktivität, Wahrnehmung"
+        },
+        {
+          "term": "utpannā",
+          "meaning": "entstanden"
+        },
+        {
+          "term": "manasaḥ",
+          "meaning": "des Geistes"
+        },
+        {
+          "term": "sthiti",
+          "meaning": "Beständigkeit"
+        },
+        {
+          "term": "nibandhinī",
+          "meaning": "festigend, stützend"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_36",
+      "pronunciation": "vi-śo-kā vā jyo-tiṣ-ma-tī",
+      "initialPronunciation": "vi-śo-kā",
+      "wordMeanings": [
+        {
+          "term": "viśokā",
+          "meaning": "frei von Leid"
+        },
+        {
+          "term": "vā",
+          "meaning": "oder"
+        },
+        {
+          "term": "jyotiṣmatī",
+          "meaning": "leuchtend, lichtvoll"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_37",
+      "pronunciation": "vī-ta rā-ga vi-sha-yam vā chit-tam",
+      "initialPronunciation": "vī-ta",
+      "wordMeanings": [
+        {
+          "term": "vīta",
+          "meaning": "frei von"
+        },
+        {
+          "term": "rāga",
+          "meaning": "Anhaften"
+        },
+        {
+          "term": "viṣayam",
+          "meaning": "zum Gegenstand habend"
+        },
+        {
+          "term": "vā",
+          "meaning": "oder"
+        },
+        {
+          "term": "cittam",
+          "meaning": "Geist"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_38",
+      "pronunciation": "svap-na ni-drā jñā-na ā-lam-ba-nam vā",
+      "initialPronunciation": "svap-na",
+      "wordMeanings": [
+        {
+          "term": "svapna",
+          "meaning": "Traum"
+        },
+        {
+          "term": "nidrā",
+          "meaning": "Schlaf"
+        },
+        {
+          "term": "jñāna",
+          "meaning": "Erkenntnis"
+        },
+        {
+          "term": "ālambanam",
+          "meaning": "als Grundlage habend"
+        },
+        {
+          "term": "vā",
+          "meaning": "oder"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_39",
+      "pronunciation": "ya-thā a-bhi-ma-ta dhyā-nād vā",
+      "initialPronunciation": "ya-thā",
+      "wordMeanings": [
+        {
+          "term": "yathā",
+          "meaning": "gemäß, wie"
+        },
+        {
+          "term": "abhimata",
+          "meaning": "angenehm, gewählt"
+        },
+        {
+          "term": "dhyānāt",
+          "meaning": "durch Meditation"
+        },
+        {
+          "term": "vā",
+          "meaning": "oder"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_40",
+      "pronunciation": "pa-ra-mā-ṇu pa-ra-ma ma-hat-tva an-taḥ as-ya va-śī-kā-raḥ",
+      "initialPronunciation": "pa-ra-mā-ṇu",
+      "wordMeanings": [
+        {
+          "term": "paramāṇu",
+          "meaning": "kleinstes Atom"
+        },
+        {
+          "term": "parama",
+          "meaning": "das Höchste, das Größte"
+        },
+        {
+          "term": "mahattva",
+          "meaning": "Größe"
+        },
+        {
+          "term": "antaḥ",
+          "meaning": "als Grenze habend"
+        },
+        {
+          "term": "asya",
+          "meaning": "seiner"
+        },
+        {
+          "term": "vaśīkāraḥ",
+          "meaning": "Meisterschaft"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_41",
+      "pronunciation": "kṣī-ṇa vrit-ter a-bhi-jā-ta-sya i-va ma-ṇeḥ gra-hī-tri gra-ha-ṇa grāh-ye-ṣu tat-stha tad an-ja-na-tā sa-mā-pat-tiḥ",
+      "initialPronunciation": "kṣī-ṇa",
+      "wordMeanings": [
+        {
+          "term": "kṣīṇa-vṛtteḥ",
+          "meaning": "des Geistes, dessen Veränderungen abgeschwächt sind"
+        },
+        {
+          "term": "abhijātasya",
+          "meaning": "rein, klar"
+        },
+        {
+          "term": "iva",
+          "meaning": "wie"
+        },
+        {
+          "term": "maṇeḥ",
+          "meaning": "eines Kristalls, eines Edelsteins"
+        },
+        {
+          "term": "grahītṛ",
+          "meaning": "Erkennender"
+        },
+        {
+          "term": "grahaṇa",
+          "meaning": "Erkenntnis, Erkenntnisvorgang"
+        },
+        {
+          "term": "grāhyeṣu",
+          "meaning": "in den erkannten Gegenständen"
+        },
+        {
+          "term": "tat-stha",
+          "meaning": "auf jenem ruhend"
+        },
+        {
+          "term": "tad-añjanatā",
+          "meaning": "Annehmen seiner Farbe oder Form"
+        },
+        {
+          "term": "samāpattiḥ",
+          "meaning": "meditative Versenkung"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_42",
+      "pronunciation": "ta-tra śab-da ar-tha jñā-na vi-kal-paiḥ san-kīr-ṇā sa-vi-tar-kā sa-mā-pat-tiḥ",
+      "initialPronunciation": "ta-tra",
+      "wordMeanings": [
+        {
+          "term": "tatra",
+          "meaning": "darin"
+        },
+        {
+          "term": "śabda",
+          "meaning": "Wort"
+        },
+        {
+          "term": "artha",
+          "meaning": "Gegenstand, Bedeutung"
+        },
+        {
+          "term": "jñāna",
+          "meaning": "Erkenntnis"
+        },
+        {
+          "term": "vikalpaiḥ",
+          "meaning": "mit begrifflichen Unterscheidungen"
+        },
+        {
+          "term": "saṅkīrṇā",
+          "meaning": "vermischt"
+        },
+        {
+          "term": "savitarkā",
+          "meaning": "mit gedanklicher Betrachtung"
+        },
+        {
+          "term": "samāpattiḥ",
+          "meaning": "meditative Versenkung"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_43",
+      "pronunciation": "smri-ti pa-ri-śud-dhau sva-rū-pa śūn-yā i-va ar-tha mā-tra nir-bhā-sā nir-vi-tar-kā",
+      "initialPronunciation": "smri-ti",
+      "wordMeanings": [
+        {
+          "term": "smṛti",
+          "meaning": "Erinnerung"
+        },
+        {
+          "term": "pariśuddhau",
+          "meaning": "wenn sie gereinigt ist"
+        },
+        {
+          "term": "svarūpa",
+          "meaning": "eigene Form"
+        },
+        {
+          "term": "śūnyā",
+          "meaning": "leer, frei von"
+        },
+        {
+          "term": "iva",
+          "meaning": "als ob"
+        },
+        {
+          "term": "artha",
+          "meaning": "Gegenstand"
+        },
+        {
+          "term": "mātra",
+          "meaning": "allein"
+        },
+        {
+          "term": "nirbhāsā",
+          "meaning": "offenbarend, erscheinen lassend"
+        },
+        {
+          "term": "nirvitarkā",
+          "meaning": "ohne gedankliche Betrachtung"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_44",
+      "pronunciation": "e-ta-ya-i-va sa-vi-chā-rā nir-vi-chā-rā cha sūk-ṣma vi-sha-yā vyā-khyā-tā",
+      "initialPronunciation": "e-ta-ya-i-va",
+      "wordMeanings": [
+        {
+          "term": "etayā",
+          "meaning": "durch diese"
+        },
+        {
+          "term": "eva",
+          "meaning": "eben, auch"
+        },
+        {
+          "term": "savicārā",
+          "meaning": "mit subtiler Betrachtung"
+        },
+        {
+          "term": "nirvicārā",
+          "meaning": "ohne subtile Betrachtung"
+        },
+        {
+          "term": "ca",
+          "meaning": "und"
+        },
+        {
+          "term": "sūkṣma",
+          "meaning": "feinstoffliche"
+        },
+        {
+          "term": "viṣayā",
+          "meaning": "zum Gegenstand habend"
+        },
+        {
+          "term": "vyākhyātā",
+          "meaning": "erklärt"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_45",
+      "pronunciation": "sūk-ṣma vi-sha-yat-vam cha a-lin-ga par-ya-va-sā-nam",
+      "initialPronunciation": "sūk-ṣma",
+      "wordMeanings": [
+        {
+          "term": "sūkṣma",
+          "meaning": "feinstofflich"
+        },
+        {
+          "term": "viṣayatvam",
+          "meaning": "das Gegenstandsein"
+        },
+        {
+          "term": "ca",
+          "meaning": "und"
+        },
+        {
+          "term": "aliṅga",
+          "meaning": "das Unmanifestierte, ohne Kennzeichen"
+        },
+        {
+          "term": "paryavasānam",
+          "meaning": "Abschluss, letzte Grenze"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_46",
+      "pronunciation": "tā e-va sa-bī-jaḥ sa-mā-dhiḥ",
+      "initialPronunciation": "tā",
+      "wordMeanings": [
+        {
+          "term": "tāḥ",
+          "meaning": "diese"
+        },
+        {
+          "term": "eva",
+          "meaning": "eben"
+        },
+        {
+          "term": "sabījaḥ",
+          "meaning": "mit Samen"
+        },
+        {
+          "term": "samādhiḥ",
+          "meaning": "meditative Versenkung"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_47",
+      "pronunciation": "nir-vi-chā-ra vai-śā-rad-ye ad-hyāt-ma pra-sā-daḥ",
+      "initialPronunciation": "nir-vi-chā-ra",
+      "wordMeanings": [
+        {
+          "term": "nirvicāra",
+          "meaning": "ohne subtile Betrachtung"
+        },
+        {
+          "term": "vaiśāradye",
+          "meaning": "bei vollkommener Meisterschaft und Klarheit"
+        },
+        {
+          "term": "adhyātma",
+          "meaning": "innerlich, auf das Selbst bezogen"
+        },
+        {
+          "term": "prasādaḥ",
+          "meaning": "Heiterkeit, Klarheit"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_48",
+      "pronunciation": "ri-tam-bha-rā ta-tra praj-ñā",
+      "initialPronunciation": "ri-tam-bha-rā",
+      "wordMeanings": [
+        {
+          "term": "ṛtambharā",
+          "meaning": "Wahrheit tragend"
+        },
+        {
+          "term": "tatra",
+          "meaning": "in jenem Zustand"
+        },
+        {
+          "term": "prajñā",
+          "meaning": "intuitive Erkenntnis, Weisheit"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_49",
+      "pronunciation": "śru-ta a-nu-mā-na praj-ñā-bhyām an-ya vi-sha-yā vi-śe-ṣa ar-tha-tvāt",
+      "initialPronunciation": "śru-ta",
+      "wordMeanings": [
+        {
+          "term": "śruta",
+          "meaning": "gehört, aus der Überlieferung gelernt"
+        },
+        {
+          "term": "anumāna",
+          "meaning": "Schlussfolgerung"
+        },
+        {
+          "term": "prajñābhyām",
+          "meaning": "gegenüber den beiden Erkenntnisarten, der überlieferten und der erschlossenen"
+        },
+        {
+          "term": "anya-viṣayā",
+          "meaning": "einen anderen Gegenstand habend"
+        },
+        {
+          "term": "viśeṣārthatvāt",
+          "meaning": "weil sie das Besondere zum Gegenstand hat"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_50",
+      "pronunciation": "taj-jaḥ sam-skā-raḥ an-ya sam-skā-ra pra-ti-ban-dhī",
+      "initialPronunciation": "taj-jaḥ",
+      "hintPronunciations": [
+        "taj",
+        "jaḥ",
+        "sam-skā-raḥ",
+        "an-ya",
+        "sam-skā-ra",
+        "pra-ti-ban-dhī"
+      ],
+      "wordMeanings": [
+        {
+          "term": "taj-jaḥ",
+          "meaning": "aus jener entstanden"
+        },
+        {
+          "term": "saṁskāraḥ",
+          "meaning": "latente Prägung"
+        },
+        {
+          "term": "anya",
+          "meaning": "andere"
+        },
+        {
+          "term": "saṁskāra",
+          "meaning": "latente Prägungen"
+        },
+        {
+          "term": "pratibandhī",
+          "meaning": "hemmend, verhindernd"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_51",
+      "pronunciation": "tas-ya a-pi ni-ro-dhe sar-va ni-ro-dhāt nir-bī-jaḥ sa-mā-dhiḥ",
+      "initialPronunciation": "tas-ya",
+      "wordMeanings": [
+        {
+          "term": "tasya",
+          "meaning": "jener"
+        },
+        {
+          "term": "api",
+          "meaning": "auch"
+        },
+        {
+          "term": "nirodhe",
+          "meaning": "beim Aufhören"
+        },
+        {
+          "term": "sarva",
+          "meaning": "von allem"
+        },
+        {
+          "term": "nirodhāt",
+          "meaning": "durch das Aufhören"
+        },
+        {
+          "term": "nirbījaḥ",
+          "meaning": "ohne Samen"
+        },
+        {
+          "term": "samādhiḥ",
+          "meaning": "meditative Versenkung"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    }
+  ],
+  "detailsLocale": "it"
+}

@@ -20,7 +20,7 @@
         },
         {
           "term": "anuśāsanam",
-          "meaning": "insegnamento"
+          "meaning": "insegnamento sistematico, esposizione"
         }
       ],
       "meaning": "Ora comincia l'insegnamento dello yoga.",
@@ -116,7 +116,7 @@
       "wordMeanings": [
         {
           "term": "vṛttayaḥ",
-          "meaning": "i movimenti mentali"
+        "meaning": "le modificazioni mentali"
         },
         {
           "term": "pañcatayyaḥ",
@@ -124,11 +124,11 @@
         },
         {
           "term": "kliṣṭāḥ",
-          "meaning": "afflitti, dolorosi"
+          "meaning": "afflittive, legate alle afflizioni"
         },
         {
           "term": "akliṣṭāḥ",
-          "meaning": "non afflitti, non dolorosi"
+          "meaning": "non afflittive, non legate alle afflizioni"
         }
       ],
       "meaning": "I movimenti mentali sono di cinque tipi, afflitti o non afflitti.",
@@ -322,24 +322,16 @@
       "initialPronunciation": "ab-hyā-sa",
       "wordMeanings": [
         {
-          "term": "abhyāsa",
-          "meaning": "pratica"
-        },
-        {
-          "term": "vairāgya",
-          "meaning": "distacco"
-        },
-        {
-          "term": "abhyām",
-          "meaning": "mediante entrambi"
+          "term": "abhyāsa-vairāgyābhyām",
+          "meaning": "mediante la pratica e il distacco"
         },
         {
           "term": "tat",
-          "meaning": "di essi"
+          "meaning": "di essi, di quei movimenti mentali"
         },
         {
           "term": "nirodhaḥ",
-          "meaning": "arresto"
+          "meaning": "arresto, cessazione"
         }
       ],
       "meaning": "L'arresto di questi movimenti avviene mediante pratica e distacco.",
@@ -430,8 +422,8 @@
           "meaning": "visto, sperimentato"
         },
         {
-          "term": "anuśravika",
-          "meaning": "udito, tramandato"
+          "term": "ānuśravika",
+          "meaning": "tramandato oralmente, riferito alla tradizione"
         },
         {
           "term": "viṣaya",
@@ -447,7 +439,7 @@
         },
         {
           "term": "saṁjñā",
-          "meaning": "consapevolezza, condizione riconosciuta"
+          "meaning": "designazione, consapevolezza"
         },
         {
           "term": "vairāgyam",
@@ -497,11 +489,11 @@
       "wordMeanings": [
         {
           "term": "vitarka",
-          "meaning": "ragionamento"
+          "meaning": "esame dell'oggetto grossolano"
         },
         {
           "term": "vicāra",
-          "meaning": "riflessione sottile"
+          "meaning": "indagine sull'oggetto sottile"
         },
         {
           "term": "ānanda",
@@ -521,7 +513,7 @@
         },
         {
           "term": "samprajñātaḥ",
-          "meaning": "samādhi con cognizione"
+          "meaning": "samādhi con conoscenza distinta dell'oggetto"
         }
       ],
       "meaning": "Il samādhi con cognizione è accompagnato da ragionamento, riflessione, beatitudine e senso dell'io.",
@@ -571,7 +563,7 @@
       "wordMeanings": [
         {
           "term": "bhava",
-          "meaning": "esistenza condizionata, divenire"
+          "meaning": "esistenza, condizione di nascita"
         },
         {
           "term": "pratyayaḥ",
@@ -616,7 +608,7 @@
         },
         {
           "term": "prajñā",
-          "meaning": "conoscenza intuitiva"
+          "meaning": "conoscenza discriminativa, sapienza"
         },
         {
           "term": "pūrvakaḥ",
@@ -720,11 +712,11 @@
         },
         {
           "term": "vipāka",
-          "meaning": "frutti, maturazione"
+          "meaning": "maturazione, frutti delle azioni"
         },
         {
           "term": "āśayaiḥ",
-          "meaning": "depositi latenti"
+          "meaning": "depositi karmici latenti"
         },
         {
           "term": "aparāmṛṣṭaḥ",
@@ -761,7 +753,7 @@
         },
         {
           "term": "sarvajña",
-          "meaning": "onniscienza"
+          "meaning": "onnisciente"
         },
         {
           "term": "bījam",
@@ -819,7 +811,7 @@
         },
         {
           "term": "praṇavaḥ",
-          "meaning": "Oṃ"
+          "meaning": "sillaba sacra Oṃ"
         }
       ],
       "meaning": "La sua espressione è il praṇava, Oṃ.",
@@ -1037,7 +1029,7 @@
         },
         {
           "term": "upekṣāṇām",
-          "meaning": "equanimità"
+          "meaning": "equanimità, imparzialità"
         },
         {
           "term": "sukha",
@@ -1057,7 +1049,7 @@
         },
         {
           "term": "viṣayāṇām",
-          "meaning": "verso coloro che ne sono oggetto"
+          "meaning": "aventi per oggetto"
         },
         {
           "term": "bhāvanātaḥ",
@@ -1073,16 +1065,12 @@
     },
     {
       "sutraId": "sutra_1_34",
-      "pronunciation": "prach-chhar-da-na vi-dā-ra-ṇā-bhyām vā prā-ṇa-sya",
+      "pronunciation": "prach-chhar-da-na vi-dhā-ra-ṇā-bhyām vā prā-ṇa-sya",
       "initialPronunciation": "prach-chhar-da-na",
       "wordMeanings": [
         {
-          "term": "pracchardana",
-          "meaning": "espulsione, espirazione"
-        },
-        {
-          "term": "vidāraṇābhyām",
-          "meaning": "mediante la ritenzione"
+          "term": "pracchardana-vidhāraṇābhyām",
+          "meaning": "mediante l'espirazione e la ritenzione"
         },
         {
           "term": "vā",
@@ -1202,7 +1190,7 @@
         },
         {
           "term": "ālambanam",
-          "meaning": "sostegno"
+          "meaning": "avente come sostegno"
         },
         {
           "term": "vā",
@@ -1223,7 +1211,7 @@
         },
         {
           "term": "abhimata",
-          "meaning": "desiderato, scelto"
+          "meaning": "gradito, prescelto"
         },
         {
           "term": "dhyānāt",
@@ -1256,7 +1244,7 @@
         },
         {
           "term": "antaḥ",
-          "meaning": "fino al limite"
+          "meaning": "avente come limite"
         },
         {
           "term": "asya",
@@ -1277,7 +1265,7 @@
       "wordMeanings": [
         {
           "term": "kṣīṇa-vṛtteḥ",
-          "meaning": "di colui i cui movimenti mentali sono attenuati"
+          "meaning": "della mente le cui modificazioni sono attenuate"
         },
         {
           "term": "abhijātasya",
@@ -1289,7 +1277,7 @@
         },
         {
           "term": "maṇeḥ",
-          "meaning": "un cristallo, una gemma"
+          "meaning": "di un cristallo, di una gemma"
         },
         {
           "term": "grahītṛ",
@@ -1309,7 +1297,7 @@
         },
         {
           "term": "tad-añjanatā",
-          "meaning": "che ne assume il colore"
+          "meaning": "assunzione del colore o della forma di quello"
         },
         {
           "term": "samāpattiḥ",
@@ -1362,7 +1350,7 @@
     },
     {
       "sutraId": "sutra_1_43",
-      "pronunciation": "smri-ti pa-ri-śud-dhau sva-rū-pa śūn-ye i-va ar-tha mā-tra nir-bhā-sā nir-vi-tar-kā",
+      "pronunciation": "smri-ti pa-ri-śud-dhau sva-rū-pa śūn-yā i-va ar-tha mā-tra nir-bhā-sā nir-vi-tar-kā",
       "initialPronunciation": "smri-ti",
       "wordMeanings": [
         {
@@ -1378,7 +1366,7 @@
           "meaning": "forma propria"
         },
         {
-          "term": "śūnye",
+          "term": "śūnyā",
           "meaning": "vuota, priva"
         },
         {
@@ -1395,7 +1383,7 @@
         },
         {
           "term": "nirbhāsā",
-          "meaning": "risplendente"
+          "meaning": "che manifesta, che lascia apparire"
         },
         {
           "term": "nirvitarkā",
@@ -1532,7 +1520,7 @@
       "wordMeanings": [
         {
           "term": "ṛtambharā",
-          "meaning": "colma di verità"
+          "meaning": "portatrice di verità"
         },
         {
           "term": "tatra",
@@ -1548,12 +1536,12 @@
     },
     {
       "sutraId": "sutra_1_49",
-      "pronunciation": "śru-ta a-nu-mā-na praj-ñā-bhyām an-ya vi-sha-yā vi-śe-ṣa ar-tha-t-tvāt",
+      "pronunciation": "śru-ta a-nu-mā-na praj-ñā-bhyām an-ya vi-sha-yā vi-śe-ṣa ar-tha-tvāt",
       "initialPronunciation": "śru-ta",
       "wordMeanings": [
         {
           "term": "śruta",
-          "meaning": "conoscenza appresa"
+          "meaning": "udito, appreso dalla tradizione"
         },
         {
           "term": "anumāna",
@@ -1561,23 +1549,15 @@
         },
         {
           "term": "prajñābhyām",
-          "meaning": "dalle due forme di conoscenza"
+          "meaning": "rispetto alle due conoscenze, appresa e inferita"
         },
         {
-          "term": "anya",
-          "meaning": "altra, diversa"
+          "term": "anya-viṣayā",
+          "meaning": "avente un oggetto diverso"
         },
         {
-          "term": "viṣayā",
-          "meaning": "avente per oggetto"
-        },
-        {
-          "term": "viśeṣa",
-          "meaning": "il particolare"
-        },
-        {
-          "term": "arthattvāt",
-          "meaning": "perché concerne direttamente il suo oggetto"
+          "term": "viśeṣārthatvāt",
+          "meaning": "perché ha per oggetto il particolare"
         }
       ],
       "meaning": "Questa conoscenza ha un oggetto diverso da quella appresa o inferita, perché coglie direttamente il particolare.",

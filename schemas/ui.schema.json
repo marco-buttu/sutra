@@ -4,7 +4,7 @@
   "title": "Sutra by Heart interface translation",
   "type": "object",
   "additionalProperties": false,
-  "required": ["metadata", "cover", "home", "navigation", "chapter", "sutra", "continuous", "verification", "audio", "errors"],
+  "required": ["metadata"],
   "properties": {
     "metadata": {"$ref": "#/$defs/stringMap"},
     "cover": {"$ref": "#/$defs/stringMap"},

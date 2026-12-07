@@ -113,6 +113,9 @@
     elements.chapterTitle.value = chapter.title;
     elements.chapterSubtitle.value = chapter.subtitle;
     elements.chapterDescription.value = chapter.description;
+    elements.chapterDescription.disabled = Boolean(chapter.detailsLocale && chapter.detailsLocale !== state.locale);
+    elements.chapterDescription.placeholder = elements.chapterDescription.disabled
+      ? `Available in ${chapter.detailsLocale.toUpperCase()}; edit the source language.` : "";
     setDirty("chapter", false);
   }
 
@@ -170,6 +173,12 @@
     elements.hintPronunciations.value = sutra.hintPronunciations.join("\n");
     elements.meaning.value = sutra.meaning;
     elements.explanation.value = sutra.explanation;
+    const inheritedDetails = Boolean(currentChapter().detailsLocale && currentChapter().detailsLocale !== state.locale);
+    [elements.meaning, elements.explanation].forEach((field) => {
+      field.disabled = inheritedDetails;
+      field.placeholder = inheritedDetails
+        ? `Available in ${currentChapter().detailsLocale.toUpperCase()}; edit the source language.` : "";
+    });
     elements.wordList.replaceChildren();
     sutra.wordMeanings.forEach((word) => addWordRow(word));
     setDirty("sutra", false);

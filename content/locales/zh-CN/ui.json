@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "language": "zh-CN",
+    "languageName": "简体中文",
+    "pageTitle": "Sutra by Heart - 帕坦伽利《瑜伽经》"
+  },
+  "cover": {
+    "kicker": "帕坦伽利《瑜伽经》",
+    "chapterCount": "第{chapter}章 · 共{sutras}则经文"
+  },
+  "home": {
+    "chapterLabel": "第{chapter}章"
+  },
+  "navigation": {
+    "home": "返回首页",
+    "goToChapter": "前往第{chapter}章",
+    "showDetails": "显示学习笔记",
+    "hideDetails": "隐藏学习笔记",
+    "chapterPosition": "第{chapter}章，共{total}章",
+    "languageLabel": "语言",
+    "languageAvailability": "第{chapters}章",
+    "untranslatedNotice": "本页目前以意大利语显示。各章的逐词释义可用简体中文阅读。"
+  },
+  "chapter": {
+    "aboutTitle": "本章简介",
+    "openingRecitation": "开篇诵唱",
+    "openingWithChapter": "开篇诵唱与本章开头",
+    "closingRecitation": "结尾诵唱",
+    "closingWithColophon": "本章结语与结尾诵唱",
+    "documentDetail": "帕坦伽利《瑜伽经》",
+    "untranslatedDetails": "本章简介、经文大意和讲解均为意大利语。"
+  },
+  "sutra": {
+    "wordsLabel": "词义：",
+    "meaningLabel": "经文大意：",
+    "explanationLabel": "讲解",
+    "playLabel": "播放经文 {number}"
+  },
+  "audio": {
+    "seekLabel": "经文 {number} 的播放进度",
+    "seekRecitationLabel": "《{chapter}》{title}的播放进度",
+    "play": "播放",
+    "pause": "暂停",
+    "openingLabel": "《{chapter}》{title}",
+    "closingLabel": "《{chapter}》{title}"
+  },
+  "errors": {
+    "singlePlayback": "无法播放音频。"
+  }
+}

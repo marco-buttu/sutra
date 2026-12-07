@@ -65,6 +65,13 @@ async function main() {
     .replace('<script src="/admin/admin.js"></script>', "");
   const application = fs.readFileSync(path.join(root, "admin/admin.js"), "utf-8");
   const data = fixture();
+  data.locales.push("en");
+  const inherited = structuredClone(data.content.it[0]);
+  inherited.detailsLocale = "it";
+  inherited.description = "";
+  inherited.sutras[0].meaning = "";
+  inherited.sutras[0].explanation = "";
+  data.content.en = [inherited];
   let savedPayload = null;
 
   const dom = new JSDOM(html, {
@@ -136,6 +143,27 @@ async function main() {
       throw new Error("The progressive pronunciation hints were not submitted.");
     }
 
+    await waitFor(dom.window, () => document.querySelector("#editor-status").textContent === "Sutra saved.", "the completed save");
+    const locale = document.querySelector("#locale-select");
+    locale.value = "en";
+    locale.dispatchEvent(new dom.window.Event("change", {bubbles: true}));
+    for (const id of ["meaning", "explanation", "chapter-description"]) {
+      if (!document.querySelector(`#${id}`).disabled) throw new Error(`Inherited field ${id} must be disabled.`);
+    }
+    const wordMeaning = document.querySelector(".word-meaning");
+    wordMeaning.value = "now";
+    savedPayload = null;
+    document.querySelector("#sutra-form").dispatchEvent(new dom.window.Event("submit", {bubbles:true,cancelable:true}));
+    await waitFor(dom.window, () => savedPayload !== null, "the glossary-only save");
+    if (savedPayload.locale !== "en" || savedPayload.wordMeanings[0].meaning !== "now" || savedPayload.meaning !== "") {
+      throw new Error("Glossary-only save must preserve untranslated detail fields.");
+    }
+    await waitFor(dom.window, () => document.querySelector("#editor-status").textContent === "Sutra saved.", "the completed glossary save");
+    locale.value = "it";
+    locale.dispatchEvent(new dom.window.Event("change", {bubbles:true}));
+    if (document.querySelector("#meaning").disabled || document.querySelector("#chapter-description").disabled) {
+      throw new Error("Source detail fields must become editable again.");
+    }
     console.log("Admin interface smoke test passed.");
   } finally {
     dom.window.close();

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "language": "fa",
+    "languageName": "فارسی",
+    "pageTitle": "Sutra by Heart - یوگا سوتراهای پاتانجلی",
+    "direction": "rtl"
+  },
+  "cover": {
+    "kicker": "یوگا سوتراهای پاتانجلی",
+    "chapterCount": "{chapter} · {sutras}"
+  },
+  "home": {
+    "chapterLabel": "فصل {chapter}"
+  },
+  "navigation": {
+    "home": "بازگشت به صفحهٔ اصلی",
+    "goToChapter": "رفتن به فصل {chapter}",
+    "showDetails": "نمایش یادداشت‌های مطالعه",
+    "hideDetails": "پنهان کردن یادداشت‌های مطالعه",
+    "chapterPosition": "فصل {chapter} از {total}",
+    "languageLabel": "زبان",
+    "languageAvailability": "فصل‌های {chapters}",
+    "untranslatedNotice": "این صفحه در حال حاضر به ایتالیایی در دسترس است. می‌توانید فصل‌ها را به فارسی بخوانید."
+  },
+  "chapter": {
+    "aboutTitle": "دربارهٔ این فصل",
+    "openingRecitation": "برخوانی آغازین",
+    "openingWithChapter": "برخوانی آغازین و آغاز فصل",
+    "closingRecitation": "برخوانی پایانی",
+    "closingWithColophon": "پایان فصل و برخوانی پایانی",
+    "documentDetail": "یوگا سوتراهای پاتانجلی",
+    "untranslatedDetails": "معرفی فصل، معنی کامل سوتراها و توضیحات به ایتالیایی در دسترس‌اند."
+  },
+  "sutra": {
+    "wordsLabel": "واژه‌ها:",
+    "meaningLabel": "معنی:",
+    "explanationLabel": "توضیح",
+    "playLabel": "شنیدن سوترای {number}"
+  },
+  "audio": {
+    "seekLabel": "موقعیت پخش صدای سوترای {number}",
+    "seekRecitationLabel": "موقعیت پخش صدا: {title}، {chapter}",
+    "play": "پخش",
+    "pause": "مکث",
+    "openingLabel": "{title}، {chapter}",
+    "closingLabel": "{title}، {chapter}"
+  },
+  "errors": {
+    "singlePlayback": "پخش صدا امکان‌پذیر نیست."
+  }
+}

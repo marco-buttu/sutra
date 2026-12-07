@@ -135,6 +135,10 @@ async function verifyPage(filePath) {
     if (!importantNote || !importantNote.textContent.includes("solo ed esclusivamente mia")) {
       throw new Error("The important note is missing.");
     }
+    const noteVoiceLink = importantNote.querySelector("p a");
+    if (!noteVoiceLink || noteVoiceLink.textContent !== "Vijay Kumar" || noteVoiceLink.href !== coverLinks[2].href) {
+      throw new Error("The note must link Vijay Kumar to the same address as the voice credit.");
+    }
     if (importantNote.tagName !== "DETAILS" || importantNote.open) {
       throw new Error("The important note must be collapsible and closed by default.");
     }
@@ -210,6 +214,7 @@ async function verifyPage(filePath) {
     if (!verificationSolution.querySelector(".audio-button")) {
       throw new Error("The verification solution audio control is missing.");
     }
+    await verifySolutionSeeking(dom.window, verificationSolution);
     verificationMode.value = "range";
     verificationMode.dispatchEvent(new dom.window.Event("change"));
     verificationPanel.querySelector("#verification-start").value = "1";
@@ -230,6 +235,7 @@ async function verifyPage(filePath) {
       throw new Error("A compound progressive pronunciation hint is incorrect.");
     }
 
+    await verifyContinuousSeeking(dom.window);
     const bellInput = document.querySelector("#sequence-bell");
     const pauseModeSelect = document.querySelector("#sequence-pause-mode");
     const repeatCurrentButton = document.querySelector("#sequence-repeat-current");
@@ -277,6 +283,9 @@ async function verifyPage(filePath) {
     );
     if (!currentTrack.hidden) {
       throw new Error("The sutra text must be hidden while the bell is playing.");
+    }
+    if (!document.querySelector("#sequence-seek").disabled) {
+      throw new Error("Seeking must be disabled during the bell.");
     }
     if (repeatCurrentButton.disabled) {
       throw new Error("The last sutra cannot be repeated during the cycle bell.");
@@ -340,6 +349,9 @@ async function verifyPage(filePath) {
     if (!repeatCurrentButton.disabled || dom.window.__testAudio.src !== firstTrackSource) {
       throw new Error("The sutra was not replayed correctly from the pause after it.");
     }
+    if (document.querySelector("#sequence-seek").disabled) {
+      throw new Error("Seeking must be available during a sutra replay.");
+    }
     dom.window.__testAudio.ended = true;
     dom.window.__testAudio.dispatchEvent(new dom.window.Event("ended"));
     await waitFor(
@@ -351,6 +363,9 @@ async function verifyPage(filePath) {
     );
     if (repeatCurrentButton.disabled) {
       throw new Error("The repeat-current control did not reactivate after the replay.");
+    }
+    if (!document.querySelector("#sequence-seek").disabled) {
+      throw new Error("Seeking must be disabled during the automatic pause after a sutra.");
     }
     document.querySelector("#sequence-stop").click();
 
@@ -378,6 +393,9 @@ async function verifyPage(filePath) {
     }
     if (!currentTrack.hidden || !repeatCurrentButton.disabled) {
       throw new Error("The sutra must remain hidden during the pause before it.");
+    }
+    if (!document.querySelector("#sequence-seek").disabled) {
+      throw new Error("Seeking must be disabled during the automatic pause before a sutra.");
     }
     await waitFor(dom.window, () => !currentTrack.hidden, "the track after its leading pause");
     if (!repeatCurrentButton.disabled) {
@@ -525,6 +543,74 @@ async function verifyPage(filePath) {
   } finally {
     dom.window.close();
   }
+}
+
+
+async function verifySolutionSeeking(window, solution) {
+  const audio = window.__testAudio;
+  const range = solution.querySelector('input[type="range"]');
+  const button = solution.querySelector(".audio-button");
+  if (!range || !range.disabled || !range.getAttribute("aria-label")) {
+    throw new Error("Verification solutions need a named seek bar, disabled until playback loads metadata.");
+  }
+  button.click();
+  audio.duration = 20;
+  audio.dispatchEvent(new window.Event("loadedmetadata"));
+  range.value = "6";
+  range.dispatchEvent(new window.Event("input", {bubbles:true}));
+  if (audio.currentTime !== 6 || audio.paused) throw new Error("The solution seek bar must move its playing audio.");
+  button.click();
+  range.value = "3";
+  range.dispatchEvent(new window.Event("input", {bubbles:true}));
+  if (audio.currentTime !== 3 || !audio.paused) throw new Error("The paused solution must seek without playing.");
+  button.click();
+  if (audio.currentTime !== 3 || audio.paused) throw new Error("The solution must resume at the selected point.");
+  audio.duration = 0.05;
+}
+
+
+async function verifyContinuousSeeking(window) {
+  const {document} = window;
+  const audio = window.__testAudio;
+  const range = document.querySelector("#sequence-seek");
+  if (!range || !range.disabled || !range.getAttribute("aria-label")) {
+    throw new Error("Continuous recitation needs a named seek bar, initially disabled.");
+  }
+  const play = document.querySelector("#sequence-play");
+  const bell = document.querySelector("#sequence-bell");
+  const repeat = document.querySelector("#sequence-repeat");
+  const mode = document.querySelector("#sequence-mode");
+  bell.checked = false;
+  repeat.checked = false;
+  mode.value = "range";
+  mode.dispatchEvent(new window.Event("change"));
+  document.querySelector("#sequence-start").value = "0";
+  document.querySelector("#sequence-end").value = "1";
+  audio.duration = 10;
+  play.click();
+  await waitFor(window, () => !document.querySelector("#sequence-current").hidden, "sequence seek track");
+  audio.currentTime = 3;
+  audio.dispatchEvent(new window.Event("timeupdate"));
+  if (range.disabled || Number(range.value) !== 3 || Number(range.max) !== 10) throw new Error("The continuous seek bar must track the current sutra.");
+  range.value = "6";
+  range.dispatchEvent(new window.Event("input", {bubbles:true}));
+  if (audio.currentTime !== 6 || audio.paused) throw new Error("Seeking a playing sequence must move the current sutra.");
+  play.click();
+  range.value = "2";
+  range.dispatchEvent(new window.Event("input", {bubbles:true}));
+  if (audio.currentTime !== 2 || !audio.paused) throw new Error("A manually paused sequence must allow seeking.");
+  play.click();
+  audio.ended = true;
+  audio.dispatchEvent(new window.Event("ended"));
+  if (Number(range.value) !== 0 || audio.currentTime !== 0 || range.disabled) throw new Error("Advancing to the next sutra must reset the seek bar.");
+  audio.ended = true;
+  audio.dispatchEvent(new window.Event("ended"));
+  if (!range.disabled || Number(range.value) !== 0) throw new Error("Completing a sequence must reset and disable its seek bar.");
+  mode.value = "all";
+  mode.dispatchEvent(new window.Event("change"));
+  bell.checked = true;
+  repeat.checked = true;
+  audio.duration = 0.05;
 }
 
 

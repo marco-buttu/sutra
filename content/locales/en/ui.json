@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "language": "en",
+    "languageName": "English",
+    "pageTitle": "Sutra by Heart - The Yoga Sutras of Patanjali"
+  },
+  "cover": {
+    "kicker": "The Yoga Sutras of Patanjali",
+    "chapterCount": "{chapter} · {sutras}"
+  },
+  "home": {
+    "chapterLabel": "Chapter {chapter}"
+  },
+  "navigation": {
+    "home": "Back to home",
+    "goToChapter": "Go to chapter {chapter}",
+    "showDetails": "Show study notes",
+    "hideDetails": "Hide study notes",
+    "chapterPosition": "Chapter {chapter} of {total}",
+    "languageLabel": "Language",
+    "languageAvailability": "chapters {chapters}",
+    "untranslatedNotice": "This page is currently available in Italian. You can read the chapters in English."
+  },
+  "chapter": {
+    "aboutTitle": "About this chapter",
+    "openingRecitation": "Opening recitation",
+    "openingWithChapter": "Opening recitation and chapter opening",
+    "closingRecitation": "Closing recitation",
+    "closingWithColophon": "Chapter closing and closing recitation",
+    "documentDetail": "The Yoga Sutras of Patanjali",
+    "untranslatedDetails": "The chapter introduction, full sutra meanings and explanations are currently available in Italian."
+  },
+  "sutra": {
+    "wordsLabel": "Words:",
+    "meaningLabel": "Meaning:",
+    "explanationLabel": "Explanation",
+    "playLabel": "Play sutra {number}"
+  },
+  "audio": {
+    "seekLabel": "Audio position for sutra {number}",
+    "seekRecitationLabel": "Audio position: {title}, {chapter}",
+    "play": "Play",
+    "pause": "Pause",
+    "openingLabel": "{title}, {chapter}",
+    "closingLabel": "{title}, {chapter}"
+  },
+  "errors": {
+    "singlePlayback": "Unable to play the audio."
+  }
+}

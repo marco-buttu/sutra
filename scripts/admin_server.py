@@ -74,12 +74,15 @@ class ContentRepository:
         for locale in catalog["supportedLocales"]:
             locale_chapters = []
             for chapter in chapters:
-                localized = read_json(
+                localized_path = (
                     self.content_root
                     / "locales"
                     / locale
                     / f"{chapter['id']}.json"
                 )
+                if not localized_path.exists():
+                    continue
+                localized = read_json(localized_path)
                 localized_sutras = []
                 for localized_sutra in localized["sutras"]:
                     core = core_by_id[localized_sutra["sutraId"]]
@@ -95,7 +98,7 @@ class ContentRepository:
                                 localized_sutra["pronunciation"].split(),
                             ),
                             "wordMeanings": localized_sutra["wordMeanings"],
-                            "meaning": localized_sutra["meaning"],
+                            "meaning": localized_sutra["meaning"] or "",
                             "explanation": localized_sutra["explanation"] or "",
                         }
                     )
@@ -106,6 +109,7 @@ class ContentRepository:
                         "title": localized["title"],
                         "subtitle": localized["subtitle"],
                         "description": localized["description"] or "",
+                        "detailsLocale": localized.get("detailsLocale", locale),
                         "sutras": localized_sutras,
                     }
                 )
@@ -134,8 +138,6 @@ class ContentRepository:
             sanskrit,
             pronunciation,
         )
-        meaning = required_text(payload.get("meaning"), "Meaning")
-        explanation = required_text(payload.get("explanation"), "Explanation")
         word_meanings = self._normalize_word_meanings(payload.get("wordMeanings"))
 
         with self.lock:
@@ -159,6 +161,14 @@ class ContentRepository:
                 / f"{core_sutra['chapterId']}.json"
             )
             localized_chapter = read_json(locale_path)
+            inherited_details = "detailsLocale" in localized_chapter
+            if inherited_details:
+                if payload.get("meaning") or payload.get("explanation"):
+                    raise EditorError("Edit inherited study notes in the source language.")
+                meaning = explanation = None
+            else:
+                meaning = required_text(payload.get("meaning"), "Meaning")
+                explanation = required_text(payload.get("explanation"), "Explanation")
             localized_sutra = next(
                 (
                     item
@@ -222,6 +232,10 @@ class ContentRepository:
                 raise EditorError(f"Unknown chapter: {chapter_id}")
 
             chapter = read_json(chapter_path)
+            if "detailsLocale" in chapter:
+                if description:
+                    raise EditorError("Edit the inherited description in the source language.")
+                description = None
             chapter["title"] = title
             chapter["subtitle"] = subtitle
             chapter["description"] = description

@@ -32,7 +32,20 @@ class AdminEditorTest(unittest.TestCase):
 
     def test_editor_data_contains_every_sutra(self) -> None:
         data = self.repository.editor_data()
-        self.assertEqual(data["locales"], ["it"])
+        self.assertEqual(data["locales"], ["it", "en", "fr", "es", "de", "zh-CN", "fa"])
+        self.assertEqual([len(c["sutras"]) for c in data["content"]["de"]], [51, 55])
+        self.assertEqual([len(c["sutras"]) for c in data["content"]["zh-CN"]], [51, 55])
+        self.assertEqual([len(c["sutras"]) for c in data["content"]["fa"]], [51, 55])
+        self.assertEqual(len(data["content"]["es"]), 2)
+        self.assertEqual(len(data["content"]["es"][1]["sutras"]), 55)
+        self.assertEqual(len(data["content"]["es"][0]["sutras"]), 51)
+        self.assertEqual(data["content"]["es"][0]["detailsLocale"], "it")
+        self.assertEqual(len(data["content"]["fr"]), 2)
+        self.assertEqual(len(data["content"]["fr"][1]["sutras"]), 55)
+        self.assertEqual(len(data["content"]["fr"][0]["sutras"]), 51)
+        self.assertEqual(data["content"]["fr"][0]["detailsLocale"], "it")
+        self.assertEqual(len(data["content"]["en"]), 2)
+        self.assertEqual(len(data["content"]["en"][0]["sutras"]), 51)
         self.assertEqual(len(data["content"]["it"]), 2)
         self.assertEqual(
             sum(len(chapter["sutras"]) for chapter in data["content"]["it"]),
@@ -66,6 +79,31 @@ class AdminEditorTest(unittest.TestCase):
             encoding="utf-8"
         )
         self.assertIn('\n  "sutras": [\n', source)
+
+    def test_glossary_only_save_keeps_details_in_source(self) -> None:
+        data = self.repository.editor_data()
+        chapter = data["content"]["en"][1]
+        self.assertEqual(chapter["detailsLocale"], "it")
+        sutra = chapter["sutras"][0]
+        source_path = self.project / "content/locales/it/chapter_2.json"
+        source_before = source_path.read_bytes()
+        sutra["wordMeanings"][0]["meaning"] = "austerity, discipline"
+        result = self.repository.save_sutra({
+            "locale": "en", "sutraId": sutra["id"],
+            "sanskrit": sutra["sanskrit"], "pronunciation": sutra["pronunciation"],
+            "wordMeanings": sutra["wordMeanings"], "meaning": "", "explanation": "",
+        })
+        self.assertEqual(result["data"]["content"]["en"][1]["sutras"][0]["wordMeanings"][0]["meaning"], "austerity, discipline")
+        stored = json.loads((self.project / "content/locales/en/chapter_2.json").read_text())
+        self.assertIsNone(stored["sutras"][0]["meaning"])
+        self.assertIsNone(stored["sutras"][0]["explanation"])
+        self.assertEqual(source_path.read_bytes(), source_before)
+        self.repository.save_chapter({
+            "locale": "en", "chapterId": chapter["id"], "title": chapter["title"],
+            "subtitle": chapter["subtitle"], "description": "",
+        })
+        stored = json.loads((self.project / "content/locales/en/chapter_2.json").read_text())
+        self.assertIsNone(stored["description"])
 
     def test_invalid_word_meaning_is_rejected(self) -> None:
         sutra = self.repository.editor_data()["content"]["it"][0]["sutras"][0]

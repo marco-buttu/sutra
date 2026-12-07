@@ -88,6 +88,60 @@ button {
   min-height: 484px;
 }
 
+.language-switcher {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 20px;
+  margin: -40px 0 20px;
+  padding-right: 18px;
+  color: #dce7ea;
+  font-family: var(--sans);
+  font-size: 13px;
+}
+
+.language-switcher a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.language-switcher a[aria-current="true"] {
+  color: var(--white);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-underline-offset: 6px;
+}
+
+.language-switcher a:hover,
+.language-switcher a:focus-visible {
+  color: var(--white);
+  text-decoration: underline;
+}
+
+.language-switcher [aria-disabled="true"] {
+  color: #bbc9ce;
+}
+
+.language-switcher small {
+  font-size: inherit;
+}
+
+.locale-notice {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 16px 8%;
+  background: var(--pale-blue);
+  font-family: var(--sans);
+  font-size: 14px;
+}
+
 .details-link {
   position: absolute;
   top: 8px;
@@ -213,7 +267,8 @@ button {
   white-space: nowrap;
 }
 
-.cover-credit a {
+.cover-credit a,
+.cover-note a {
   color: var(--gold);
   font-weight: 700;
   text-decoration: underline;
@@ -221,12 +276,14 @@ button {
   text-underline-offset: 3px;
 }
 
-.cover-credit a:hover {
+.cover-credit a:hover,
+.cover-note a:hover {
   color: #e2bd7d;
   text-decoration-color: currentColor;
 }
 
-.cover-credit a:focus-visible {
+.cover-credit a:focus-visible,
+.cover-note a:focus-visible {
   border-radius: 2px;
   outline: 3px solid rgba(196, 154, 82, 0.34);
   outline-offset: 3px;
@@ -990,6 +1047,15 @@ button {
   margin: 12px 0 0;
 }
 
+.audio-player.sequence-progress {
+  grid-template-columns: minmax(0, 1fr) auto;
+  margin: 14px 0 0;
+}
+
+.sequence-progress .audio-time {
+  grid-column: auto;
+}
+
 .audio-seek {
   width: 100%;
   min-width: 0;
@@ -1048,6 +1114,12 @@ button {
   margin: 0 0 13px;
   font-size: 16px;
   line-height: 1.55;
+}
+
+.word-term {
+  color: var(--midnight);
+  font-weight: 700;
+  unicode-bidi: isolate;
 }
 
 .meaning {

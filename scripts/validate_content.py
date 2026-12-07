@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import hashlib
 from pathlib import Path
 from typing import Any
 
@@ -61,6 +62,9 @@ def main() -> None:
     voices = read_json(content / "voices.json")
     audio_manifest = read_json(content / "audio_manifest.json")
 
+    if not {catalog["sourceLocale"], catalog["defaultLocale"]}.issubset(catalog["supportedLocales"]):
+        raise ValueError("Source and default locales must be supported.")
+
     validate_schema(content / "catalog.json", schemas / "catalog.schema.json")
     validate_schema(content / "chapters.json", schemas / "chapters.schema.json")
     validate_schema(content / "sutras.json", schemas / "sutras.schema.json")
@@ -100,10 +104,54 @@ def main() -> None:
     for locale in catalog["supportedLocales"]:
         locale_root = content / "locales" / locale
         validate_schema(locale_root / "ui.json", schemas / "ui.schema.json")
+        ui = read_json(locale_root / "ui.json")
+        if ui["metadata"].get("language") != locale:
+            raise ValueError(f"Incorrect UI locale in {locale_root / 'ui.json'}")
+        if ui["metadata"].get("direction", "ltr") not in {"ltr", "rtl"}:
+            raise ValueError(f"Invalid text direction for {locale}")
+        if locale == catalog["sourceLocale"]:
+            required_sections = read_json(schemas / "ui.schema.json")["properties"]
+            if set(required_sections) - set(ui):
+                raise ValueError("The source UI must contain every section.")
+        source_ui = read_json(content / "locales" / catalog["sourceLocale"] / "ui.json")
+        chapter_ui_keys = {
+            "metadata": ("language", "languageName", "pageTitle"),
+            "cover": ("kicker", "chapterCount"),
+            "home": ("chapterLabel",),
+            "navigation": tuple(source_ui["navigation"]),
+            "chapter": tuple(source_ui["chapter"]),
+            "sutra": tuple(source_ui["sutra"]),
+            "audio": tuple(key for key in source_ui["audio"] if key != "seekSequenceLabel"),
+            "errors": ("singlePlayback",),
+        }
+        for section, keys in chapter_ui_keys.items():
+            for key in keys:
+                if not ui.get(section, {}).get(key):
+                    raise ValueError(f"Missing chapter UI message {section}.{key} for {locale}")
+
+        revisions_path = locale_root / "source-revisions.json"
+        revisions = read_json(revisions_path) if revisions_path.exists() else None
+        translated_chapters = 0
         for chapter in chapters:
             path = locale_root / f"{chapter['id']}.json"
+            if not path.exists():
+                if locale == catalog["sourceLocale"]:
+                    raise ValueError(f"Missing source chapter: {path}")
+                continue
+            translated_chapters += 1
+            if revisions:
+                source_path = content / "locales" / catalog["sourceLocale"] / path.name
+                source_hash = hashlib.sha256(source_path.read_bytes()).hexdigest()
+                if revisions.get("chapters", {}).get(chapter["id"]) != source_hash:
+                    print(f"WARNING: {locale}/{chapter['id']} needs review against the updated source.")
             validate_schema(path, schemas / "locale-chapter.schema.json")
             localized = read_json(path)
+            inherited_details = "detailsLocale" in localized
+            if inherited_details and (
+                locale == catalog["sourceLocale"]
+                or localized["detailsLocale"] != catalog["sourceLocale"]
+            ):
+                raise ValueError(f"Invalid details locale in {path}")
             if localized["locale"] != locale:
                 raise ValueError(f"Incorrect locale in {path}")
             if localized["chapterId"] != chapter["id"]:
@@ -111,9 +159,16 @@ def main() -> None:
             localized_ids = [item["sutraId"] for item in localized["sutras"]]
             if localized_ids != chapter["sutraIds"]:
                 raise ValueError(f"Incomplete or misordered translation in {path}")
-            if not localized["description"]:
+            if not inherited_details and not localized["description"]:
                 raise ValueError(f"Missing chapter description in {path}")
+            if inherited_details and localized["description"] is not None:
+                raise ValueError(f"Inherited description must be null in {path}")
             for item in localized["sutras"]:
+                if inherited_details:
+                    if item["meaning"] is not None or item["explanation"] is not None:
+                        raise ValueError(f"Inherited sutra details must be null in {path}")
+                elif not item["meaning"]:
+                    raise ValueError(f"Missing meaning for {item['sutraId']} in {path}")
                 core_sutra = sutra_by_id[item["sutraId"]]
                 if item["initialPronunciation"] != item["pronunciation"].split()[0]:
                     raise ValueError(
@@ -128,8 +183,10 @@ def main() -> None:
                         f"Progressive pronunciation hints do not match the Sanskrit "
                         f"words for {item['sutraId']} in {path}"
                     )
-                if catalog["features"]["explanations"] and not item["explanation"]:
+                if not inherited_details and catalog["features"]["explanations"] and not item["explanation"]:
                     raise ValueError(f"Missing explanation for {item['sutraId']} in {path}")
+        if not translated_chapters:
+            raise ValueError(f"No translated chapters for {locale}")
 
     manifest_voice_ids = {voice["voiceId"] for voice in audio_manifest["voices"]}
     if manifest_voice_ids != voice_ids:

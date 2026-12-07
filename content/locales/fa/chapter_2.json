@@ -1,0 +1,1809 @@
+{
+  "locale": "fa",
+  "chapterId": "chapter_2",
+  "title": "Sadhana Pada",
+  "subtitle": "معنی واژه‌ها",
+  "description": null,
+  "sutras": [
+    {
+      "sutraId": "sutra_2_01",
+      "pronunciation": "ta-paḥ svā-dhyā-ya ī-śva-ra pra-ni-dhā-nā-ni kri-yā yo-gaḥ",
+      "initialPronunciation": "ta-paḥ",
+      "wordMeanings": [
+        {
+          "term": "tapaḥ",
+          "meaning": "انضباط، ریاضت"
+        },
+        {
+          "term": "svādhyāya",
+          "meaning": "مطالعهٔ متون مقدس، برخوانی و مطالعهٔ خویشتن"
+        },
+        {
+          "term": "īśvara",
+          "meaning": "پروردگار، آگاهی برتر"
+        },
+        {
+          "term": "praṇidhānāni",
+          "meaning": "سرسپردگی، واگذاری خویش"
+        },
+        {
+          "term": "kriyā",
+          "meaning": "کردار، تمرین"
+        },
+        {
+          "term": "yogaḥ",
+          "meaning": "یوگا"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_02",
+      "pronunciation": "sa-mā-dhi bhā-va-nār-thaḥ kle-śa ta-nū-ka-ra-ṇār-thaś cha",
+      "initialPronunciation": "sa-mā-dhi",
+      "wordMeanings": [
+        {
+          "term": "samādhi",
+          "meaning": "استغراق در مراقبه"
+        },
+        {
+          "term": "bhāvanārthaḥ",
+          "meaning": "برای پرورش و پدید آوردن"
+        },
+        {
+          "term": "kleśa",
+          "meaning": "عوامل رنج"
+        },
+        {
+          "term": "tanūkaraṇārthaḥ",
+          "meaning": "برای کاستن از شدت و ضعیف کردن"
+        },
+        {
+          "term": "ca",
+          "meaning": "و"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_03",
+      "pronunciation": "a-vid-yā as-mi-tā rā-ga dve-ṣa a-bhi-ni-ve-śāḥ kle-śāḥ",
+      "initialPronunciation": "a-vid-yā",
+      "wordMeanings": [
+        {
+          "term": "avidyā",
+          "meaning": "نادانی"
+        },
+        {
+          "term": "asmitā",
+          "meaning": "حسِ «من»"
+        },
+        {
+          "term": "rāga",
+          "meaning": "دلبستگی"
+        },
+        {
+          "term": "dveṣa",
+          "meaning": "بیزاری"
+        },
+        {
+          "term": "abhiniveśāḥ",
+          "meaning": "دلبستگی به زندگی، ترس از مرگ"
+        },
+        {
+          "term": "kleśāḥ",
+          "meaning": "عوامل رنج"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_04",
+      "pronunciation": "a-vid-yā kṣe-tram ut-ta-re-ṣām pra-sup-ta ta-nu vich-chhin-na u-dā-rā-ṇām",
+      "initialPronunciation": "a-vid-yā",
+      "wordMeanings": [
+        {
+          "term": "avidyā",
+          "meaning": "نادانی"
+        },
+        {
+          "term": "kṣetram",
+          "meaning": "میدان، بستر"
+        },
+        {
+          "term": "uttareṣām",
+          "meaning": "دیگر عوامل رنج"
+        },
+        {
+          "term": "prasupta",
+          "meaning": "خفته"
+        },
+        {
+          "term": "tanu",
+          "meaning": "تضعیف‌شده"
+        },
+        {
+          "term": "vicchinna",
+          "meaning": "گاه‌به‌گاه"
+        },
+        {
+          "term": "udārāṇām",
+          "meaning": "کاملاً فعال"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_05",
+      "pronunciation": "a-ni-tya a-śu-chi duḥ-kha a-nāt-ma-su ni-tya śu-chi su-kha āt-ma khyā-tir a-vid-yā",
+      "initialPronunciation": "a-ni-tya",
+      "wordMeanings": [
+        {
+          "term": "anitya",
+          "meaning": "ناپایدار"
+        },
+        {
+          "term": "aśuci",
+          "meaning": "ناپاک"
+        },
+        {
+          "term": "duḥkha",
+          "meaning": "رنج"
+        },
+        {
+          "term": "anātmasu",
+          "meaning": "در آنچه خویشتن نیست"
+        },
+        {
+          "term": "nitya",
+          "meaning": "پایدار"
+        },
+        {
+          "term": "śuci",
+          "meaning": "پاک"
+        },
+        {
+          "term": "sukha",
+          "meaning": "لذت"
+        },
+        {
+          "term": "ātma",
+          "meaning": "خویشتن"
+        },
+        {
+          "term": "khyātiḥ",
+          "meaning": "شناخت، ادراک"
+        },
+        {
+          "term": "avidyā",
+          "meaning": "نادانی"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_06",
+      "pronunciation": "dṛg dar-śa-na śak-tyor e-kāt-ma-tā i-va as-mi-tā",
+      "initialPronunciation": "dṛg",
+      "wordMeanings": [
+        {
+          "term": "dṛg",
+          "meaning": "بیننده"
+        },
+        {
+          "term": "darśana",
+          "meaning": "دیدن، توان شناختِ ذهن"
+        },
+        {
+          "term": "śaktyoḥ",
+          "meaning": "متعلق به این دو توانایی"
+        },
+        {
+          "term": "ekātmatā",
+          "meaning": "این‌همانی، یگانگی"
+        },
+        {
+          "term": "iva",
+          "meaning": "گویی، به‌ظاهر"
+        },
+        {
+          "term": "asmitā",
+          "meaning": "حسِ «من»"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_07",
+      "pronunciation": "su-kha a-nu-śa-yī rā-gaḥ",
+      "initialPronunciation": "su-kha",
+      "wordMeanings": [
+        {
+          "term": "sukha",
+          "meaning": "لذت"
+        },
+        {
+          "term": "anuśayī",
+          "meaning": "که در پی آن می‌آید و بر آن تکیه دارد"
+        },
+        {
+          "term": "rāgaḥ",
+          "meaning": "دلبستگی"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_08",
+      "pronunciation": "duḥ-kha a-nu-śa-yī dve-ṣaḥ",
+      "initialPronunciation": "duḥ-kha",
+      "wordMeanings": [
+        {
+          "term": "duḥkha",
+          "meaning": "رنج"
+        },
+        {
+          "term": "anuśayī",
+          "meaning": "که در پی آن می‌آید و بر آن تکیه دارد"
+        },
+        {
+          "term": "dveṣaḥ",
+          "meaning": "بیزاری"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_09",
+      "pronunciation": "sva ra-sa vā-hī vi-du-ṣo a-pi ta-thā rū-ḍhaḥ a-bhi-ni-ve-śaḥ",
+      "initialPronunciation": "sva",
+      "wordMeanings": [
+        {
+          "term": "svarasavāhī",
+          "meaning": "خودانگیخته، برخاسته از کششی درونی"
+        },
+        {
+          "term": "viduṣaḥ",
+          "meaning": "از آنِ دانا، از آنِ کسی که می‌داند"
+        },
+        {
+          "term": "api",
+          "meaning": "حتی"
+        },
+        {
+          "term": "tathā",
+          "meaning": "چنین"
+        },
+        {
+          "term": "rūḍhaḥ",
+          "meaning": "سخت ریشه‌دار"
+        },
+        {
+          "term": "abhiniveśaḥ",
+          "meaning": "دلبستگی به زندگی، ترس از مرگ"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_10",
+      "pronunciation": "te pra-ti-pra-sa-va he-yāḥ sūk-ṣmāḥ",
+      "initialPronunciation": "te",
+      "wordMeanings": [
+        {
+          "term": "te",
+          "meaning": "آن‌ها"
+        },
+        {
+          "term": "pratiprasava",
+          "meaning": "بازگشت و جذب در علت نخستین"
+        },
+        {
+          "term": "heyāḥ",
+          "meaning": "که باید برطرف شوند"
+        },
+        {
+          "term": "sūkṣmāḥ",
+          "meaning": "لطیف"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_11",
+      "pronunciation": "dhyā-na he-yāḥ tat vrit-ta-yaḥ",
+      "initialPronunciation": "dhyā-na",
+      "wordMeanings": [
+        {
+          "term": "dhyāna",
+          "meaning": "مراقبه"
+        },
+        {
+          "term": "heyāḥ",
+          "meaning": "که باید برطرف شوند"
+        },
+        {
+          "term": "tat",
+          "meaning": "متعلق به آن‌ها"
+        },
+        {
+          "term": "vṛttayaḥ",
+          "meaning": "جنبش‌ها، نمودها"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_12",
+      "pronunciation": "kle-śa mū-laḥ kar-ma ā-śa-yaḥ dṛṣ-ṭa a-dṛṣ-ṭa jan-ma ve-da-nī-yaḥ",
+      "initialPronunciation": "kle-śa",
+      "wordMeanings": [
+        {
+          "term": "kleśa",
+          "meaning": "عوامل رنج"
+        },
+        {
+          "term": "mūlaḥ",
+          "meaning": "که ریشه در آن دارد"
+        },
+        {
+          "term": "karma",
+          "meaning": "کردار و پیامدهای آن"
+        },
+        {
+          "term": "āśayaḥ",
+          "meaning": "اندوختهٔ نهفته، انباشت"
+        },
+        {
+          "term": "dṛṣṭa",
+          "meaning": "دیده‌شده، کنونی"
+        },
+        {
+          "term": "adṛṣṭa",
+          "meaning": "نادیده، آینده"
+        },
+        {
+          "term": "janma",
+          "meaning": "تولد، زندگی"
+        },
+        {
+          "term": "vedanīyaḥ",
+          "meaning": "که باید تجربه شود"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_13",
+      "pronunciation": "sa-ti mū-le tat vi-pā-kaḥ jā-ti ā-yuḥ bho-gāḥ",
+      "initialPronunciation": "sa-ti",
+      "wordMeanings": [
+        {
+          "term": "sati mūle",
+          "meaning": "تا هنگامی که ریشه پابرجاست"
+        },
+        {
+          "term": "tat",
+          "meaning": "متعلق به آن"
+        },
+        {
+          "term": "vipākaḥ",
+          "meaning": "به ثمر رسیدن، ثمره"
+        },
+        {
+          "term": "jāti",
+          "meaning": "تولد، وضعیت"
+        },
+        {
+          "term": "āyuḥ",
+          "meaning": "طول عمر"
+        },
+        {
+          "term": "bhogāḥ",
+          "meaning": "تجربه‌ها"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_14",
+      "pronunciation": "te hlā-da pa-ri-tā-pa pha-lāḥ puṇ-ya a-puṇ-ya he-tut-vāt",
+      "initialPronunciation": "te",
+      "wordMeanings": [
+        {
+          "term": "te",
+          "meaning": "آن‌ها"
+        },
+        {
+          "term": "hlāda",
+          "meaning": "لذت"
+        },
+        {
+          "term": "paritāpa",
+          "meaning": "رنج"
+        },
+        {
+          "term": "phalāḥ",
+          "meaning": "که ثمره‌شان این‌هاست"
+        },
+        {
+          "term": "puṇya",
+          "meaning": "نیک‌کرداری، فضیلت"
+        },
+        {
+          "term": "apuṇya",
+          "meaning": "بدکرداری، دوری از فضیلت"
+        },
+        {
+          "term": "hetutvāt",
+          "meaning": "به سبب"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_15",
+      "pronunciation": "pa-ri-ṇā-ma tā-pa sam-skā-ra duḥ-khaiḥ gu-ṇa vrit-ti vi-ro-dhāch cha duḥ-kham e-va sar-vam vi-ve-ki-naḥ",
+      "initialPronunciation": "pa-ri-ṇā-ma",
+      "wordMeanings": [
+        {
+          "term": "pariṇāma",
+          "meaning": "دگرگونی"
+        },
+        {
+          "term": "tāpa",
+          "meaning": "عذاب، بی‌قراری"
+        },
+        {
+          "term": "saṁskāra",
+          "meaning": "نقش‌های نهفته در ذهن"
+        },
+        {
+          "term": "duḥkhaiḥ",
+          "meaning": "به سبب رنج‌ها"
+        },
+        {
+          "term": "guṇa",
+          "meaning": "کیفیت‌های طبیعت"
+        },
+        {
+          "term": "vṛtti",
+          "meaning": "فعالیت، جنبش‌ها"
+        },
+        {
+          "term": "virodhāt",
+          "meaning": "به سبب تعارض"
+        },
+        {
+          "term": "ca",
+          "meaning": "و"
+        },
+        {
+          "term": "duḥkham",
+          "meaning": "رنج"
+        },
+        {
+          "term": "eva",
+          "meaning": "فقط"
+        },
+        {
+          "term": "sarvam",
+          "meaning": "همه‌چیز"
+        },
+        {
+          "term": "vivekinaḥ",
+          "meaning": "برای کسی که تمییز می‌دهد"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_16",
+      "pronunciation": "he-yam duḥ-kham a-nā-ga-tam",
+      "initialPronunciation": "he-yam",
+      "wordMeanings": [
+        {
+          "term": "heyam",
+          "meaning": "که باید از آن پرهیز کرد"
+        },
+        {
+          "term": "duḥkham",
+          "meaning": "رنج"
+        },
+        {
+          "term": "anāgatam",
+          "meaning": "هنوز فرانرسیده، آینده"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_17",
+      "pronunciation": "dra-ṣṭri dṛś-ya-yoḥ sam-yo-gaḥ he-ya he-tuḥ",
+      "initialPronunciation": "dra-ṣṭri",
+      "wordMeanings": [
+        {
+          "term": "draṣṭṛ-dṛśyayoḥ",
+          "meaning": "متعلق به بیننده و آنچه دیده می‌شود"
+        },
+        {
+          "term": "saṁyogaḥ",
+          "meaning": "پیوند، یکی انگاشتن"
+        },
+        {
+          "term": "heya",
+          "meaning": "که باید از آن پرهیز کرد"
+        },
+        {
+          "term": "hetuḥ",
+          "meaning": "علت"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_18",
+      "pronunciation": "pra-kā-śa kri-yā sthi-ti śī-lam bhū-ta in-dri-ya āt-ma-kam bho-ga a-pa-var-ga ar-tham dṛś-yam",
+      "initialPronunciation": "pra-kā-śa",
+      "wordMeanings": [
+        {
+          "term": "prakāśa",
+          "meaning": "درخشندگی"
+        },
+        {
+          "term": "kriyā",
+          "meaning": "فعالیت"
+        },
+        {
+          "term": "sthiti",
+          "meaning": "ثبات، لَختی"
+        },
+        {
+          "term": "śīlam",
+          "meaning": "که سرشتش چنین است"
+        },
+        {
+          "term": "bhūta",
+          "meaning": "عناصر"
+        },
+        {
+          "term": "indriya",
+          "meaning": "حواس"
+        },
+        {
+          "term": "ātmakam",
+          "meaning": "تشکیل‌شده از"
+        },
+        {
+          "term": "bhoga",
+          "meaning": "تجربه"
+        },
+        {
+          "term": "apavarga",
+          "meaning": "رهایی"
+        },
+        {
+          "term": "artham",
+          "meaning": "که هدفش این است"
+        },
+        {
+          "term": "dṛśyam",
+          "meaning": "آنچه دیده می‌شود، آنچه شناختنی است"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_19",
+      "pronunciation": "vi-śe-ṣa a-vi-śe-ṣa lin-ga mā-tra a-lin-gā-ni gu-ṇa par-vā-ṇi",
+      "initialPronunciation": "vi-śe-ṣa",
+      "wordMeanings": [
+        {
+          "term": "viśeṣa",
+          "meaning": "خاص، متمایز"
+        },
+        {
+          "term": "aviśeṣa",
+          "meaning": "نامتمایز، فاقد ویژگی خاص"
+        },
+        {
+          "term": "liṅga mātra",
+          "meaning": "صرفاً نشانهٔ تمایز (در اینجا عقل، mahat)"
+        },
+        {
+          "term": "aliṅgāni",
+          "meaning": "بی‌نشانه، نامتجلی"
+        },
+        {
+          "term": "guṇa",
+          "meaning": "کیفیت‌های طبیعت"
+        },
+        {
+          "term": "parvāṇi",
+          "meaning": "مرحله‌ها، مرتبه‌ها"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_20",
+      "pronunciation": "dra-ṣṭā dṛ-śi mā-traḥ śud-dhaḥ a-pi prat-ya-ya a-nu-pa-śyaḥ",
+      "initialPronunciation": "dra-ṣṭā",
+      "wordMeanings": [
+        {
+          "term": "draṣṭā",
+          "meaning": "بیننده"
+        },
+        {
+          "term": "dṛśi mātraḥ",
+          "meaning": "توان نابِ دیدن"
+        },
+        {
+          "term": "śuddhaḥ",
+          "meaning": "پاک"
+        },
+        {
+          "term": "api",
+          "meaning": "اگرچه"
+        },
+        {
+          "term": "pratyaya",
+          "meaning": "محتوای ذهن، ادراک"
+        },
+        {
+          "term": "anupaśyaḥ",
+          "meaning": "که از طریق آن می‌نگرد"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_21",
+      "pronunciation": "tad ar-tha e-va dṛś-ya-sya āt-mā",
+      "initialPronunciation": "tad",
+      "wordMeanings": [
+        {
+          "term": "tad artha",
+          "meaning": "برای مقصود او"
+        },
+        {
+          "term": "eva",
+          "meaning": "فقط"
+        },
+        {
+          "term": "dṛśyasya",
+          "meaning": "متعلق به آنچه دیده می‌شود"
+        },
+        {
+          "term": "ātmā",
+          "meaning": "ذات، سرشت"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_22",
+      "pronunciation": "kri-ta ar-tham pra-ti na-ṣṭam a-pi a-na-ṣṭam tad an-ya sā-dhā-ra-ṇa-tvāt",
+      "initialPronunciation": "kri-ta",
+      "wordMeanings": [
+        {
+          "term": "kṛtārtham",
+          "meaning": "کسی که به مقصود رسیده است"
+        },
+        {
+          "term": "prati",
+          "meaning": "در نسبت با"
+        },
+        {
+          "term": "naṣṭam",
+          "meaning": "پایان‌یافته، زایل‌شده"
+        },
+        {
+          "term": "api",
+          "meaning": "اگرچه"
+        },
+        {
+          "term": "anaṣṭam",
+          "meaning": "که از میان نرفته است"
+        },
+        {
+          "term": "tad-anya-sādhāraṇatvāt",
+          "meaning": "زیرا میان دیگران مشترک است"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_23",
+      "pronunciation": "sva svā-mi śak-tyoḥ sva-rū-pa u-pa-lab-dhi he-tuḥ sam-yo-gaḥ",
+      "initialPronunciation": "sva",
+      "wordMeanings": [
+        {
+          "term": "sva",
+          "meaning": "آنچه در تملک است، آنچه دیده می‌شود"
+        },
+        {
+          "term": "svāmi",
+          "meaning": "دارنده، بیننده"
+        },
+        {
+          "term": "śaktyoḥ",
+          "meaning": "متعلق به این دو توانایی"
+        },
+        {
+          "term": "svarūpa",
+          "meaning": "سرشتِ خود"
+        },
+        {
+          "term": "upalabdhi",
+          "meaning": "شناخت، بازشناسی"
+        },
+        {
+          "term": "hetuḥ",
+          "meaning": "علت"
+        },
+        {
+          "term": "saṁyogaḥ",
+          "meaning": "پیوند"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_24",
+      "pronunciation": "tas-ya he-tuḥ a-vid-yā",
+      "initialPronunciation": "tas-ya",
+      "wordMeanings": [
+        {
+          "term": "tasya",
+          "meaning": "متعلق به آن"
+        },
+        {
+          "term": "hetuḥ",
+          "meaning": "علت"
+        },
+        {
+          "term": "avidyā",
+          "meaning": "نادانی"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_25",
+      "pronunciation": "tad a-bhā-vāt sam-yo-ga a-bhā-vaḥ hā-nam tad dṛ-śeḥ kai-val-yam",
+      "initialPronunciation": "tad",
+      "wordMeanings": [
+        {
+          "term": "tad abhāvāt",
+          "meaning": "به سبب نبودِ آن"
+        },
+        {
+          "term": "saṁyoga",
+          "meaning": "پیوند"
+        },
+        {
+          "term": "abhāvaḥ",
+          "meaning": "نبود"
+        },
+        {
+          "term": "hānam",
+          "meaning": "پایان یافتن"
+        },
+        {
+          "term": "tat",
+          "meaning": "آن"
+        },
+        {
+          "term": "dṛśeḥ",
+          "meaning": "از آنِ بیننده"
+        },
+        {
+          "term": "kaivalyam",
+          "meaning": "آزادی مطلق، جدا بودن"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_26",
+      "pronunciation": "vi-ve-ka khyā-tiḥ a-vi-pla-vā hā-no-pā-yaḥ",
+      "initialPronunciation": "vi-ve-ka",
+      "wordMeanings": [
+        {
+          "term": "viveka",
+          "meaning": "تمییز"
+        },
+        {
+          "term": "khyātiḥ",
+          "meaning": "شناخت روشن"
+        },
+        {
+          "term": "aviplavā",
+          "meaning": "بی‌وقفه، تزلزل‌ناپذیر"
+        },
+        {
+          "term": "hāna",
+          "meaning": "پایان یافتن"
+        },
+        {
+          "term": "upāyaḥ",
+          "meaning": "وسیله"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_27",
+      "pronunciation": "tas-ya sap-ta-dhā prān-ta bhū-miḥ praj-ñā",
+      "initialPronunciation": "tas-ya",
+      "wordMeanings": [
+        {
+          "term": "tasya",
+          "meaning": "از آنِ او، از آنِ آن تمرین‌کننده"
+        },
+        {
+          "term": "saptadhā",
+          "meaning": "به هفت گونه"
+        },
+        {
+          "term": "prānta",
+          "meaning": "نهایی، برترین"
+        },
+        {
+          "term": "bhūmiḥ",
+          "meaning": "مرحله، مرتبه"
+        },
+        {
+          "term": "prajñā",
+          "meaning": "خرد، شناخت تمییزدهنده"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_28",
+      "pronunciation": "yo-ga an-ga a-nu-ṣṭhā-nāt a-śud-dhi kṣa-ye jñā-na dīp-tiḥ ā vi-ve-ka khyā-teḥ",
+      "initialPronunciation": "yo-ga",
+      "wordMeanings": [
+        {
+          "term": "yoga",
+          "meaning": "یوگا"
+        },
+        {
+          "term": "aṅga",
+          "meaning": "اندام‌ها، اجزا"
+        },
+        {
+          "term": "anuṣṭhānāt",
+          "meaning": "از راه تمرین پیوسته"
+        },
+        {
+          "term": "aśuddhi",
+          "meaning": "ناپاکی"
+        },
+        {
+          "term": "kṣaye",
+          "meaning": "با از میان رفتن"
+        },
+        {
+          "term": "jñāna",
+          "meaning": "شناخت"
+        },
+        {
+          "term": "dīptiḥ",
+          "meaning": "نور، درخشش"
+        },
+        {
+          "term": "ā",
+          "meaning": "تا"
+        },
+        {
+          "term": "viveka khyāteḥ",
+          "meaning": "شناخت تمییزدهنده"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_29",
+      "pronunciation": "ya-ma ni-ya-ma ā-sa-na prā-ṇā-yā-ma prat-yā-hā-ra dhā-ra-ṇā dhyā-na sa-mā-dhi aṣ-ṭān-gā-ni",
+      "initialPronunciation": "ya-ma",
+      "wordMeanings": [
+        {
+          "term": "yama",
+          "meaning": "پرهیزهای اخلاقی"
+        },
+        {
+          "term": "niyama",
+          "meaning": "آداب عملی"
+        },
+        {
+          "term": "āsana",
+          "meaning": "وضعیت بدن"
+        },
+        {
+          "term": "prāṇāyāma",
+          "meaning": "تنظیم تنفس"
+        },
+        {
+          "term": "pratyāhāra",
+          "meaning": "بازکشیدن حواس از موضوعاتشان"
+        },
+        {
+          "term": "dhāraṇā",
+          "meaning": "تمرکز"
+        },
+        {
+          "term": "dhyāna",
+          "meaning": "مراقبه"
+        },
+        {
+          "term": "samādhi",
+          "meaning": "استغراق در مراقبه"
+        },
+        {
+          "term": "aṣṭāṅgāni",
+          "meaning": "هشت اندام"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_30",
+      "pronunciation": "a-him-sā sat-ya a-ste-ya brah-ma-char-ya a-pa-ri-gra-hāḥ ya-māḥ",
+      "initialPronunciation": "a-him-sā",
+      "wordMeanings": [
+        {
+          "term": "ahiṁsā",
+          "meaning": "پرهیز از خشونت"
+        },
+        {
+          "term": "satya",
+          "meaning": "راست‌گویی"
+        },
+        {
+          "term": "asteya",
+          "meaning": "دزدی نکردن"
+        },
+        {
+          "term": "brahmacarya",
+          "meaning": "خویشتن‌داری جنسی، رفتار معطوف به امر مطلق"
+        },
+        {
+          "term": "aparigrahāḥ",
+          "meaning": "پرهیز از تملک‌جویی"
+        },
+        {
+          "term": "yamāḥ",
+          "meaning": "پرهیزها"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_31",
+      "pronunciation": "jā-ti de-śa kā-la sa-ma-ya a-na-va-chhin-nāḥ sār-va-bhau-mā ma-hā-vra-tam",
+      "initialPronunciation": "jā-ti",
+      "wordMeanings": [
+        {
+          "term": "jāti",
+          "meaning": "تولد، وضعیت"
+        },
+        {
+          "term": "deśa",
+          "meaning": "مکان"
+        },
+        {
+          "term": "kāla",
+          "meaning": "زمان"
+        },
+        {
+          "term": "samaya",
+          "meaning": "شرایط"
+        },
+        {
+          "term": "anavacchinnāḥ",
+          "meaning": "بی‌محدودیت"
+        },
+        {
+          "term": "sārvabhaumāḥ",
+          "meaning": "همگانی"
+        },
+        {
+          "term": "mahāvratam",
+          "meaning": "پیمان بزرگ"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_32",
+      "pronunciation": "śau-cha san-to-ṣa ta-paḥ svā-dhyā-ya ī-śva-ra pra-ni-dhā-nā-ni ni-ya-māḥ",
+      "initialPronunciation": "śau-cha",
+      "wordMeanings": [
+        {
+          "term": "śauca",
+          "meaning": "پاکی"
+        },
+        {
+          "term": "santoṣa",
+          "meaning": "خرسندی"
+        },
+        {
+          "term": "tapaḥ",
+          "meaning": "انضباط، ریاضت"
+        },
+        {
+          "term": "svādhyāya",
+          "meaning": "مطالعهٔ متون مقدس، برخوانی و مطالعهٔ خویشتن"
+        },
+        {
+          "term": "īśvara",
+          "meaning": "پروردگار"
+        },
+        {
+          "term": "praṇidhānāni",
+          "meaning": "سرسپردگی، واگذاری خویش"
+        },
+        {
+          "term": "niyamāḥ",
+          "meaning": "آداب عملی"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_33",
+      "pronunciation": "vi-tar-ka bā-dha-ne pra-ti-pak-ṣa bhā-va-nam",
+      "initialPronunciation": "vi-tar-ka",
+      "wordMeanings": [
+        {
+          "term": "vitarka",
+          "meaning": "اندیشه‌های زیان‌آور و ناسازگار با اصول یوگا"
+        },
+        {
+          "term": "bādhane",
+          "meaning": "هنگامی که مزاحمت ایجاد می‌کنند"
+        },
+        {
+          "term": "pratipakṣa",
+          "meaning": "ضدّ آن"
+        },
+        {
+          "term": "bhāvanam",
+          "meaning": "پرورش، تأمل"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_34",
+      "pronunciation": "vi-tar-kā him-sā-da-yaḥ kri-ta kā-ri-ta a-nu-mo-di-tā lo-bha kro-dha mo-ha pūr-va-kāḥ mri-du madh-ya a-dhi-mā-trā duḥ-kha aj-ñā-na a-nan-ta pha-lā i-ti pra-ti-pak-ṣa bhā-va-nam",
+      "initialPronunciation": "vi-tar-kā",
+      "wordMeanings": [
+        {
+          "term": "vitarkāḥ",
+          "meaning": "اندیشه‌های ناسازگار با اصول یوگا"
+        },
+        {
+          "term": "hiṁsādayaḥ",
+          "meaning": "خشونت و مانند آن"
+        },
+        {
+          "term": "kṛta",
+          "meaning": "به دست خود انجام‌شده"
+        },
+        {
+          "term": "kārita",
+          "meaning": "که دیگران را به انجامشان واداشته‌اند"
+        },
+        {
+          "term": "anumoditāḥ",
+          "meaning": "مورد تأیید"
+        },
+        {
+          "term": "lobha",
+          "meaning": "آز"
+        },
+        {
+          "term": "krodha",
+          "meaning": "خشم"
+        },
+        {
+          "term": "moha",
+          "meaning": "پندار باطل"
+        },
+        {
+          "term": "pūrvakāḥ",
+          "meaning": "که در پی آن‌ها یا به انگیزهٔ آن‌ها پدید می‌آیند"
+        },
+        {
+          "term": "mṛdu",
+          "meaning": "خفیف"
+        },
+        {
+          "term": "madhya",
+          "meaning": "متوسط"
+        },
+        {
+          "term": "adhimātrāḥ",
+          "meaning": "شدید"
+        },
+        {
+          "term": "duḥkha",
+          "meaning": "رنج"
+        },
+        {
+          "term": "ajñāna",
+          "meaning": "نادانی"
+        },
+        {
+          "term": "ananta",
+          "meaning": "بی‌پایان"
+        },
+        {
+          "term": "phalāḥ",
+          "meaning": "که ثمره‌شان این است"
+        },
+        {
+          "term": "iti",
+          "meaning": "چنین"
+        },
+        {
+          "term": "pratipakṣa",
+          "meaning": "ضدّ آن"
+        },
+        {
+          "term": "bhāvanam",
+          "meaning": "تأمل"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_35",
+      "pronunciation": "a-him-sā pra-ti-ṣṭhā-yām tat san-ni-dhau vai-ra tyā-gaḥ",
+      "initialPronunciation": "a-him-sā",
+      "wordMeanings": [
+        {
+          "term": "ahiṁsā",
+          "meaning": "پرهیز از خشونت"
+        },
+        {
+          "term": "pratiṣṭhāyām",
+          "meaning": "هنگامی که استوار شده است"
+        },
+        {
+          "term": "tat",
+          "meaning": "از آنِ آن شخص"
+        },
+        {
+          "term": "sannidhau",
+          "meaning": "در حضور"
+        },
+        {
+          "term": "vaira",
+          "meaning": "دشمنی"
+        },
+        {
+          "term": "tyāgaḥ",
+          "meaning": "رها کردن"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_36",
+      "pronunciation": "sat-ya pra-ti-ṣṭhā-yām kri-yā pha-la ā-śra-yat-vam",
+      "initialPronunciation": "sat-ya",
+      "wordMeanings": [
+        {
+          "term": "satya",
+          "meaning": "راست‌گویی"
+        },
+        {
+          "term": "pratiṣṭhāyām",
+          "meaning": "هنگامی که استوار شده است"
+        },
+        {
+          "term": "kriyā",
+          "meaning": "کردار"
+        },
+        {
+          "term": "phala",
+          "meaning": "ثمره"
+        },
+        {
+          "term": "āśrayatvam",
+          "meaning": "وابستگی، تکیه‌گاه"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_37",
+      "pronunciation": "a-ste-ya pra-ti-ṣṭhā-yām sar-va rat-na u-pas-thā-nam",
+      "initialPronunciation": "a-ste-ya",
+      "wordMeanings": [
+        {
+          "term": "asteya",
+          "meaning": "دزدی نکردن"
+        },
+        {
+          "term": "pratiṣṭhāyām",
+          "meaning": "هنگامی که استوار شده است"
+        },
+        {
+          "term": "sarva",
+          "meaning": "همه"
+        },
+        {
+          "term": "ratna",
+          "meaning": "گنج‌ها، جواهرات"
+        },
+        {
+          "term": "upasthānam",
+          "meaning": "پدیدار شدن، روی آوردن"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_38",
+      "pronunciation": "brah-ma-char-ya pra-ti-ṣṭhā-yām vī-rya lā-bhaḥ",
+      "initialPronunciation": "brah-ma-char-ya",
+      "wordMeanings": [
+        {
+          "term": "brahmacarya",
+          "meaning": "خویشتن‌داری جنسی، رفتار معطوف به امر مطلق"
+        },
+        {
+          "term": "pratiṣṭhāyām",
+          "meaning": "هنگامی که استوار شده است"
+        },
+        {
+          "term": "vīrya",
+          "meaning": "نیرو، توان"
+        },
+        {
+          "term": "lābhaḥ",
+          "meaning": "دستیابی"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_39",
+      "pronunciation": "a-pa-ri-gra-ha sthai-rye jan-ma ka-than-tā sam-bo-dhaḥ",
+      "initialPronunciation": "a-pa-ri-gra-ha",
+      "wordMeanings": [
+        {
+          "term": "aparigraha",
+          "meaning": "پرهیز از تملک‌جویی"
+        },
+        {
+          "term": "sthairye",
+          "meaning": "هنگامی که پایدار است"
+        },
+        {
+          "term": "janma",
+          "meaning": "تولد"
+        },
+        {
+          "term": "kathantā",
+          "meaning": "چگونگی، شیوه‌ها"
+        },
+        {
+          "term": "saṁbodhaḥ",
+          "meaning": "شناخت کامل"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_40",
+      "pronunciation": "śau-chāt svān-ga ju-gup-sā pa-rair a-sam-sar-gaḥ",
+      "initialPronunciation": "śau-chāt",
+      "wordMeanings": [
+        {
+          "term": "śaucāt",
+          "meaning": "از راه پاکی"
+        },
+        {
+          "term": "svāṅga",
+          "meaning": "بدنِ خود"
+        },
+        {
+          "term": "jugupsā",
+          "meaning": "بیزاری، انزجار"
+        },
+        {
+          "term": "paraiḥ",
+          "meaning": "با دیگران، با بدن‌های دیگران"
+        },
+        {
+          "term": "asaṁsargaḥ",
+          "meaning": "نبود تماس، دوری از معاشرت"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_41",
+      "pronunciation": "sat-tva śud-dhi sau-ma-na-sya e-kā-grya in-dri-ya ja-ya āt-ma dar-śa-na yog-ya-tvān-i cha",
+      "initialPronunciation": "sat-tva",
+      "wordMeanings": [
+        {
+          "term": "sattva",
+          "meaning": "ذهن، گوهر روشن"
+        },
+        {
+          "term": "śuddhi",
+          "meaning": "پاکی"
+        },
+        {
+          "term": "saumanasya",
+          "meaning": "آرامش"
+        },
+        {
+          "term": "ekāgrya",
+          "meaning": "تمرکز بر یک نقطه"
+        },
+        {
+          "term": "indriya",
+          "meaning": "حواس"
+        },
+        {
+          "term": "jaya",
+          "meaning": "چیرگی"
+        },
+        {
+          "term": "ātma",
+          "meaning": "خویشتن"
+        },
+        {
+          "term": "darśana",
+          "meaning": "دیدن"
+        },
+        {
+          "term": "yogyatvāni",
+          "meaning": "شایستگی"
+        },
+        {
+          "term": "ca",
+          "meaning": "و"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_42",
+      "pronunciation": "san-to-ṣāt a-nut-ta-maḥ su-kha lā-bhaḥ",
+      "initialPronunciation": "san-to-ṣāt",
+      "wordMeanings": [
+        {
+          "term": "santoṣāt",
+          "meaning": "از راه خرسندی"
+        },
+        {
+          "term": "anuttamaḥ",
+          "meaning": "بی‌مانند، برترین"
+        },
+        {
+          "term": "sukha",
+          "meaning": "شادکامی"
+        },
+        {
+          "term": "lābhaḥ",
+          "meaning": "دستیابی"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_43",
+      "pronunciation": "kā-ya in-dri-ya sid-dhiḥ a-śud-dhi kṣa-yāt ta-pa-saḥ",
+      "initialPronunciation": "kā-ya",
+      "wordMeanings": [
+        {
+          "term": "kāya",
+          "meaning": "بدن"
+        },
+        {
+          "term": "indriya",
+          "meaning": "حواس"
+        },
+        {
+          "term": "siddhiḥ",
+          "meaning": "کمال، تسلط"
+        },
+        {
+          "term": "aśuddhi",
+          "meaning": "ناپاکی"
+        },
+        {
+          "term": "kṣayāt",
+          "meaning": "با از میان رفتن"
+        },
+        {
+          "term": "tapasaḥ",
+          "meaning": "از راه انضباط و ریاضت"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_44",
+      "pronunciation": "svā-dhyā-yāt iṣ-ṭa de-va-tā sam-pra-yo-gaḥ",
+      "initialPronunciation": "svā-dhyā-yāt",
+      "wordMeanings": [
+        {
+          "term": "svādhyāyāt",
+          "meaning": "از راه مطالعهٔ متون مقدس، برخوانی و مطالعهٔ خویشتن"
+        },
+        {
+          "term": "iṣṭa",
+          "meaning": "برگزیده"
+        },
+        {
+          "term": "devatā",
+          "meaning": "ایزد"
+        },
+        {
+          "term": "samprayogaḥ",
+          "meaning": "یگانگی، پیوند"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_45",
+      "pronunciation": "sa-mā-dhi sid-dhiḥ ī-śva-ra pra-ni-dhā-nāt",
+      "initialPronunciation": "sa-mā-dhi",
+      "wordMeanings": [
+        {
+          "term": "samādhi",
+          "meaning": "استغراق در مراقبه"
+        },
+        {
+          "term": "siddhiḥ",
+          "meaning": "کمال، به انجام رسیدن"
+        },
+        {
+          "term": "īśvara",
+          "meaning": "پروردگار، آگاهی برتر"
+        },
+        {
+          "term": "praṇidhānāt",
+          "meaning": "از راه سرسپردگی و واگذاری خویش"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_46",
+      "pronunciation": "sthi-ra su-kham ā-sa-nam",
+      "initialPronunciation": "sthi-ra",
+      "wordMeanings": [
+        {
+          "term": "sthira",
+          "meaning": "پایدار"
+        },
+        {
+          "term": "sukham",
+          "meaning": "راحت، بی‌تکلف"
+        },
+        {
+          "term": "āsanam",
+          "meaning": "وضعیت بدن"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_47",
+      "pronunciation": "pra-yat-na śai-thil-ya a-nan-ta sa-mā-pat-ti-bhyām",
+      "initialPronunciation": "pra-yat-na",
+      "wordMeanings": [
+        {
+          "term": "prayatna-śaithilya-ananta-samāpattibhyām",
+          "meaning": "از راه کاستن از تقلا و مستغرق شدن در بی‌کران (Ananta)"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_48",
+      "pronunciation": "ta-taḥ dvan-dva a-na-bhi-ghā-taḥ",
+      "initialPronunciation": "ta-taḥ",
+      "wordMeanings": [
+        {
+          "term": "tataḥ",
+          "meaning": "آنگاه، در نتیجهٔ آن"
+        },
+        {
+          "term": "dvandva",
+          "meaning": "جفت‌های متضاد"
+        },
+        {
+          "term": "anabhighātaḥ",
+          "meaning": "برکنار ماندن از آشفتگی، مصونیت"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_49",
+      "pronunciation": "tas-min sa-ti śvā-sa pra-śvā-sa-yoḥ ga-ti vich-che-daḥ prā-ṇā-yā-maḥ",
+      "initialPronunciation": "tas-min",
+      "wordMeanings": [
+        {
+          "term": "tasmin",
+          "meaning": "در آن وضعیت، پس از آن"
+        },
+        {
+          "term": "sati",
+          "meaning": "هنگامی که استوار شده است"
+        },
+        {
+          "term": "śvāsa-praśvāsayoḥ",
+          "meaning": "مربوط به دم و بازدم"
+        },
+        {
+          "term": "gati",
+          "meaning": "حرکت"
+        },
+        {
+          "term": "vicchedaḥ",
+          "meaning": "وقفه، تنظیم"
+        },
+        {
+          "term": "prāṇāyāmaḥ",
+          "meaning": "تنظیم نفسِ حیات‌بخش"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_50",
+      "pronunciation": "bāh-ya a-bhyan-ta-ra stam-bha vrit-tiḥ de-śa kā-la sam-khyā-bhiḥ pa-ri-dṛṣ-ṭaḥ dīr-gha sūk-ṣmaḥ",
+      "initialPronunciation": "bāh-ya",
+      "wordMeanings": [
+        {
+          "term": "bāhya",
+          "meaning": "بیرونی، پس از بازدم"
+        },
+        {
+          "term": "abhyantara",
+          "meaning": "درونی، پس از دم"
+        },
+        {
+          "term": "stambha",
+          "meaning": "تعلیق تنفس"
+        },
+        {
+          "term": "vṛttiḥ",
+          "meaning": "شیوه"
+        },
+        {
+          "term": "deśa-kāla-saṁkhyābhiḥ",
+          "meaning": "بر حسب مکان، مدت و تعداد"
+        },
+        {
+          "term": "paridṛṣṭaḥ",
+          "meaning": "مشاهده‌شده، تنظیم‌شده"
+        },
+        {
+          "term": "dīrgha",
+          "meaning": "طولانی"
+        },
+        {
+          "term": "sūkṣmaḥ",
+          "meaning": "لطیف"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_51",
+      "pronunciation": "bāh-ya a-bhyan-ta-ra vi-sha-ya āk-ṣe-pī cha-tur-thaḥ",
+      "initialPronunciation": "bāh-ya",
+      "wordMeanings": [
+        {
+          "term": "bāhya",
+          "meaning": "بیرونی"
+        },
+        {
+          "term": "abhyantara",
+          "meaning": "درونی"
+        },
+        {
+          "term": "viṣaya",
+          "meaning": "قلمرو، موضوع"
+        },
+        {
+          "term": "ākṣepī",
+          "meaning": "که فراتر می‌رود"
+        },
+        {
+          "term": "caturthaḥ",
+          "meaning": "چهارمین"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_52",
+      "pronunciation": "ta-taḥ kṣī-ya-te pra-kā-śa ā-va-ra-ṇam",
+      "initialPronunciation": "ta-taḥ",
+      "wordMeanings": [
+        {
+          "term": "tataḥ",
+          "meaning": "آنگاه، در نتیجهٔ آن"
+        },
+        {
+          "term": "kṣīyate",
+          "meaning": "نازک می‌شود، از میان می‌رود"
+        },
+        {
+          "term": "prakāśa",
+          "meaning": "نور"
+        },
+        {
+          "term": "āvaraṇam",
+          "meaning": "پرده، پوشش"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_53",
+      "pronunciation": "dhā-ra-ṇā-su cha yog-ya-tā ma-na-saḥ",
+      "initialPronunciation": "dhā-ra-ṇā-su",
+      "wordMeanings": [
+        {
+          "term": "dhāraṇāsu",
+          "meaning": "برای تمرین‌های تمرکز"
+        },
+        {
+          "term": "ca",
+          "meaning": "و"
+        },
+        {
+          "term": "yogyatā",
+          "meaning": "آمادگی، توانایی"
+        },
+        {
+          "term": "manasaḥ",
+          "meaning": "از آنِ ذهن"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_54",
+      "pronunciation": "sva vi-sha-ya a-sam-pra-yo-ge chit-tas-ya sva-rū-pa a-nu-kā-raḥ i-va in-dri-yā-ṇām prat-yā-hā-raḥ",
+      "initialPronunciation": "sva",
+      "wordMeanings": [
+        {
+          "term": "sva",
+          "meaning": "از آنِ خود"
+        },
+        {
+          "term": "viṣaya",
+          "meaning": "موضوع‌ها"
+        },
+        {
+          "term": "asaṁprayoge",
+          "meaning": "بدون تماس"
+        },
+        {
+          "term": "cittasya",
+          "meaning": "از آنِ ذهن"
+        },
+        {
+          "term": "svarūpa",
+          "meaning": "سرشتِ خود"
+        },
+        {
+          "term": "anukāraḥ",
+          "meaning": "تقلید"
+        },
+        {
+          "term": "iva",
+          "meaning": "گویی"
+        },
+        {
+          "term": "indriyāṇām",
+          "meaning": "از آنِ حواس"
+        },
+        {
+          "term": "pratyāhāraḥ",
+          "meaning": "بازکشیدن حواس از موضوعاتشان"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_2_55",
+      "pronunciation": "ta-taḥ pa-ra-mā va-śya-tā in-dri-yā-ṇām",
+      "initialPronunciation": "ta-taḥ",
+      "wordMeanings": [
+        {
+          "term": "tataḥ",
+          "meaning": "آنگاه، در نتیجهٔ آن"
+        },
+        {
+          "term": "paramā",
+          "meaning": "برترین"
+        },
+        {
+          "term": "vaśyatā",
+          "meaning": "تسلط، مهار"
+        },
+        {
+          "term": "indriyāṇām",
+          "meaning": "از آنِ حواس"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    }
+  ],
+  "detailsLocale": "it"
+}

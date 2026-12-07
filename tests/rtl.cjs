@@ -1,0 +1,30 @@
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const {JSDOM}=require('jsdom');
+const root=path.resolve(__dirname,'..');
+const dom=new JSDOM('<div id="app"></div>',{url:'https://example.org/sutra/?lang=fa&approfondimenti=1#chapter=1',runScripts:'outside-only'});
+try {
+ const w=dom.window; w.scrollTo=()=>{};
+ w.Audio=class extends w.EventTarget {pause(){}load(){}removeAttribute(){}};
+ w.eval(fs.readFileSync(path.join(root,'data/content.bundle.js'),'utf8'));
+ const data=w.SUTRA_BY_HEART_DATA;
+ const fixture=JSON.parse(JSON.stringify(data.locales.it));
+ fixture.ui.metadata.language='fa';fixture.ui.metadata.direction='rtl';
+ fixture.ui.cover.chapterCount='بخش {chapter} · {sutras}';
+ fixture.chapters.forEach(c=>{c.locale='fa';c.detailsLocale='it';c.description=null;c.sutras.forEach(s=>{s.meaning=null;s.explanation=null;});});
+ data.locales.fa=fixture;
+ if(!data.catalog.supportedLocales.includes('fa'))data.catalog.supportedLocales.push('fa');
+ w.eval(fs.readFileSync(path.join(root,'js/sutra-by-heart.js'),'utf8'));
+ const d=w.document;
+ assert.equal(d.documentElement.dir,'rtl','Persian must use RTL');
+ assert.equal(d.querySelector('.cover-count').dir,'auto','Localized counter must follow its text direction');
+ const ltr='.sanskrit,.pronunciation,.number,.word-term,.audio-time,.recitation-text,.meaning,.sutra-explanation-text,.chapter-introduction-text';
+ for(const node of d.querySelectorAll(ltr))assert.equal(node.dir,'ltr',`${node.className} must keep LTR`);
+ w.location.hash='';w.dispatchEvent(new w.HashChangeEvent('hashchange'));
+ assert.equal(d.documentElement.lang,'it');assert.equal(d.documentElement.dir,'ltr');
+ for(const node of d.querySelectorAll('.sequence-current-sanskrit,.sequence-current-pronunciation,.verification-hint-sanskrit,.verification-hint-pronunciation,.verification-solution-sanskrit,.verification-solution-pronunciation,.audio-time'))assert.equal(node.dir,'ltr');
+ w.location.hash='chapter=2';w.dispatchEvent(new w.HashChangeEvent('hashchange'));
+ assert.equal(d.documentElement.lang,'fa');assert.equal(d.documentElement.dir,'rtl');
+ console.log('RTL direction and LTR Sanskrit/notes/timing survived route changes.');
+} finally {dom.window.close();}

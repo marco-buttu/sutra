@@ -1,0 +1,1642 @@
+{
+  "locale": "zh-CN",
+  "chapterId": "chapter_1",
+  "title": "Samadhi Pada",
+  "subtitle": "逐词释义",
+  "description": null,
+  "sutras": [
+    {
+      "sutraId": "sutra_1_01",
+      "pronunciation": "a-tha yo-gā-nu-śā-sa-nam",
+      "initialPronunciation": "a-tha",
+      "wordMeanings": [
+        {
+          "term": "atha",
+          "meaning": "现在"
+        },
+        {
+          "term": "yoga",
+          "meaning": "瑜伽"
+        },
+        {
+          "term": "anuśāsanam",
+          "meaning": "系统的教导、阐述"
+        }
+      ],
+      "meaning": null,
+      "explanation": null,
+      "hintPronunciations": [
+        "a-tha",
+        "yo-gā-nu-śā-sa-nam"
+      ]
+    },
+    {
+      "sutraId": "sutra_1_02",
+      "pronunciation": "yo-gaś cit-ta-vṛt-ti-ni-ro-dhaḥ",
+      "initialPronunciation": "yo-gaś",
+      "hintPronunciations": [
+        "yo-gaś",
+        "cit-ta-vṛt-ti-ni-ro-dhaḥ"
+      ],
+      "wordMeanings": [
+        {
+          "term": "yogaḥ",
+          "meaning": "瑜伽"
+        },
+        {
+          "term": "citta",
+          "meaning": "心"
+        },
+        {
+          "term": "vṛtti",
+          "meaning": "波动"
+        },
+        {
+          "term": "nirodhaḥ",
+          "meaning": "止息"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_03",
+      "pronunciation": "ta-dā dra-shṭuḥ sva-rū-pe a-va-sthā-nam",
+      "initialPronunciation": "ta-dā",
+      "wordMeanings": [
+        {
+          "term": "tadā",
+          "meaning": "那时"
+        },
+        {
+          "term": "draṣṭuḥ",
+          "meaning": "观者、见证者的"
+        },
+        {
+          "term": "svarūpe",
+          "meaning": "在自身的本性中"
+        },
+        {
+          "term": "avasthānam",
+          "meaning": "安住、安定下来"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_04",
+      "pronunciation": "vrit-ti sā-rū-pyam i-ta-ra-tra",
+      "initialPronunciation": "vrit-ti",
+      "hintPronunciations": [
+        "vrit-ti sā-rū-pyam",
+        "i-ta-ra-tra"
+      ],
+      "wordMeanings": [
+        {
+          "term": "vṛtti",
+          "meaning": "心的活动"
+        },
+        {
+          "term": "sārūpyam",
+          "meaning": "与之认同、呈现相同的形态"
+        },
+        {
+          "term": "itaratra",
+          "meaning": "在其他情况下"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_05",
+      "pronunciation": "vrit-ta-yaḥ pan-cha-tay-yaḥ kliṣ-ṭā a-kliṣ-ṭāḥ",
+      "initialPronunciation": "vrit-ta-yaḥ",
+      "wordMeanings": [
+        {
+          "term": "vṛttayaḥ",
+          "meaning": "心的变化"
+        },
+        {
+          "term": "pañcatayyaḥ",
+          "meaning": "有五种"
+        },
+        {
+          "term": "kliṣṭāḥ",
+          "meaning": "与烦恼相联的"
+        },
+        {
+          "term": "akliṣṭāḥ",
+          "meaning": "与烦恼无关的"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_06",
+      "pronunciation": "pra-mā-ṇa vi-par-ya-ya vi-kal-pa ni-drā smri-ta-yaḥ",
+      "initialPronunciation": "pra-mā-ṇa",
+      "wordMeanings": [
+        {
+          "term": "pramāṇa",
+          "meaning": "正确的认识"
+        },
+        {
+          "term": "viparyaya",
+          "meaning": "错误的认识"
+        },
+        {
+          "term": "vikalpa",
+          "meaning": "概念构想"
+        },
+        {
+          "term": "nidrā",
+          "meaning": "睡眠"
+        },
+        {
+          "term": "smṛtayaḥ",
+          "meaning": "回忆、记忆"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_07",
+      "pronunciation": "prat-yak-sha a-nu-mā-na ā-ga-māḥ pra-mā-ṇā-ni",
+      "initialPronunciation": "prat-yak-sha",
+      "wordMeanings": [
+        {
+          "term": "pratyakṣa",
+          "meaning": "直接感知"
+        },
+        {
+          "term": "anumāna",
+          "meaning": "推理"
+        },
+        {
+          "term": "āgamāḥ",
+          "meaning": "可靠的证言"
+        },
+        {
+          "term": "pramāṇāni",
+          "meaning": "获得正确认识的途径"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_08",
+      "pronunciation": "vi-par-ya-yo mith-yā jñā-nam a-ta-drū-pa pra-ti-ṣṭham",
+      "initialPronunciation": "vi-par-ya-yo",
+      "hintPronunciations": [
+        "vi-par-ya-yo",
+        "mith-yā jñā-nam",
+        "a-ta-drū-pa",
+        "pra-ti-ṣṭham"
+      ],
+      "wordMeanings": [
+        {
+          "term": "viparyayaḥ",
+          "meaning": "错误的认识"
+        },
+        {
+          "term": "mithyā",
+          "meaning": "错误的"
+        },
+        {
+          "term": "jñānam",
+          "meaning": "认识"
+        },
+        {
+          "term": "atadrūpa",
+          "meaning": "与真实形态不符的"
+        },
+        {
+          "term": "pratiṣṭham",
+          "meaning": "以……为依据"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_09",
+      "pronunciation": "śab-da jñā-na a-nu-pā-tī va-stu śūn-yo vi-kal-paḥ",
+      "initialPronunciation": "śab-da",
+      "hintPronunciations": [
+        "śab-da jñā-na",
+        "a-nu-pā-tī",
+        "va-stu śūn-yo",
+        "vi-kal-paḥ"
+      ],
+      "wordMeanings": [
+        {
+          "term": "śabda",
+          "meaning": "言词"
+        },
+        {
+          "term": "jñāna",
+          "meaning": "认识"
+        },
+        {
+          "term": "anupātī",
+          "meaning": "随之而起的"
+        },
+        {
+          "term": "vastu",
+          "meaning": "实际存在的对象"
+        },
+        {
+          "term": "śūnyaḥ",
+          "meaning": "缺乏、没有"
+        },
+        {
+          "term": "vikalpaḥ",
+          "meaning": "概念构想"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_10",
+      "pronunciation": "a-bhā-va prat-ya-ya ā-lam-ba-nā vrit-tir ni-drā",
+      "initialPronunciation": "a-bhā-va",
+      "wordMeanings": [
+        {
+          "term": "abhāva",
+          "meaning": "缺失、不存在"
+        },
+        {
+          "term": "pratyaya",
+          "meaning": "认知、心中的内容"
+        },
+        {
+          "term": "ālambanā",
+          "meaning": "以……为依托的"
+        },
+        {
+          "term": "vṛttiḥ",
+          "meaning": "心的活动"
+        },
+        {
+          "term": "nidrā",
+          "meaning": "睡眠"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_11",
+      "pronunciation": "a-nu-bhū-ta vi-sha-ya a-sam-pra-mo-shaḥ smri-tiḥ",
+      "initialPronunciation": "a-nu-bhū-ta",
+      "wordMeanings": [
+        {
+          "term": "anubhūta",
+          "meaning": "曾经体验过的"
+        },
+        {
+          "term": "viṣaya",
+          "meaning": "对象"
+        },
+        {
+          "term": "asaṁpramoṣaḥ",
+          "meaning": "未遗失、未消散"
+        },
+        {
+          "term": "smṛtiḥ",
+          "meaning": "记忆"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_12",
+      "pronunciation": "ab-hyā-sa vai-rāg-yā-bhyām tan ni-ro-dhah",
+      "initialPronunciation": "ab-hyā-sa",
+      "wordMeanings": [
+        {
+          "term": "abhyāsa-vairāgyābhyām",
+          "meaning": "通过修习和离执"
+        },
+        {
+          "term": "tat",
+          "meaning": "它们的（指上述心理活动）"
+        },
+        {
+          "term": "nirodhaḥ",
+          "meaning": "止息、停止"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_13",
+      "pronunciation": "ta-tra sthi-tau yat-no ab-hyā-saḥ",
+      "initialPronunciation": "ta-tra",
+      "wordMeanings": [
+        {
+          "term": "tatra",
+          "meaning": "在这一状态中"
+        },
+        {
+          "term": "sthitau",
+          "meaning": "在稳定之中"
+        },
+        {
+          "term": "yatnaḥ",
+          "meaning": "努力"
+        },
+        {
+          "term": "abhyāsaḥ",
+          "meaning": "修习"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_14",
+      "pronunciation": "sa tu dīr-gha kā-la nai-ran-tar-ya sat-kā-rā-se-vi-to dṛ-ḍha bhū-miḥ",
+      "initialPronunciation": "sa",
+      "hintPronunciations": [
+        "sa",
+        "tu",
+        "dīr-gha",
+        "kā-la",
+        "nai-ran-tar-ya",
+        "sat-kā-rā-se-vi-to",
+        "dṛ-ḍha bhū-miḥ"
+      ],
+      "wordMeanings": [
+        {
+          "term": "sa",
+          "meaning": "它（指修习）"
+        },
+        {
+          "term": "tu",
+          "meaning": "确实"
+        },
+        {
+          "term": "dīrgha",
+          "meaning": "长久的"
+        },
+        {
+          "term": "kāla",
+          "meaning": "时间"
+        },
+        {
+          "term": "nairantarya",
+          "meaning": "持续不断"
+        },
+        {
+          "term": "satkāra",
+          "meaning": "虔敬、尊重"
+        },
+        {
+          "term": "āsevitaḥ",
+          "meaning": "经过修习的"
+        },
+        {
+          "term": "dṛḍha-bhūmiḥ",
+          "meaning": "根基牢固的"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_15",
+      "pronunciation": "dṛṣ-ṭā-nu-śra-vi-ka vi-sha-ya vi-triṣ-ṇa-sya va-śī-kā-ra sam-jñā vai-rāg-yam",
+      "initialPronunciation": "dṛṣ-ṭā-nu-śra-vi-ka",
+      "wordMeanings": [
+        {
+          "term": "dṛṣṭa",
+          "meaning": "见过的、体验过的"
+        },
+        {
+          "term": "ānuśravika",
+          "meaning": "口耳相传的、由传统传下的"
+        },
+        {
+          "term": "viṣaya",
+          "meaning": "对象"
+        },
+        {
+          "term": "vitṛṣṇasya",
+          "meaning": "无所渴求者的"
+        },
+        {
+          "term": "vaśīkāra",
+          "meaning": "驾驭、自主"
+        },
+        {
+          "term": "saṁjñā",
+          "meaning": "名称、觉知"
+        },
+        {
+          "term": "vairāgyam",
+          "meaning": "离执"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_16",
+      "pronunciation": "tat pa-ram pu-ru-ṣa khyā-ter gu-ṇa vai-triṣ-ṇyam",
+      "initialPronunciation": "tat",
+      "wordMeanings": [
+        {
+          "term": "tat",
+          "meaning": "那种离执"
+        },
+        {
+          "term": "param",
+          "meaning": "最高的"
+        },
+        {
+          "term": "puruṣa",
+          "meaning": "纯粹意识"
+        },
+        {
+          "term": "khyāteḥ",
+          "meaning": "源于认识、源于辨识"
+        },
+        {
+          "term": "guṇa",
+          "meaning": "构成自然的诸种属性"
+        },
+        {
+          "term": "vaitṛṣṇyam",
+          "meaning": "无所欲求"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_17",
+      "pronunciation": "vi-tar-ka vi-chā-ra ā-nan-da as-mi-tā rū-pa a-nu-ga-māt sam-praj-ñā-taḥ",
+      "initialPronunciation": "vi-tar-ka",
+      "wordMeanings": [
+        {
+          "term": "vitarka",
+          "meaning": "审察粗显的对象"
+        },
+        {
+          "term": "vicāra",
+          "meaning": "探究微细的对象"
+        },
+        {
+          "term": "ānanda",
+          "meaning": "喜乐"
+        },
+        {
+          "term": "asmitā",
+          "meaning": "自我感"
+        },
+        {
+          "term": "rūpa",
+          "meaning": "形态"
+        },
+        {
+          "term": "anugamāt",
+          "meaning": "因为伴随着"
+        },
+        {
+          "term": "samprajñātaḥ",
+          "meaning": "对所缘有清晰认识的三摩地"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_18",
+      "pronunciation": "vi-rā-ma prat-ya-ya ab-hyā-sa pūr-vaḥ sam-skā-ra śe-ṣo an-yaḥ",
+      "initialPronunciation": "vi-rā-ma",
+      "wordMeanings": [
+        {
+          "term": "virāma",
+          "meaning": "止息"
+        },
+        {
+          "term": "pratyaya",
+          "meaning": "心中的内容"
+        },
+        {
+          "term": "abhyāsa",
+          "meaning": "修习"
+        },
+        {
+          "term": "pūrvaḥ",
+          "meaning": "以……为先导的"
+        },
+        {
+          "term": "saṁskāra",
+          "meaning": "潜在印象"
+        },
+        {
+          "term": "śeṣaḥ",
+          "meaning": "残余"
+        },
+        {
+          "term": "anyaḥ",
+          "meaning": "另一种"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_19",
+      "pronunciation": "bha-va prat-ya-yo vi-de-ha pra-kṛ-ti la-yā-nām",
+      "initialPronunciation": "bha-va",
+      "wordMeanings": [
+        {
+          "term": "bhava",
+          "meaning": "存在、与生俱来的状态"
+        },
+        {
+          "term": "pratyayaḥ",
+          "meaning": "条件、原因"
+        },
+        {
+          "term": "videha",
+          "meaning": "无身者"
+        },
+        {
+          "term": "prakṛti",
+          "meaning": "自然本原"
+        },
+        {
+          "term": "layānām",
+          "meaning": "指那些已融入其中的人"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_20",
+      "pronunciation": "śrad-dhā vī-rya smri-ti sa-mā-dhi praj-ñā pūr-va-ka i-ta-re-ṣām",
+      "initialPronunciation": "śrad-dhā",
+      "wordMeanings": [
+        {
+          "term": "śraddhā",
+          "meaning": "信任、信心"
+        },
+        {
+          "term": "vīrya",
+          "meaning": "活力、精力"
+        },
+        {
+          "term": "smṛti",
+          "meaning": "记忆、对当下的觉知"
+        },
+        {
+          "term": "samādhi",
+          "meaning": "三摩地（入定）"
+        },
+        {
+          "term": "prajñā",
+          "meaning": "辨识之智、智慧"
+        },
+        {
+          "term": "pūrvakaḥ",
+          "meaning": "以……为先导的"
+        },
+        {
+          "term": "itareṣām",
+          "meaning": "对其他人而言"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_21",
+      "pronunciation": "tī-vra sam-ve-gā-nām ā-san-naḥ",
+      "initialPronunciation": "tī-vra",
+      "wordMeanings": [
+        {
+          "term": "tīvra",
+          "meaning": "强烈的"
+        },
+        {
+          "term": "saṁvegānām",
+          "meaning": "对怀有热忱与冲劲的人而言"
+        },
+        {
+          "term": "āsannaḥ",
+          "meaning": "近在眼前的"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_22",
+      "pronunciation": "mri-du madh-ya a-dhi-mā-trat-vāt ta-to a-pi vi-śe-ṣaḥ",
+      "initialPronunciation": "mri-du",
+      "wordMeanings": [
+        {
+          "term": "mṛdu",
+          "meaning": "微弱的"
+        },
+        {
+          "term": "madhya",
+          "meaning": "中等的"
+        },
+        {
+          "term": "adhimātratvāt",
+          "meaning": "由于强度很高"
+        },
+        {
+          "term": "tataḥ",
+          "meaning": "由此"
+        },
+        {
+          "term": "api",
+          "meaning": "也"
+        },
+        {
+          "term": "viśeṣaḥ",
+          "meaning": "差别"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_23",
+      "pronunciation": "ī-śva-ra pra-ni-dhā-nād vā",
+      "initialPronunciation": "ī-śva-ra",
+      "wordMeanings": [
+        {
+          "term": "īśvara",
+          "meaning": "自在主"
+        },
+        {
+          "term": "praṇidhānāt",
+          "meaning": "通过虔诚奉献、全然托付"
+        },
+        {
+          "term": "vā",
+          "meaning": "或者"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_24",
+      "pronunciation": "kle-śa kar-ma vi-pā-ka ā-śa-yair a-pa-rā-mriṣ-ṭaḥ pu-ru-ṣa vi-śe-ṣa ī-śva-raḥ",
+      "initialPronunciation": "kle-śa",
+      "wordMeanings": [
+        {
+          "term": "kleśa",
+          "meaning": "烦恼"
+        },
+        {
+          "term": "karma",
+          "meaning": "行为"
+        },
+        {
+          "term": "vipāka",
+          "meaning": "成熟、行为的果报"
+        },
+        {
+          "term": "āśayaiḥ",
+          "meaning": "潜藏的业力积累"
+        },
+        {
+          "term": "aparāmṛṣṭaḥ",
+          "meaning": "不受沾染的"
+        },
+        {
+          "term": "puruṣa",
+          "meaning": "纯粹意识"
+        },
+        {
+          "term": "viśeṣaḥ",
+          "meaning": "特殊的"
+        },
+        {
+          "term": "īśvaraḥ",
+          "meaning": "自在主"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_25",
+      "pronunciation": "ta-tra ni-ra-ti-śa-yam sar-va-jña bī-jam",
+      "initialPronunciation": "ta-tra",
+      "wordMeanings": [
+        {
+          "term": "tatra",
+          "meaning": "在他之中"
+        },
+        {
+          "term": "niratiśayam",
+          "meaning": "无可超越的、无限的"
+        },
+        {
+          "term": "sarvajña",
+          "meaning": "全知的"
+        },
+        {
+          "term": "bījam",
+          "meaning": "种子"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_26",
+      "pronunciation": "sa pūr-ve-ṣām a-pi gu-ruḥ kā-le-na a-na-va-chhe-dāt",
+      "initialPronunciation": "sa",
+      "wordMeanings": [
+        {
+          "term": "sa",
+          "meaning": "他"
+        },
+        {
+          "term": "pūrveṣām",
+          "meaning": "古人、前人的"
+        },
+        {
+          "term": "api",
+          "meaning": "也"
+        },
+        {
+          "term": "guruḥ",
+          "meaning": "导师"
+        },
+        {
+          "term": "kālena",
+          "meaning": "由时间"
+        },
+        {
+          "term": "anavacchedāt",
+          "meaning": "因为不受限制"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_27",
+      "pronunciation": "tas-ya vā-cha-kaḥ pra-na-vaḥ",
+      "initialPronunciation": "tas-ya",
+      "wordMeanings": [
+        {
+          "term": "tasya",
+          "meaning": "他的"
+        },
+        {
+          "term": "vācakaḥ",
+          "meaning": "称谓、表达"
+        },
+        {
+          "term": "praṇavaḥ",
+          "meaning": "神圣音节唵（Oṃ）"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_28",
+      "pronunciation": "taj ja-pas tad ar-tha bhā-va-nam",
+      "initialPronunciation": "taj",
+      "wordMeanings": [
+        {
+          "term": "tat",
+          "meaning": "那个音节（Oṃ）"
+        },
+        {
+          "term": "japaḥ",
+          "meaning": "反复持诵"
+        },
+        {
+          "term": "tad",
+          "meaning": "它的"
+        },
+        {
+          "term": "artha",
+          "meaning": "含义"
+        },
+        {
+          "term": "bhāvanam",
+          "meaning": "静思、观照"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_29",
+      "pronunciation": "ta-taḥ prat-yak che-ta-na ad-hi-ga-mo a-pi an-ta-rā-ya a-bhā-vaś cha",
+      "initialPronunciation": "ta-taḥ",
+      "wordMeanings": [
+        {
+          "term": "tataḥ",
+          "meaning": "由此"
+        },
+        {
+          "term": "pratyak",
+          "meaning": "内在的、向内的"
+        },
+        {
+          "term": "cetana",
+          "meaning": "意识"
+        },
+        {
+          "term": "adhigamaḥ",
+          "meaning": "获得、认识"
+        },
+        {
+          "term": "api",
+          "meaning": "也"
+        },
+        {
+          "term": "antarāya",
+          "meaning": "障碍"
+        },
+        {
+          "term": "abhāvaḥ",
+          "meaning": "不存在"
+        },
+        {
+          "term": "ca",
+          "meaning": "和"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_30",
+      "pronunciation": "vyā-dhi styā-na sam-śa-ya pra-mā-da ā-las-ya a-vi-ra-ti bhrān-ti dar-śa-na a-lab-dha bhū-mi-kat-va a-na-va-sthi-tat-vā-ni chit-ta vik-she-pāḥ te an-ta-rā-yāḥ",
+      "initialPronunciation": "vyā-dhi",
+      "wordMeanings": [
+        {
+          "term": "vyādhi",
+          "meaning": "疾病"
+        },
+        {
+          "term": "styāna",
+          "meaning": "心意怠滞、缺乏生气"
+        },
+        {
+          "term": "saṁśaya",
+          "meaning": "怀疑"
+        },
+        {
+          "term": "pramāda",
+          "meaning": "疏忽"
+        },
+        {
+          "term": "ālasya",
+          "meaning": "懒惰"
+        },
+        {
+          "term": "avirati",
+          "meaning": "缺乏节制、贪恋感官享受"
+        },
+        {
+          "term": "bhrānti-darśana",
+          "meaning": "错误的见解"
+        },
+        {
+          "term": "alabdha-bhūmikatva",
+          "meaning": "未能达到某一阶段"
+        },
+        {
+          "term": "anavasthitatvāni",
+          "meaning": "无法停留在已达的阶段"
+        },
+        {
+          "term": "citta-vikṣepāḥ",
+          "meaning": "心的散乱"
+        },
+        {
+          "term": "te",
+          "meaning": "这些"
+        },
+        {
+          "term": "antarāyāḥ",
+          "meaning": "障碍"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_31",
+      "pronunciation": "duḥ-kha daur-ma-na-sya an-ga-me-ja-yat-va śvā-sa pra-śvā-sā vik-she-pa sa-ha-bhu-vaḥ",
+      "initialPronunciation": "duḥ-kha",
+      "wordMeanings": [
+        {
+          "term": "duḥkha",
+          "meaning": "痛苦"
+        },
+        {
+          "term": "daurmanasya",
+          "meaning": "沮丧、消沉"
+        },
+        {
+          "term": "aṅgamejayatva",
+          "meaning": "身体颤抖"
+        },
+        {
+          "term": "śvāsa",
+          "meaning": "吸气"
+        },
+        {
+          "term": "praśvāsa",
+          "meaning": "呼气"
+        },
+        {
+          "term": "vikṣepa",
+          "meaning": "散乱"
+        },
+        {
+          "term": "sahabhuvaḥ",
+          "meaning": "伴随而来的"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_32",
+      "pronunciation": "tat pra-ti-ṣe-dhār-tham e-ka tat-tva ab-hyā-saḥ",
+      "initialPronunciation": "tat",
+      "wordMeanings": [
+        {
+          "term": "tat",
+          "meaning": "这些障碍的"
+        },
+        {
+          "term": "pratiṣedhārtham",
+          "meaning": "为了防止它们"
+        },
+        {
+          "term": "eka",
+          "meaning": "单一的"
+        },
+        {
+          "term": "tattva",
+          "meaning": "原理、实在"
+        },
+        {
+          "term": "abhyāsaḥ",
+          "meaning": "修习"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_33",
+      "pronunciation": "mai-trī ka-ru-ṇā mu-di-tā u-pek-ṣā-ṇām su-kha duḥ-kha puṇ-ya a-puṇ-ya vi-sha-yā-ṇām bhā-va-nā-taḥ chit-ta pra-sā-da-nam",
+      "initialPronunciation": "mai-trī",
+      "wordMeanings": [
+        {
+          "term": "maitrī",
+          "meaning": "友爱"
+        },
+        {
+          "term": "karuṇā",
+          "meaning": "悲悯"
+        },
+        {
+          "term": "muditā",
+          "meaning": "随喜（为他人而喜）"
+        },
+        {
+          "term": "upekṣāṇām",
+          "meaning": "平等心、不偏不倚"
+        },
+        {
+          "term": "sukha",
+          "meaning": "幸福"
+        },
+        {
+          "term": "duḥkha",
+          "meaning": "痛苦"
+        },
+        {
+          "term": "puṇya",
+          "meaning": "德行"
+        },
+        {
+          "term": "apuṇya",
+          "meaning": "不善"
+        },
+        {
+          "term": "viṣayāṇām",
+          "meaning": "以……为对象的"
+        },
+        {
+          "term": "bhāvanātaḥ",
+          "meaning": "通过培养"
+        },
+        {
+          "term": "citta-prasādanam",
+          "meaning": "心的平静与澄明"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_34",
+      "pronunciation": "prach-chhar-da-na vi-dhā-ra-ṇā-bhyām vā prā-ṇa-sya",
+      "initialPronunciation": "prach-chhar-da-na",
+      "wordMeanings": [
+        {
+          "term": "pracchardana-vidhāraṇābhyām",
+          "meaning": "通过呼气和屏息"
+        },
+        {
+          "term": "vā",
+          "meaning": "或者"
+        },
+        {
+          "term": "prāṇasya",
+          "meaning": "呼吸、生命能量的"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_35",
+      "pronunciation": "vi-sha-ya-va-tī vā pra-vrit-tir ut-pan-nā ma-na-saḥ sthi-ti ni-ban-dhi-nī",
+      "initialPronunciation": "vi-sha-ya-va-tī",
+      "wordMeanings": [
+        {
+          "term": "viṣayavatī",
+          "meaning": "以感官对象为所缘的"
+        },
+        {
+          "term": "vā",
+          "meaning": "或者"
+        },
+        {
+          "term": "pravṛttiḥ",
+          "meaning": "活动、感知"
+        },
+        {
+          "term": "utpannā",
+          "meaning": "已生起的"
+        },
+        {
+          "term": "manasaḥ",
+          "meaning": "心的"
+        },
+        {
+          "term": "sthiti",
+          "meaning": "稳定"
+        },
+        {
+          "term": "nibandhinī",
+          "meaning": "使之安定、维持其稳定的"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_36",
+      "pronunciation": "vi-śo-kā vā jyo-tiṣ-ma-tī",
+      "initialPronunciation": "vi-śo-kā",
+      "wordMeanings": [
+        {
+          "term": "viśokā",
+          "meaning": "无有悲苦的"
+        },
+        {
+          "term": "vā",
+          "meaning": "或者"
+        },
+        {
+          "term": "jyotiṣmatī",
+          "meaning": "明亮的、充满光明的"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_37",
+      "pronunciation": "vī-ta rā-ga vi-sha-yam vā chit-tam",
+      "initialPronunciation": "vī-ta",
+      "wordMeanings": [
+        {
+          "term": "vīta",
+          "meaning": "没有"
+        },
+        {
+          "term": "rāga",
+          "meaning": "执著"
+        },
+        {
+          "term": "viṣayam",
+          "meaning": "以……为对象的"
+        },
+        {
+          "term": "vā",
+          "meaning": "或者"
+        },
+        {
+          "term": "cittam",
+          "meaning": "心"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_38",
+      "pronunciation": "svap-na ni-drā jñā-na ā-lam-ba-nam vā",
+      "initialPronunciation": "svap-na",
+      "wordMeanings": [
+        {
+          "term": "svapna",
+          "meaning": "梦"
+        },
+        {
+          "term": "nidrā",
+          "meaning": "睡眠"
+        },
+        {
+          "term": "jñāna",
+          "meaning": "认识"
+        },
+        {
+          "term": "ālambanam",
+          "meaning": "以……为依托的"
+        },
+        {
+          "term": "vā",
+          "meaning": "或者"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_39",
+      "pronunciation": "ya-thā a-bhi-ma-ta dhyā-nād vā",
+      "initialPronunciation": "ya-thā",
+      "wordMeanings": [
+        {
+          "term": "yathā",
+          "meaning": "按照、依照"
+        },
+        {
+          "term": "abhimata",
+          "meaning": "喜爱的、所选定的"
+        },
+        {
+          "term": "dhyānāt",
+          "meaning": "通过静虑"
+        },
+        {
+          "term": "vā",
+          "meaning": "或者"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_40",
+      "pronunciation": "pa-ra-mā-ṇu pa-ra-ma ma-hat-tva an-taḥ as-ya va-śī-kā-raḥ",
+      "initialPronunciation": "pa-ra-mā-ṇu",
+      "wordMeanings": [
+        {
+          "term": "paramāṇu",
+          "meaning": "极微小的原子"
+        },
+        {
+          "term": "parama",
+          "meaning": "最大的、至高的"
+        },
+        {
+          "term": "mahattva",
+          "meaning": "广大"
+        },
+        {
+          "term": "antaḥ",
+          "meaning": "以……为界限的"
+        },
+        {
+          "term": "asya",
+          "meaning": "他的"
+        },
+        {
+          "term": "vaśīkāraḥ",
+          "meaning": "驾驭能力"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_41",
+      "pronunciation": "kṣī-ṇa vrit-ter a-bhi-jā-ta-sya i-va ma-ṇeḥ gra-hī-tri gra-ha-ṇa grāh-ye-ṣu tat-stha tad an-ja-na-tā sa-mā-pat-tiḥ",
+      "initialPronunciation": "kṣī-ṇa",
+      "wordMeanings": [
+        {
+          "term": "kṣīṇa-vṛtteḥ",
+          "meaning": "指活动已减弱的心"
+        },
+        {
+          "term": "abhijātasya",
+          "meaning": "纯净的、清澈的"
+        },
+        {
+          "term": "iva",
+          "meaning": "如同"
+        },
+        {
+          "term": "maṇeḥ",
+          "meaning": "水晶、宝石的"
+        },
+        {
+          "term": "grahītṛ",
+          "meaning": "认知者"
+        },
+        {
+          "term": "grahaṇa",
+          "meaning": "认知、认知过程"
+        },
+        {
+          "term": "grāhyeṣu",
+          "meaning": "在被认识的对象中"
+        },
+        {
+          "term": "tat-stha",
+          "meaning": "安住于其上"
+        },
+        {
+          "term": "tad-añjanatā",
+          "meaning": "呈现其颜色或形态"
+        },
+        {
+          "term": "samāpattiḥ",
+          "meaning": "等至（心与所缘相合的定境）"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_42",
+      "pronunciation": "ta-tra śab-da ar-tha jñā-na vi-kal-paiḥ san-kīr-ṇā sa-vi-tar-kā sa-mā-pat-tiḥ",
+      "initialPronunciation": "ta-tra",
+      "wordMeanings": [
+        {
+          "term": "tatra",
+          "meaning": "在这种定境中"
+        },
+        {
+          "term": "śabda",
+          "meaning": "言词"
+        },
+        {
+          "term": "artha",
+          "meaning": "对象、含义"
+        },
+        {
+          "term": "jñāna",
+          "meaning": "认识"
+        },
+        {
+          "term": "vikalpaiḥ",
+          "meaning": "伴有概念区分"
+        },
+        {
+          "term": "saṅkīrṇā",
+          "meaning": "相混合的"
+        },
+        {
+          "term": "savitarkā",
+          "meaning": "伴有推究的（有寻）"
+        },
+        {
+          "term": "samāpattiḥ",
+          "meaning": "等至（心与所缘相合的定境）"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_43",
+      "pronunciation": "smri-ti pa-ri-śud-dhau sva-rū-pa śūn-yā i-va ar-tha mā-tra nir-bhā-sā nir-vi-tar-kā",
+      "initialPronunciation": "smri-ti",
+      "wordMeanings": [
+        {
+          "term": "smṛti",
+          "meaning": "记忆"
+        },
+        {
+          "term": "pariśuddhau",
+          "meaning": "当其净化时"
+        },
+        {
+          "term": "svarūpa",
+          "meaning": "自身的形态"
+        },
+        {
+          "term": "śūnyā",
+          "meaning": "空的、没有的"
+        },
+        {
+          "term": "iva",
+          "meaning": "仿佛"
+        },
+        {
+          "term": "artha",
+          "meaning": "对象"
+        },
+        {
+          "term": "mātra",
+          "meaning": "仅仅"
+        },
+        {
+          "term": "nirbhāsā",
+          "meaning": "显现出、让……呈现"
+        },
+        {
+          "term": "nirvitarkā",
+          "meaning": "不伴推究的（无寻）"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_44",
+      "pronunciation": "e-ta-ya-i-va sa-vi-chā-rā nir-vi-chā-rā cha sūk-ṣma vi-sha-yā vyā-khyā-tā",
+      "initialPronunciation": "e-ta-ya-i-va",
+      "wordMeanings": [
+        {
+          "term": "etayā",
+          "meaning": "借此"
+        },
+        {
+          "term": "eva",
+          "meaning": "正是、也"
+        },
+        {
+          "term": "savicārā",
+          "meaning": "伴有细察的（有伺）"
+        },
+        {
+          "term": "nirvicārā",
+          "meaning": "不伴细察的（无伺）"
+        },
+        {
+          "term": "ca",
+          "meaning": "和"
+        },
+        {
+          "term": "sūkṣma",
+          "meaning": "微细的"
+        },
+        {
+          "term": "viṣayā",
+          "meaning": "以……为对象的"
+        },
+        {
+          "term": "vyākhyātā",
+          "meaning": "已说明的"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_45",
+      "pronunciation": "sūk-ṣma vi-sha-yat-vam cha a-lin-ga par-ya-va-sā-nam",
+      "initialPronunciation": "sūk-ṣma",
+      "wordMeanings": [
+        {
+          "term": "sūkṣma",
+          "meaning": "微细的"
+        },
+        {
+          "term": "viṣayatvam",
+          "meaning": "作为对象的状态"
+        },
+        {
+          "term": "ca",
+          "meaning": "和"
+        },
+        {
+          "term": "aliṅga",
+          "meaning": "未显现者、无标志者"
+        },
+        {
+          "term": "paryavasānam",
+          "meaning": "终点、最终界限"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_46",
+      "pronunciation": "tā e-va sa-bī-jaḥ sa-mā-dhiḥ",
+      "initialPronunciation": "tā",
+      "wordMeanings": [
+        {
+          "term": "tāḥ",
+          "meaning": "这些"
+        },
+        {
+          "term": "eva",
+          "meaning": "正是"
+        },
+        {
+          "term": "sabījaḥ",
+          "meaning": "有种子的"
+        },
+        {
+          "term": "samādhiḥ",
+          "meaning": "三摩地"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_47",
+      "pronunciation": "nir-vi-chā-ra vai-śā-rad-ye ad-hyāt-ma pra-sā-daḥ",
+      "initialPronunciation": "nir-vi-chā-ra",
+      "wordMeanings": [
+        {
+          "term": "nirvicāra",
+          "meaning": "不伴细察的（无伺）"
+        },
+        {
+          "term": "vaiśāradye",
+          "meaning": "达到纯熟、澄明之时"
+        },
+        {
+          "term": "adhyātma",
+          "meaning": "内在的、关乎自身的"
+        },
+        {
+          "term": "prasādaḥ",
+          "meaning": "平静、清明"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_48",
+      "pronunciation": "ri-tam-bha-rā ta-tra praj-ñā",
+      "initialPronunciation": "ri-tam-bha-rā",
+      "wordMeanings": [
+        {
+          "term": "ṛtambharā",
+          "meaning": "承载真理的"
+        },
+        {
+          "term": "tatra",
+          "meaning": "在那一状态中"
+        },
+        {
+          "term": "prajñā",
+          "meaning": "直观之智、智慧"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_49",
+      "pronunciation": "śru-ta a-nu-mā-na praj-ñā-bhyām an-ya vi-sha-yā vi-śe-ṣa ar-tha-tvāt",
+      "initialPronunciation": "śru-ta",
+      "wordMeanings": [
+        {
+          "term": "śruta",
+          "meaning": "听闻的、从传统中学得的"
+        },
+        {
+          "term": "anumāna",
+          "meaning": "推理"
+        },
+        {
+          "term": "prajñābhyām",
+          "meaning": "相对于由听闻和推理所得的两种认识"
+        },
+        {
+          "term": "anya-viṣayā",
+          "meaning": "以不同事物为对象的"
+        },
+        {
+          "term": "viśeṣārthatvāt",
+          "meaning": "因为它以个别事物为对象"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_50",
+      "pronunciation": "taj-jaḥ sam-skā-raḥ an-ya sam-skā-ra pra-ti-ban-dhī",
+      "initialPronunciation": "taj-jaḥ",
+      "hintPronunciations": [
+        "taj",
+        "jaḥ",
+        "sam-skā-raḥ",
+        "an-ya",
+        "sam-skā-ra",
+        "pra-ti-ban-dhī"
+      ],
+      "wordMeanings": [
+        {
+          "term": "taj-jaḥ",
+          "meaning": "由那种智慧所生的"
+        },
+        {
+          "term": "saṁskāraḥ",
+          "meaning": "潜在印象"
+        },
+        {
+          "term": "anya",
+          "meaning": "其他的"
+        },
+        {
+          "term": "saṁskāra",
+          "meaning": "潜在印象"
+        },
+        {
+          "term": "pratibandhī",
+          "meaning": "阻碍、制止"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    },
+    {
+      "sutraId": "sutra_1_51",
+      "pronunciation": "tas-ya a-pi ni-ro-dhe sar-va ni-ro-dhāt nir-bī-jaḥ sa-mā-dhiḥ",
+      "initialPronunciation": "tas-ya",
+      "wordMeanings": [
+        {
+          "term": "tasya",
+          "meaning": "那个印象的"
+        },
+        {
+          "term": "api",
+          "meaning": "也"
+        },
+        {
+          "term": "nirodhe",
+          "meaning": "在止息时"
+        },
+        {
+          "term": "sarva",
+          "meaning": "一切的"
+        },
+        {
+          "term": "nirodhāt",
+          "meaning": "由于止息"
+        },
+        {
+          "term": "nirbījaḥ",
+          "meaning": "无种子的"
+        },
+        {
+          "term": "samādhiḥ",
+          "meaning": "三摩地"
+        }
+      ],
+      "meaning": null,
+      "explanation": null
+    }
+  ],
+  "detailsLocale": "it"
+}

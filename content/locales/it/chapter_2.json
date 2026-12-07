@@ -16,7 +16,7 @@
         },
         {
           "term": "svādhyāya",
-          "meaning": "studio di sé e dei testi sacri"
+          "meaning": "studio dei testi sacri, recitazione e studio di sé"
         },
         {
           "term": "īśvara",
@@ -176,7 +176,7 @@
         },
         {
           "term": "khyātiḥ",
-          "meaning": "considerare, riconoscere"
+          "meaning": "cognizione, percezione"
         },
         {
           "term": "avidyā",
@@ -197,7 +197,7 @@
         },
         {
           "term": "darśana",
-          "meaning": "la visione"
+          "meaning": "visione, facoltà conoscitiva della mente"
         },
         {
           "term": "śaktyoḥ",
@@ -267,20 +267,12 @@
       "initialPronunciation": "sva",
       "wordMeanings": [
         {
-          "term": "sva",
-          "meaning": "proprio"
-        },
-        {
-          "term": "rasa",
-          "meaning": "impulso, inclinazione"
-        },
-        {
-          "term": "vāhī",
-          "meaning": "che scorre, che procede"
+          "term": "svarasavāhī",
+          "meaning": "che procede per impulso proprio, spontaneo"
         },
         {
           "term": "viduṣaḥ",
-          "meaning": "nel sapiente"
+          "meaning": "del sapiente, di chi conosce"
         },
         {
           "term": "api",
@@ -363,7 +355,7 @@
         },
         {
           "term": "mūlaḥ",
-          "meaning": "radicato in"
+          "meaning": "avente come radice"
         },
         {
           "term": "karma",
@@ -371,7 +363,7 @@
         },
         {
           "term": "āśayaḥ",
-          "meaning": "deposito, accumulo"
+          "meaning": "deposito latente, accumulo"
         },
         {
           "term": "dṛṣṭa",
@@ -383,7 +375,7 @@
         },
         {
           "term": "janma",
-          "meaning": "nascita"
+          "meaning": "nascita, vita"
         },
         {
           "term": "vedanīyaḥ",
@@ -399,12 +391,8 @@
       "initialPronunciation": "sa-ti",
       "wordMeanings": [
         {
-          "term": "sati",
-          "meaning": "esistendo"
-        },
-        {
-          "term": "mūle",
-          "meaning": "la radice"
+          "term": "sati mūle",
+          "meaning": "finché sussiste la radice"
         },
         {
           "term": "tat",
@@ -547,16 +535,12 @@
     },
     {
       "sutraId": "sutra_2_17",
-      "pronunciation": "dra-ṣṭri dṛś-ya yoḥ sam-yo-gaḥ he-ya he-tuḥ",
+      "pronunciation": "dra-ṣṭri dṛś-ya-yoḥ sam-yo-gaḥ he-ya he-tuḥ",
       "initialPronunciation": "dra-ṣṭri",
       "wordMeanings": [
         {
-          "term": "draṣṭṛ",
-          "meaning": "il veggente"
-        },
-        {
-          "term": "dṛśyayoḥ",
-          "meaning": "del visto"
+          "term": "draṣṭṛ-dṛśyayoḥ",
+          "meaning": "del veggente e del visto"
         },
         {
           "term": "saṁyogaḥ",
@@ -642,7 +626,7 @@
         },
         {
           "term": "liṅga mātra",
-          "meaning": "soltanto contrassegnato"
+          "meaning": "puro segno distintivo (qui: l'intelletto, mahat)"
         },
         {
           "term": "aliṅgāni",
@@ -724,8 +708,8 @@
       "initialPronunciation": "kri-ta",
       "wordMeanings": [
         {
-          "term": "kṛta artham",
-          "meaning": "per chi ha compiuto lo scopo"
+          "term": "kṛtārtham",
+          "meaning": "colui che ha realizzato lo scopo"
         },
         {
           "term": "prati",
@@ -744,16 +728,8 @@
           "meaning": "non cessato"
         },
         {
-          "term": "tat",
-          "meaning": "esso"
-        },
-        {
-          "term": "anya",
-          "meaning": "per gli altri"
-        },
-        {
-          "term": "sādhāraṇatvāt",
-          "meaning": "perché comune"
+          "term": "tad-anya-sādhāraṇatvāt",
+          "meaning": "perché è comune agli altri"
         }
       ],
       "meaning": "Il visto cessa per chi ha compiuto lo scopo, ma non per gli altri, perché è comune a loro.",
@@ -890,7 +866,7 @@
       "wordMeanings": [
         {
           "term": "tasya",
-          "meaning": "di colui, di essa"
+          "meaning": "di lui, di quel praticante"
         },
         {
           "term": "saptadhā",
@@ -906,7 +882,7 @@
         },
         {
           "term": "prajñā",
-          "meaning": "saggezza, conoscenza intuitiva"
+          "meaning": "saggezza, conoscenza discriminativa"
         }
       ],
       "meaning": "La sua saggezza raggiunge uno stadio finale articolato in sette livelli.",
@@ -923,7 +899,7 @@
         },
         {
           "term": "aṅga",
-          "meaning": "membra, stadi"
+          "meaning": "membra, componenti"
         },
         {
           "term": "anuṣṭhānāt",
@@ -1091,7 +1067,7 @@
         },
         {
           "term": "svādhyāya",
-          "meaning": "studio di sé e dei testi sacri"
+          "meaning": "studio dei testi sacri, recitazione e studio di sé"
         },
         {
           "term": "īśvara",
@@ -1304,7 +1280,7 @@
         },
         {
           "term": "upasthānam",
-          "meaning": "si presentano, giungono"
+          "meaning": "presentarsi, affluenza"
         }
       ],
       "meaning": "Quando il non rubare è saldamente stabilito, tutti i tesori si presentano.",
@@ -1354,7 +1330,7 @@
         },
         {
           "term": "kathantā",
-          "meaning": "come e da dove"
+          "meaning": "il come, le modalità"
         },
         {
           "term": "saṁbodhaḥ",
@@ -1375,15 +1351,15 @@
         },
         {
           "term": "svāṅga",
-          "meaning": "verso il proprio corpo"
+          "meaning": "il proprio corpo"
         },
         {
           "term": "jugupsā",
-          "meaning": "distacco, disinteresse"
+          "meaning": "avversione, disgusto"
         },
         {
           "term": "paraiḥ",
-          "meaning": "con quelli altrui"
+          "meaning": "con gli altri, con i corpi altrui"
         },
         {
           "term": "asaṁsargaḥ",
@@ -1507,7 +1483,7 @@
       "wordMeanings": [
         {
           "term": "svādhyāyāt",
-          "meaning": "dallo studio di sé e dei testi sacri"
+          "meaning": "dallo studio dei testi sacri, dalla recitazione e dallo studio di sé"
         },
         {
           "term": "iṣṭa",
@@ -1577,20 +1553,8 @@
       "initialPronunciation": "pra-yat-na",
       "wordMeanings": [
         {
-          "term": "prayatna",
-          "meaning": "sforzo"
-        },
-        {
-          "term": "śaithilya",
-          "meaning": "rilassamento"
-        },
-        {
-          "term": "ananta",
-          "meaning": "infinito"
-        },
-        {
-          "term": "samāpattibhyām",
-          "meaning": "mediante l'assorbimento, la fusione"
+          "term": "prayatna-śaithilya-ananta-samāpattibhyām",
+          "meaning": "mediante il rilassamento dello sforzo e l'assorbimento nell'infinito (Ananta)"
         }
       ],
       "meaning": "La postura si compie rilassando lo sforzo e assorbendosi nell'infinito.",
@@ -1619,7 +1583,7 @@
     },
     {
       "sutraId": "sutra_2_49",
-      "pronunciation": "tas-min sa-ti śvā-sa pra-śvā-sa yoḥ ga-ti vich-che-daḥ prā-ṇā-yā-maḥ",
+      "pronunciation": "tas-min sa-ti śvā-sa pra-śvā-sa-yoḥ ga-ti vich-che-daḥ prā-ṇā-yā-maḥ",
       "initialPronunciation": "tas-min",
       "wordMeanings": [
         {
@@ -1631,16 +1595,8 @@
           "meaning": "essendo stabilita"
         },
         {
-          "term": "śvāsa",
-          "meaning": "inspirazione"
-        },
-        {
-          "term": "praśvāsa",
-          "meaning": "espirazione"
-        },
-        {
-          "term": "yoḥ",
-          "meaning": "di entrambe"
+          "term": "śvāsa-praśvāsayoḥ",
+          "meaning": "dell'inspirazione e dell'espirazione"
         },
         {
           "term": "gati",
@@ -1660,16 +1616,16 @@
     },
     {
       "sutraId": "sutra_2_50",
-      "pronunciation": "bāh-ya a-bhyan-ta-ra stam-bha vrit-tiḥ de-śa kā-la sam-khyā-bhiḥ pa-ri dṛṣ-ṭaḥ dīr-gha sūk-ṣmaḥ",
+      "pronunciation": "bāh-ya a-bhyan-ta-ra stam-bha vrit-tiḥ de-śa kā-la sam-khyā-bhiḥ pa-ri-dṛṣ-ṭaḥ dīr-gha sūk-ṣmaḥ",
       "initialPronunciation": "bāh-ya",
       "wordMeanings": [
         {
           "term": "bāhya",
-          "meaning": "esterna, espirazione"
+          "meaning": "esterna, successiva all'espirazione"
         },
         {
           "term": "abhyantara",
-          "meaning": "interna, inspirazione"
+          "meaning": "interna, successiva all'inspirazione"
         },
         {
           "term": "stambha",
@@ -1680,16 +1636,8 @@
           "meaning": "modalità"
         },
         {
-          "term": "deśa",
-          "meaning": "luogo"
-        },
-        {
-          "term": "kāla",
-          "meaning": "tempo"
-        },
-        {
-          "term": "saṁkhyābhiḥ",
-          "meaning": "numero"
+          "term": "deśa-kāla-saṁkhyābhiḥ",
+          "meaning": "secondo luogo, durata e numero"
         },
         {
           "term": "paridṛṣṭaḥ",

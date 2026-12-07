@@ -10,12 +10,15 @@
 
   const catalog = data.catalog;
   const showDetails = new URLSearchParams(window.location.search).get("approfondimenti") === "1";
-  const currentLocale = catalog.defaultLocale;
   const sourceLocale = catalog.sourceLocale;
-  const currentLocaleData = data.locales[currentLocale] || data.locales[sourceLocale];
-  const sourceLocaleData = data.locales[sourceLocale] || currentLocaleData;
-  const currentUi = currentLocaleData.ui || sourceLocaleData.ui;
-  const sourceUi = sourceLocaleData.ui || currentUi;
+  const sourceLocaleData = data.locales[sourceLocale];
+  const sourceUi = sourceLocaleData.ui;
+  const requestedLanguage = new URLSearchParams(window.location.search).get("lang");
+  const requestedLocale = catalog.supportedLocales.includes(requestedLanguage)
+    ? requestedLanguage : catalog.defaultLocale;
+  let currentLocale = sourceLocale;
+  let currentLocaleData = sourceLocaleData;
+  let currentUi = sourceUi;
   const player = new Audio();
   const embeddedAudio = window.SUTRA_BY_HEART_EMBEDDED_AUDIO || {};
   const voiceId = catalog.defaultVoiceId;
@@ -75,6 +78,8 @@
             ...core,
             ...fallbackContent,
             ...localizedContent,
+            meaning: localizedContent.meaning ?? fallbackContent.meaning,
+            explanation: localizedContent.explanation ?? fallbackContent.explanation,
             audio: chapterAudio.sutras[identifier]
           };
         });
@@ -82,6 +87,7 @@
           ...coreChapter,
           ...fallback,
           ...localized,
+          description: localized.description ?? fallback.description,
           count: sutras.length,
           openingAudio: chapterAudio.opening,
           closingAudio: chapterAudio.closing,
@@ -90,7 +96,7 @@
       });
   }
 
-  const chapters = buildChapters();
+  let chapters = buildChapters();
   const restartCueAudio = data.audioManifest.restartCue;
 
   document.documentElement.lang = currentLocale;
@@ -107,6 +113,10 @@
 
   function resolveAudio(source) {
     return embeddedAudio[source] || source;
+  }
+
+  function textDirection(locale) {
+    return data.locales[locale]?.ui.metadata.direction === "rtl" ? "rtl" : "ltr";
   }
 
   function chapterLabel(chapter) {
@@ -126,6 +136,7 @@
 
   function homeCreditsMarkup() {
     const credits = catalog.credits;
+    const voiceLink = `<a href="${escapeHtml(credits.voiceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(credits.voiceName)}</a>`;
     return `
       <div class="cover-credits">
         <div class="cover-credit cover-credit-authors">
@@ -139,11 +150,11 @@
         <p class="cover-credit">
           <span>${escapeHtml(message("cover.voiceLabel"))}</span>
           <span>${escapeHtml(credits.voiceHonorific)}</span>
-          <a href="${escapeHtml(credits.voiceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(credits.voiceName)}</a>
+          ${voiceLink}
         </p>
         <details class="cover-note">
           <summary>${escapeHtml(message("cover.importantNoteTitle"))}</summary>
-          <p>${escapeHtml(message("cover.importantNote"))}</p>
+          <p>${escapeHtml(message("cover.importantNote")).replace(escapeHtml(credits.voiceName), () => voiceLink)}</p>
         </details>
       </div>`;
   }
@@ -158,16 +169,43 @@
     const detailsLabel = message(showDetails ? "navigation.hideDetails" : "navigation.showDetails");
     return `
       <header class="cover ${home ? "home-cover" : "chapter-cover"}">
+        ${languageSwitcherMarkup(home)}
         <a class="details-link" href="${escapeHtml(detailsUrl.href)}"
           aria-label="${escapeHtml(detailsLabel)}" title="${escapeHtml(detailsLabel)}"></a>
         <div class="cover-inner">
           <p class="kicker">${escapeHtml(message("cover.kicker"))}</p>
           <div class="cover-rule" aria-hidden="true"></div>
-          <h1>${escapeHtml(title)}</h1>
+          <h1 dir="ltr">${escapeHtml(title)}</h1>
           ${home ? homeCreditsMarkup() : ""}
-          <p class="cover-count">${escapeHtml(count)}</p>
+          <p class="cover-count" dir="${/\p{L}/u.test(count) ? "auto" : "ltr"}">${escapeHtml(count)}</p>
         </div>
-      </header>`;
+      </header>
+      ${localeNoticeMarkup()}`;
+  }
+
+  function languageSwitcherMarkup(home) {
+    const chapter = home ? null : chapters.find((item) => `#chapter=${item.number}` === window.location.hash);
+    const links = catalog.supportedLocales.map((locale) => {
+      const localeData = data.locales[locale];
+      const name = localeData.ui.metadata.languageName || locale;
+      const available = locale === sourceLocale || (chapter && localizedChapterById(localeData, chapter.id));
+      if (!available) {
+        const availability = message("navigation.languageAvailability", {
+          chapters: localeData.chapters.map((item) => data.chapters.find((core) => core.id === item.chapterId).number).join(", ")
+        });
+        return `<span lang="${escapeHtml(locale)}" dir="auto" aria-disabled="true" title="${escapeHtml(availability)}">${escapeHtml(name)} <small lang="${escapeHtml(currentLocale)}">(${escapeHtml(availability)})</small></span>`;
+      }
+      const url = new URL(window.location.href);
+      url.searchParams.set("lang", locale);
+      return `<a href="${escapeHtml(url.href)}" lang="${escapeHtml(locale)}" dir="auto" hreflang="${escapeHtml(locale)}" ${locale === currentLocale ? 'aria-current="true"' : ""}>${escapeHtml(name)}</a>`;
+    }).join("");
+    return `<nav class="language-switcher" aria-label="${escapeHtml(message("navigation.languageLabel"))}">${links}</nav>`;
+  }
+
+  function localeNoticeMarkup() {
+    if (currentLocale === requestedLocale) return "";
+    const translatedNotice = data.locales[requestedLocale].ui.navigation?.untranslatedNotice;
+    return `<p class="locale-notice"><span lang="${escapeHtml(sourceLocale)}" dir="${textDirection(sourceLocale)}">${escapeHtml(sourceUi.navigation.untranslatedNotice)}</span>${translatedNotice ? `<span lang="${escapeHtml(requestedLocale)}" dir="${textDirection(requestedLocale)}">${escapeHtml(translatedNotice)}</span>` : ""}</p>`;
   }
 
   function verificationPanelMarkup() {
@@ -230,13 +268,13 @@
           <p class="verification-number"></p>
           <div class="verification-hint" hidden>
             <p class="verification-section-label">${escapeHtml(message("verification.hintLabel"))}</p>
-            <p class="verification-hint-sanskrit"></p>
-            <p class="verification-hint-pronunciation"></p>
+            <p class="verification-hint-sanskrit" dir="ltr"></p>
+            <p class="verification-hint-pronunciation" dir="ltr"${showDetails ? "" : " hidden"}></p>
           </div>
           <div class="verification-solution" hidden>
             <p class="verification-section-label">${escapeHtml(message("verification.solutionLabel"))}</p>
-            <p class="verification-solution-sanskrit"></p>
-            <p class="verification-solution-pronunciation"></p>
+            <p class="verification-solution-sanskrit" dir="ltr"></p>
+            <p class="verification-solution-pronunciation" dir="ltr"${showDetails ? "" : " hidden"}></p>
             ${showDetails ? '<p class="verification-solution-meaning"></p>' : ""}
             <div class="verification-solution-audio"></div>
           </div>
@@ -350,9 +388,13 @@
             </p>
           </div>
 
+          <div class="audio-player sequence-progress">
+            ${audioSeekMarkup(message("audio.seekSequenceLabel"), "sequence-seek")}
+          </div>
+
           <div class="sequence-current" id="sequence-current" aria-live="polite" hidden>
-            <p class="sequence-current-sanskrit"></p>
-            <p class="sequence-current-pronunciation"></p>
+            <p class="sequence-current-sanskrit" dir="ltr"></p>
+            <p class="sequence-current-pronunciation" dir="ltr"${showDetails ? "" : " hidden"}></p>
           </div>
         </section>
 
@@ -390,50 +432,55 @@
           </button>
         </div>
         ${audioProgressMarkup(source, message(labelPath, {title, chapter: chapter.title}), message("audio.seekRecitationLabel", {title, chapter: chapter.title}))}
-        <p class="recitation-text" id="${kind}-recitation-text" lang="sa-Latn" hidden>${escapeHtml(prefix)}${invocationMarkup}${escapeHtml(suffix)}</p>
+        <p class="recitation-text" id="${kind}-recitation-text" lang="sa-Latn" dir="ltr" hidden>${escapeHtml(prefix)}${invocationMarkup}${escapeHtml(suffix)}</p>
       </section>`;
   }
 
   function audioProgressMarkup(source, label, seekLabel) {
     return `
-      <div class="audio-player">
+      <div class="audio-player" dir="ltr">
         ${audioButton(source, label)}
-        <input class="audio-seek" type="range" min="0" max="1" step="0.01" value="0" disabled
-          aria-label="${escapeHtml(seekLabel)}">
-        <span class="audio-time">00:00 / --:--</span>
+        ${audioSeekMarkup(seekLabel)}
       </div>`;
   }
 
-  function wordsText(wordMeanings) {
+  function audioSeekMarkup(label, id = "") {
+    return `
+      <input class="audio-seek" ${id ? `id="${escapeHtml(id)}"` : ""} type="range" min="0" max="1" step="0.01" value="0" disabled
+        aria-label="${escapeHtml(label)}">
+      <span class="audio-time" dir="ltr">00:00 / --:--</span>`;
+  }
+
+  function wordsMarkup(wordMeanings) {
     return wordMeanings
-      .map((entry) => `${entry.term} = ${entry.meaning}`)
+      .map((entry) => `<strong class="word-term" lang="sa-Latn" dir="ltr">${escapeHtml(entry.term)}</strong> = ${escapeHtml(entry.meaning)}`)
       .join("; ");
   }
 
-  function explanationMarkup(explanation) {
+  function explanationMarkup(explanation, detailsLocale) {
     if (!showDetails || !catalog.features.explanations || !explanation) {
       return "";
     }
     return `
       <details class="sutra-explanation">
         <summary>${escapeHtml(message("sutra.explanationLabel"))}</summary>
-        <p class="sutra-explanation-text">${escapeHtml(explanation)}</p>
+        <p class="sutra-explanation-text" lang="${escapeHtml(detailsLocale)}" dir="${textDirection(detailsLocale)}">${escapeHtml(explanation)}</p>
       </details>`;
   }
 
-  function sutraMarkup(sutra) {
+  function sutraMarkup(sutra, detailsLocale) {
     return `
       <article class="sutra" id="${escapeHtml(sutra.id)}">
         <div class="sutra-side">
-          <p class="number">${escapeHtml(sutra.number)}</p>
+          <p class="number" dir="ltr">${escapeHtml(sutra.number)}</p>
         </div>
         <div class="sutra-content">
           ${audioProgressMarkup(sutra.audio, message("sutra.playLabel", {number: sutra.number}), message("audio.seekLabel", {number: sutra.number}))}
-          <p class="sanskrit">${escapeHtml(sutra.sanskrit)}</p>
-          <p class="pronunciation">${escapeHtml(sutra.pronunciation)}</p>
-          <p class="words"><span class="label">${escapeHtml(message("sutra.wordsLabel"))}</span> ${escapeHtml(wordsText(sutra.wordMeanings))}</p>
-          ${showDetails ? `<p class="meaning"><span class="label">${escapeHtml(message("sutra.meaningLabel"))}</span> ${escapeHtml(sutra.meaning)}</p>` : ""}
-          ${explanationMarkup(sutra.explanation)}
+          <p class="sanskrit" lang="sa-Latn" dir="ltr">${escapeHtml(sutra.sanskrit)}</p>
+          <p class="pronunciation" dir="ltr"${showDetails ? "" : " hidden"}>${escapeHtml(sutra.pronunciation)}</p>
+          <p class="words"><span class="label">${escapeHtml(message("sutra.wordsLabel"))}</span> ${wordsMarkup(sutra.wordMeanings)}</p>
+          ${showDetails ? `<p class="meaning" lang="${escapeHtml(detailsLocale)}" dir="${textDirection(detailsLocale)}"><span class="label" lang="${escapeHtml(currentLocale)}" dir="auto">${escapeHtml(message("sutra.meaningLabel"))}</span> ${escapeHtml(sutra.meaning)}</p>` : ""}
+          ${explanationMarkup(sutra.explanation, detailsLocale)}
         </div>
       </article>`;
   }
@@ -444,8 +491,9 @@
     }
     return `
       <section class="chapter-introduction">
+        ${chapter.detailsLocale && chapter.detailsLocale !== currentLocale ? `<p class="details-locale-notice">${escapeHtml(message("chapter.untranslatedDetails"))}</p>` : ""}
         <h2 class="chapter-introduction-title">${escapeHtml(message("chapter.aboutTitle"))}</h2>
-        <p class="chapter-introduction-text">${escapeHtml(chapter.description)}</p>
+        <p class="chapter-introduction-text" lang="${escapeHtml(chapter.detailsLocale || currentLocale)}" dir="${textDirection(chapter.detailsLocale || currentLocale)}">${escapeHtml(chapter.description)}</p>
       </section>`;
   }
 
@@ -492,7 +540,7 @@
         </div>
 
         <div class="sutra-list">
-          ${chapter.sutras.map(sutraMarkup).join("")}
+          ${chapter.sutras.map((sutra) => sutraMarkup(sutra, chapter.detailsLocale || currentLocale)).join("")}
         </div>
 
         ${recitationMarkup(
@@ -511,15 +559,6 @@
     });
 
     document.querySelectorAll(".audio-button").forEach(setupAudioButton);
-    document.querySelectorAll(".audio-seek").forEach((range) => {
-      range.addEventListener("input", () => {
-        if (playbackMode !== "single" || activeButton?.closest(".audio-player") !== range.closest(".audio-player") || !Number.isFinite(player.duration) || player.duration <= 0) {
-          return;
-        }
-        player.currentTime = Math.min(player.duration, Math.max(0, Number(range.value)));
-        updateAudioProgress();
-      });
-    });
     document.querySelectorAll(".recitation").forEach((recitation) => {
       recitation.querySelector(".recitation-toggle").addEventListener("click", () => {
         setRecitationExpanded(recitation, recitation.querySelector(".recitation-text").hidden);
@@ -560,6 +599,18 @@
     return `${String(Math.floor(value / 60)).padStart(2, "0")}:${String(value % 60).padStart(2, "0")}`;
   }
 
+  function setupAudioSeek(range) {
+    range.addEventListener("input", () => {
+      const single = playbackMode === "single" && activeButton?.closest(".audio-player") === range.closest(".audio-player");
+      const sequence = playbackMode === "sequence" && range.closest(".sequence-progress") && ["track", "replay"].includes(sequenceState?.phase);
+      if ((!single && !sequence) || !Number.isFinite(player.duration) || player.duration <= 0) {
+        return;
+      }
+      player.currentTime = Math.min(player.duration, Math.max(0, Number(range.value)));
+      updateAudioProgress();
+    });
+  }
+
   function resetAudioProgress(button) {
     const controls = button?.closest(".audio-player");
     if (!controls) {
@@ -573,12 +624,14 @@
   }
 
   function updateAudioProgress() {
-    const controls = playbackMode === "single" && activeButton?.closest(".audio-player");
+    const sequence = playbackMode === "sequence";
+    const controls = sequence ? document.querySelector(".sequence-progress") : playbackMode === "single" && activeButton?.closest(".audio-player");
     if (!controls) {
       return;
     }
     const range = controls.querySelector(".audio-seek");
-    const hasDuration = Number.isFinite(player.duration) && player.duration > 0;
+    const canSeek = !sequence || ["track", "replay"].includes(sequenceState?.phase);
+    const hasDuration = canSeek && Number.isFinite(player.duration) && player.duration > 0;
     range.disabled = !hasDuration;
     const current = hasDuration ? Math.min(player.duration, Math.max(0, player.currentTime || 0)) : 0;
     range.max = hasDuration ? String(player.duration) : "1";
@@ -743,6 +796,7 @@
       ) {
         player.pause();
         resetAudioButton(activeButton);
+        resetAudioProgress(activeButton);
         activeButton = null;
         playbackMode = "idle";
         clearPlayerSource();
@@ -838,11 +892,13 @@
       if (solutionMeaning) {
         solutionMeaning.textContent = `${message("verification.meaningLabel")} ${sutra.meaning}`;
       }
-      solutionAudio.innerHTML = audioButton(
+      solutionAudio.innerHTML = audioProgressMarkup(
         sutra.audio,
-        message("verification.playLabel", {number: sutra.number})
+        message("verification.playLabel", {number: sutra.number}),
+        message("audio.seekLabel", {number: sutra.number})
       );
       setupAudioButton(solutionAudio.querySelector(".audio-button"));
+      setupAudioSeek(solutionAudio.querySelector(".audio-seek"));
       solution.hidden = false;
       hintButton.disabled = true;
       solutionButton.disabled = true;
@@ -889,6 +945,7 @@
     const repeatCurrentButton = document.querySelector("#sequence-repeat-current");
     const status = document.querySelector("#sequence-status");
     const currentTrack = document.querySelector("#sequence-current");
+    const progress = document.querySelector(".sequence-progress");
     const currentSanskrit = currentTrack.querySelector(".sequence-current-sanskrit");
     const currentPronunciation = currentTrack.querySelector(
       ".sequence-current-pronunciation"
@@ -965,12 +1022,14 @@
       currentSanskrit.textContent = track.sanskrit;
       currentPronunciation.textContent = track.pronunciation;
       currentTrack.hidden = false;
+      updateAudioProgress();
     }
 
     function hideCurrentTrack() {
       currentTrack.hidden = true;
       currentSanskrit.textContent = "";
       currentPronunciation.textContent = "";
+      updateAudioProgress();
     }
 
     function clearPauseTimer() {
@@ -995,6 +1054,7 @@
       setRepeatCurrentEnabled(false);
       status.textContent = statusMessage;
       hideCurrentTrack();
+      resetAudioProgress(progress);
       clearPlayerSource();
     }
 
@@ -1007,7 +1067,9 @@
       const track = sequenceState.queue[sequenceState.index];
       showCurrentTrack(track);
       setRepeatCurrentEnabled(false);
+      resetAudioProgress(progress);
       player.src = resolveAudio(track.audio);
+      player.currentTime = 0;
       try {
         await player.play();
       } catch (error) {
@@ -1169,7 +1231,9 @@
       player.pause();
       showCurrentTrack(track);
       setRepeatCurrentEnabled(false);
+      resetAudioProgress(progress);
       player.src = resolveAudio(track.audio);
+      player.currentTime = 0;
       try {
         await player.play();
       } catch (error) {
@@ -1348,6 +1412,7 @@
 
       player.pause();
       resetAudioButton(activeButton);
+      resetAudioProgress(activeButton);
       activeButton = null;
       playbackMode = "sequence";
       sequenceState = {
@@ -1407,9 +1472,9 @@
   }
 
   player.addEventListener("play", () => {
+    updateAudioProgress();
     if (playbackMode === "single" && activeButton) {
       markAudioButtonPlaying(activeButton);
-      updateAudioProgress();
       setRecitationExpanded(activeButton.closest(".recitation"), true);
     } else if (playbackMode === "sequence" && sequenceState && sequenceUi) {
       if (["priming", "preparing-before"].includes(sequenceState.phase)) {
@@ -1483,7 +1548,18 @@
   });
 
   function renderRoute() {
+    stopPlayback();
     const match = window.location.hash.match(/^#chapter=(\d+)$/);
+    const coreChapter = match
+      ? data.chapters.find((item) => item.number === Number(match[1])) : null;
+    currentLocale = coreChapter && localizedChapterById(data.locales[requestedLocale], coreChapter.id)
+      ? requestedLocale : sourceLocale;
+    currentLocaleData = data.locales[currentLocale];
+    currentUi = currentLocaleData.ui;
+    chapters = buildChapters();
+    document.documentElement.lang = currentLocale;
+    document.documentElement.dir = textDirection(currentLocale);
+    document.title = message("metadata.pageTitle");
     const chapter = match
       ? chapters.find((item) => item.number === Number(match[1]))
       : null;
@@ -1494,6 +1570,7 @@
       renderHome();
     }
 
+    document.querySelectorAll(".audio-seek").forEach(setupAudioSeek);
     window.scrollTo(0, 0);
   }
 

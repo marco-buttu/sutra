@@ -3,7 +3,10 @@
   "private": true,
   "scripts": {
     "test:ui": "node tests/smoke.cjs",
-    "test:admin": "node tests/admin_smoke.cjs"
+    "test:admin": "node tests/admin_smoke.cjs",
+    "test:locales": "node tests/locales.cjs",
+    "test:additional-locales": "node tests/additional_locales.cjs",
+    "test:rtl": "node tests/rtl.cjs"
   },
   "devDependencies": {
     "jsdom": "^29.1.1"

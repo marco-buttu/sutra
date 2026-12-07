@@ -3,7 +3,13 @@
   "defaultLocale": "it",
   "sourceLocale": "it",
   "supportedLocales": [
-    "it"
+    "it",
+    "en",
+    "fr",
+    "es",
+    "de",
+    "zh-CN",
+    "fa"
   ],
   "defaultVoiceId": "vijay",
   "recitationText": "Om\nyogena cittasya padena vācāṃ\nmalaṃ śarīrasya ca vaidyakena\nyo'pākarot taṃ pravaraṃ munīnāṃ\npatañjaliṃ prāñjalir ānato'smi\nOm śāntiḥ śāntiḥ śāntiḥ",

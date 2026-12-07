@@ -11,6 +11,7 @@
     "title": {"type": "string", "minLength": 1},
     "subtitle": {"type": "string", "minLength": 1},
     "description": {"type": ["string", "null"]},
+    "detailsLocale": {"type": "string", "pattern": "^[a-z]{2}(-[A-Z]{2})?$"},
     "sutras": {
       "type": "array",
       "minItems": 1,
@@ -47,7 +48,7 @@
               }
             }
           },
-          "meaning": {"type": "string", "minLength": 1},
+          "meaning": {"type": ["string", "null"], "minLength": 1},
           "explanation": {"type": ["string", "null"]}
         }
       }

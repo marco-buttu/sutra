@@ -34,6 +34,7 @@ def load_application_data() -> dict[str, Any]:
             "chapters": [
                 read_json(locale_root / f"{chapter['id']}.json")
                 for chapter in read_json(ROOT / "content/chapters.json")
+                if (locale_root / f"{chapter['id']}.json").exists()
             ],
         }
     return {

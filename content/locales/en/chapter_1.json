@@ -1,0 +1,1641 @@
+{
+  "locale": "en",
+  "chapterId": "chapter_1",
+  "title": "Samadhi Pada",
+  "subtitle": "Essential literal meaning",
+  "description": "The Samādhi Pāda defines yoga, describes the fluctuations of the mind and presents ways to still them. The chapter leads from practice and non-attachment to deeper forms of concentration, culminating in seedless samādhi.",
+  "sutras": [
+    {
+      "sutraId": "sutra_1_01",
+      "pronunciation": "a-tha yo-gā-nu-shā-sa-nam",
+      "initialPronunciation": "a-tha",
+      "wordMeanings": [
+        {
+          "term": "atha",
+          "meaning": "now"
+        },
+        {
+          "term": "yoga",
+          "meaning": "yoga"
+        },
+        {
+          "term": "anuśāsanam",
+          "meaning": "systematic instruction, exposition"
+        }
+      ],
+      "meaning": "Now begins the teaching of yoga.",
+      "explanation": "The meaning of this sutra may seem straightforward, but it deserves some consideration, starting with the word \"atha\", usually translated as \"now\", which also has other meanings.\n\nIn the tradition, \"atha\" also has an auspicious significance: placed at the beginning of a text or teaching, it symbolically marks a favourable opening and serves as an invocation of good fortune. Its presence may therefore suggest not only that the teaching begins \"now\", but also that it begins under good auspices.\n\nDepending on the context, \"atha\" can also mean \"therefore\", connecting what follows with what came before. Consider this example: \"She is vegan, therefore she does not eat meat.\" Here, \"therefore\" connects the two statements. But this is the first sutra in the text, so there is no preceding sutra for it to connect to.\n\nThere is another way to look at this: the teaching of yoga does not begin with this sutra. Yoga already existed before Patanjali wrote the Yoga Sutras. His text brings together earlier practices, passed down orally and later mentioned in writing in the oldest Upaniṣads and, in greater detail, in the Bhagavad Gītā. These texts, however, were allusive and did not provide a unified, systematic account of how to practise yoga.\n\nPatanjali sought to fill this gap by writing the Yoga Sutras, bringing together knowledge of yoga scattered across different sources. If we read \"atha\" as \"therefore\", it suggests that Patanjali is presenting himself as someone who organises and defines an existing tradition through an extremely concise guide, rather than as the inventor of yoga.\n\nThis reading of \"atha\" as \"therefore\" is reinforced by \"anuśāsanam\". The prefix \"anu\" can refer to something that follows or continues what came before, while \"śāsanam\" means teaching, instruction or discipline.\n\nThis sutra can thus be translated and interpreted in several ways, depending especially on the meaning given to \"atha\" and the prefix \"anu\". For clarity, I have chosen \"Now begins the teaching of yoga\", where \"now\" marks the auspicious beginning of the teaching in the Yoga Sutras, rather than the birth of yoga, which long predates Patanjali's text.",
+      "hintPronunciations": [
+        "a-tha",
+        "yo-gā-nu-shā-sa-nam"
+      ]
+    },
+    {
+      "sutraId": "sutra_1_02",
+      "pronunciation": "yo-gash chit-ta-vrit-ti-ni-ro-dhaḥ",
+      "initialPronunciation": "yo-gash",
+      "hintPronunciations": [
+        "yo-gash",
+        "chit-ta-vrit-ti-ni-ro-dhaḥ"
+      ],
+      "wordMeanings": [
+        {
+          "term": "yogaḥ",
+          "meaning": "yoga"
+        },
+        {
+          "term": "citta",
+          "meaning": "mind"
+        },
+        {
+          "term": "vṛtti",
+          "meaning": "fluctuations"
+        },
+        {
+          "term": "nirodhaḥ",
+          "meaning": "cessation"
+        }
+      ],
+      "meaning": "Yoga is the cessation of the fluctuations of the mind.",
+      "explanation": "This sutra defines yoga as \"the cessation of the fluctuations of the mind\". What does that mean? Put simply, when we reach the state of yoga, the mind stops swinging between emotional highs and lows. One reason is that we are fully aware that everything is transient: we are not crushed by dark moments or carried away by bright ones. We are simply serene, always. This does not mean that we are always happy, since happiness is a temporary emotion. Life has its ups and downs, so happiness cannot be permanent. In yoga, however, we remain serene and steady, aware that everything comes and goes. We are present, without being overwhelmed by regrets about the past or expectations and uncertainties about the future.\n\nThere is also an even simpler definition of yoga in the word itself. Yoga means union: when we reach the state of yoga, we experience union with the whole universe. This is union with everything, rather than simply a union of body and mind. We feel connected to all things and perceive life everywhere, even in apparently inanimate objects.\n\nThe practices suggested by Patanjali aim to make us clear-minded, serene and steady, so that we can reach the state of yoga: union with the whole. The word yoga is used both for this state of mind and for the practices that lead to it. What are these practices? We will discover them sutra by sutra."
+    },
+    {
+      "sutraId": "sutra_1_03",
+      "pronunciation": "ta-dā dra-shṭuḥ sva-rū-pe a-va-sthā-nam",
+      "initialPronunciation": "ta-dā",
+      "wordMeanings": [
+        {
+          "term": "tadā",
+          "meaning": "then"
+        },
+        {
+          "term": "draṣṭuḥ",
+          "meaning": "of the seer, of the witness"
+        },
+        {
+          "term": "svarūpe",
+          "meaning": "in its own nature"
+        },
+        {
+          "term": "avasthānam",
+          "meaning": "abiding, being established"
+        }
+      ],
+      "meaning": "Then the seer abides in its own nature.",
+      "explanation": "When mental fluctuations subside, the seer is neither produced nor transformed: its own nature is revealed. The sutra thus distinguishes knowing consciousness from the changing contents through which it ordinarily knows."
+    },
+    {
+      "sutraId": "sutra_1_04",
+      "pronunciation": "vrit-ti sā-rū-pyam i-ta-ra-tra",
+      "initialPronunciation": "vrit-ti",
+      "hintPronunciations": [
+        "vrit-ti sā-rū-pyam",
+        "i-ta-ra-tra"
+      ],
+      "wordMeanings": [
+        {
+          "term": "vṛtti",
+          "meaning": "mental fluctuations"
+        },
+        {
+          "term": "sārūpyam",
+          "meaning": "identification, taking the same form"
+        },
+        {
+          "term": "itaratra",
+          "meaning": "otherwise, in other states"
+        }
+      ],
+      "meaning": "Otherwise, the seer identifies with mental fluctuations.",
+      "explanation": "In ordinary states, consciousness seems to take the form of thoughts, emotions and perceptions. This identification makes the mental content appear to be the very subject that observes it."
+    },
+    {
+      "sutraId": "sutra_1_05",
+      "pronunciation": "vrit-ta-yaḥ pan-cha-tay-yaḥ klish-ṭā a-klish-ṭāḥ",
+      "initialPronunciation": "vrit-ta-yaḥ",
+      "wordMeanings": [
+        {
+          "term": "vṛttayaḥ",
+          "meaning": "mental fluctuations"
+        },
+        {
+          "term": "pañcatayyaḥ",
+          "meaning": "of five kinds"
+        },
+        {
+          "term": "kliṣṭāḥ",
+          "meaning": "afflictive, connected with the afflictions"
+        },
+        {
+          "term": "akliṣṭāḥ",
+          "meaning": "non-afflictive, not connected with the afflictions"
+        }
+      ],
+      "meaning": "Mental fluctuations are of five kinds, afflictive or non-afflictive.",
+      "explanation": "Patañjali classifies all mental activities into five categories. Even valid knowledge can obstruct stillness if it feeds identification and attachment, while the same function can support practice when it leads to discernment."
+    },
+    {
+      "sutraId": "sutra_1_06",
+      "pronunciation": "pra-mā-ṇa vi-par-ya-ya vi-kal-pa ni-drā smri-ta-yaḥ",
+      "initialPronunciation": "pra-mā-ṇa",
+      "wordMeanings": [
+        {
+          "term": "pramāṇa",
+          "meaning": "valid knowledge"
+        },
+        {
+          "term": "viparyaya",
+          "meaning": "error"
+        },
+        {
+          "term": "vikalpa",
+          "meaning": "conceptual construction"
+        },
+        {
+          "term": "nidrā",
+          "meaning": "sleep"
+        },
+        {
+          "term": "smṛtayaḥ",
+          "meaning": "recollections, memories"
+        }
+      ],
+      "meaning": "They are valid knowledge, error, conceptual construction, sleep and memory.",
+      "explanation": "The five vṛttis encompass very different ways in which the mind functions, from valid knowledge to sleep. This classification helps us recognise what happens within before learning not to be carried away by it."
+    },
+    {
+      "sutraId": "sutra_1_07",
+      "pronunciation": "prat-yak-sha a-nu-mā-na ā-ga-māḥ pra-mā-ṇā-ni",
+      "initialPronunciation": "prat-yak-sha",
+      "wordMeanings": [
+        {
+          "term": "pratyakṣa",
+          "meaning": "direct perception"
+        },
+        {
+          "term": "anumāna",
+          "meaning": "inference"
+        },
+        {
+          "term": "āgamāḥ",
+          "meaning": "authoritative testimony"
+        },
+        {
+          "term": "pramāṇāni",
+          "meaning": "means of valid knowledge"
+        }
+      ],
+      "meaning": "Direct perception, inference and authoritative testimony are the means of valid knowledge.",
+      "explanation": "Valid knowledge can arise from direct experience, sound inference or authoritative testimony. These means are not equivalent to liberating insight, but they allow the mind to find its bearings without relying on error."
+    },
+    {
+      "sutraId": "sutra_1_08",
+      "pronunciation": "vi-par-ya-yo mith-yā jñā-nam a-ta-drū-pa pra-ti-shṭham",
+      "initialPronunciation": "vi-par-ya-yo",
+      "hintPronunciations": [
+        "vi-par-ya-yo",
+        "mith-yā jñā-nam",
+        "a-ta-drū-pa",
+        "pra-ti-shṭham"
+      ],
+      "wordMeanings": [
+        {
+          "term": "viparyayaḥ",
+          "meaning": "error"
+        },
+        {
+          "term": "mithyā",
+          "meaning": "false"
+        },
+        {
+          "term": "jñānam",
+          "meaning": "knowledge"
+        },
+        {
+          "term": "atadrūpa",
+          "meaning": "not corresponding to the actual form"
+        },
+        {
+          "term": "pratiṣṭham",
+          "meaning": "based on"
+        }
+      ],
+      "meaning": "Error is false knowledge based on a form that is not the actual one.",
+      "explanation": "Viparyaya is a cognition that does not correspond to the reality of its object. It is not merely a lack of knowledge: it is an actual but mistaken construction that can guide perceptions and actions until it is corrected."
+    },
+    {
+      "sutraId": "sutra_1_09",
+      "pronunciation": "shab-da jñā-na a-nu-pā-tī va-stu shūn-yo vi-kal-paḥ",
+      "initialPronunciation": "shab-da",
+      "hintPronunciations": [
+        "shab-da jñā-na",
+        "a-nu-pā-tī",
+        "va-stu shūn-yo",
+        "vi-kal-paḥ"
+      ],
+      "wordMeanings": [
+        {
+          "term": "śabda",
+          "meaning": "word"
+        },
+        {
+          "term": "jñāna",
+          "meaning": "knowledge"
+        },
+        {
+          "term": "anupātī",
+          "meaning": "following"
+        },
+        {
+          "term": "vastu",
+          "meaning": "real object"
+        },
+        {
+          "term": "śūnyaḥ",
+          "meaning": "devoid of, empty"
+        },
+        {
+          "term": "vikalpaḥ",
+          "meaning": "conceptual construction"
+        }
+      ],
+      "meaning": "Vikalpa is knowledge that follows words but lacks a real object.",
+      "explanation": "Vikalpa arises from words and concepts that do not refer to an actual object. Language can therefore create only apparent knowledge, useful in some contexts but also capable of feeding unsupported imaginings."
+    },
+    {
+      "sutraId": "sutra_1_10",
+      "pronunciation": "a-bhā-va prat-ya-ya ā-lam-ba-nā vrit-tir ni-drā",
+      "initialPronunciation": "a-bhā-va",
+      "wordMeanings": [
+        {
+          "term": "abhāva",
+          "meaning": "absence"
+        },
+        {
+          "term": "pratyaya",
+          "meaning": "cognition, mental content"
+        },
+        {
+          "term": "ālambanā",
+          "meaning": "having as its support"
+        },
+        {
+          "term": "vṛttiḥ",
+          "meaning": "mental fluctuation"
+        },
+        {
+          "term": "nidrā",
+          "meaning": "sleep"
+        }
+      ],
+      "meaning": "Sleep is a mental fluctuation supported by a cognition of absence.",
+      "explanation": "Sleep is not regarded as a complete absence of mental activity. On waking, we know that we have slept: this points to a vṛtti supported by the experience of the absence of the contents of waking and dreaming."
+    },
+    {
+      "sutraId": "sutra_1_11",
+      "pronunciation": "a-nu-bhū-ta vi-sha-ya a-sam-pra-mo-shaḥ smri-tiḥ",
+      "initialPronunciation": "a-nu-bhū-ta",
+      "wordMeanings": [
+        {
+          "term": "anubhūta",
+          "meaning": "experienced"
+        },
+        {
+          "term": "viṣaya",
+          "meaning": "object"
+        },
+        {
+          "term": "asaṁpramoṣaḥ",
+          "meaning": "non-loss, retention"
+        },
+        {
+          "term": "smṛtiḥ",
+          "meaning": "memory"
+        }
+      ],
+      "meaning": "Memory is the retention of an experienced object.",
+      "explanation": "Memory preserves and recalls what has been experienced. It can keep useful knowledge available, but it can also endlessly reactivate impressions, desires and fears associated with the past."
+    },
+    {
+      "sutraId": "sutra_1_12",
+      "pronunciation": "ab-hyā-sa vai-rāg-yā-bhyām tan ni-ro-dhah",
+      "initialPronunciation": "ab-hyā-sa",
+      "wordMeanings": [
+        {
+          "term": "abhyāsa-vairāgyābhyām",
+          "meaning": "through practice and non-attachment"
+        },
+        {
+          "term": "tat",
+          "meaning": "of them, of those mental fluctuations"
+        },
+        {
+          "term": "nirodhaḥ",
+          "meaning": "cessation, stilling"
+        }
+      ],
+      "meaning": "These fluctuations cease through practice and non-attachment.",
+      "explanation": "Mental stillness requires two complementary approaches. Abhyāsa strengthens the ability to remain present, while vairāgya reduces the urge to pursue or reject the contents that arise."
+    },
+    {
+      "sutraId": "sutra_1_13",
+      "pronunciation": "ta-tra sthi-tau yat-no ab-hyā-saḥ",
+      "initialPronunciation": "ta-tra",
+      "wordMeanings": [
+        {
+          "term": "tatra",
+          "meaning": "in this, in that state"
+        },
+        {
+          "term": "sthitau",
+          "meaning": "in steadiness"
+        },
+        {
+          "term": "yatnaḥ",
+          "meaning": "effort"
+        },
+        {
+          "term": "abhyāsaḥ",
+          "meaning": "practice"
+        }
+      ],
+      "meaning": "Practice is the effort to remain steady in that state.",
+      "explanation": "Practice is not a random series of exercises, but the sustained effort to establish the mind in stillness. The measure is not momentary intensity, but the ability to return consistently to the state being sought."
+    },
+    {
+      "sutraId": "sutra_1_14",
+      "pronunciation": "sa tu dīr-gha kā-la nai-ran-tar-ya sat-kā-rā-se-vi-to dri-ḍha bhū-miḥ",
+      "initialPronunciation": "sa",
+      "hintPronunciations": [
+        "sa",
+        "tu",
+        "dīr-gha",
+        "kā-la",
+        "nai-ran-tar-ya",
+        "sat-kā-rā-se-vi-to",
+        "dri-ḍha bhū-miḥ"
+      ],
+      "wordMeanings": [
+        {
+          "term": "sa",
+          "meaning": "it"
+        },
+        {
+          "term": "tu",
+          "meaning": "indeed"
+        },
+        {
+          "term": "dīrgha",
+          "meaning": "long"
+        },
+        {
+          "term": "kāla",
+          "meaning": "time"
+        },
+        {
+          "term": "nairantarya",
+          "meaning": "continuity, absence of interruptions"
+        },
+        {
+          "term": "satkāra",
+          "meaning": "devotion, respect"
+        },
+        {
+          "term": "āsevitaḥ",
+          "meaning": "cultivated"
+        },
+        {
+          "term": "dṛḍha-bhūmiḥ",
+          "meaning": "firmly grounded"
+        }
+      ],
+      "meaning": "Practice becomes firmly grounded when cultivated for a long time, without interruption and with devotion.",
+      "explanation": "Practice becomes truly stable only when it is sustained over time, continues without long interruptions and is supported by care and respect. Patañjali thus rules out the idea that profound results can come from a brief, intermittent burst of enthusiasm."
+    },
+    {
+      "sutraId": "sutra_1_15",
+      "pronunciation": "drish-ṭā-nu-shra-vi-ka vi-sha-ya vi-trish-ṇa-sya va-shī-kā-ra sam-jñā vai-rāg-yam",
+      "initialPronunciation": "drish-ṭā-nu-shra-vi-ka",
+      "wordMeanings": [
+        {
+          "term": "dṛṣṭa",
+          "meaning": "seen, experienced"
+        },
+        {
+          "term": "ānuśravika",
+          "meaning": "heard through tradition, handed down orally"
+        },
+        {
+          "term": "viṣaya",
+          "meaning": "object"
+        },
+        {
+          "term": "vitṛṣṇasya",
+          "meaning": "of one who is free from thirst or craving"
+        },
+        {
+          "term": "vaśīkāra",
+          "meaning": "mastery"
+        },
+        {
+          "term": "saṁjñā",
+          "meaning": "designation, awareness"
+        },
+        {
+          "term": "vairāgyam",
+          "meaning": "non-attachment"
+        }
+      ],
+      "meaning": "Non-attachment is the mastery of one who does not crave objects experienced or heard of through tradition.",
+      "explanation": "Non-attachment is mastery of desire, rather than rejection of objects. It concerns both what has been experienced directly and what is promised by tradition: the practitioner no longer depends on acquiring these things to feel complete."
+    },
+    {
+      "sutraId": "sutra_1_16",
+      "pronunciation": "tat pa-ram pu-ru-sha khyā-ter gu-ṇa vai-trish-ṇyam",
+      "initialPronunciation": "tat",
+      "wordMeanings": [
+        {
+          "term": "tat",
+          "meaning": "that"
+        },
+        {
+          "term": "param",
+          "meaning": "supreme"
+        },
+        {
+          "term": "puruṣa",
+          "meaning": "pure consciousness"
+        },
+        {
+          "term": "khyāteḥ",
+          "meaning": "from knowledge, from discernment"
+        },
+        {
+          "term": "guṇa",
+          "meaning": "constituents of nature"
+        },
+        {
+          "term": "vaitṛṣṇyam",
+          "meaning": "freedom from craving"
+        }
+      ],
+      "meaning": "Supreme non-attachment is freedom from craving for the guṇas, arising from knowledge of puruṣa.",
+      "explanation": "The highest non-attachment arises from recognising puruṣa as distinct from every phenomenon of nature. As this discernment matures, even the attraction of the subtlest and most luminous states of the guṇas loses its power."
+    },
+    {
+      "sutraId": "sutra_1_17",
+      "pronunciation": "vi-tar-ka vi-chā-ra ā-nan-da as-mi-tā rū-pa a-nu-ga-māt sam-praj-ñā-taḥ",
+      "initialPronunciation": "vi-tar-ka",
+      "wordMeanings": [
+        {
+          "term": "vitarka",
+          "meaning": "examination of a gross object"
+        },
+        {
+          "term": "vicāra",
+          "meaning": "inquiry into a subtle object"
+        },
+        {
+          "term": "ānanda",
+          "meaning": "bliss"
+        },
+        {
+          "term": "asmitā",
+          "meaning": "sense of I-am-ness"
+        },
+        {
+          "term": "rūpa",
+          "meaning": "form"
+        },
+        {
+          "term": "anugamāt",
+          "meaning": "through being accompanied by"
+        },
+        {
+          "term": "samprajñātaḥ",
+          "meaning": "samādhi with distinct knowledge of its object"
+        }
+      ],
+      "meaning": "Cognitive samādhi is accompanied by reasoning, reflection, bliss and a sense of I-am-ness.",
+      "explanation": "Samprajñāta samādhi retains an object of knowledge and deepens through successive levels. The process moves from reasoning about gross objects to understanding the subtle, to bliss and finally to a pure sense of being."
+    },
+    {
+      "sutraId": "sutra_1_18",
+      "pronunciation": "vi-rā-ma prat-ya-ya ab-hyā-sa pūr-vaḥ sam-skā-ra she-sho an-yaḥ",
+      "initialPronunciation": "vi-rā-ma",
+      "wordMeanings": [
+        {
+          "term": "virāma",
+          "meaning": "cessation"
+        },
+        {
+          "term": "pratyaya",
+          "meaning": "mental content"
+        },
+        {
+          "term": "abhyāsa",
+          "meaning": "practice"
+        },
+        {
+          "term": "pūrvaḥ",
+          "meaning": "preceded by"
+        },
+        {
+          "term": "saṁskāra",
+          "meaning": "latent impressions"
+        },
+        {
+          "term": "śeṣaḥ",
+          "meaning": "remainder"
+        },
+        {
+          "term": "anyaḥ",
+          "meaning": "the other"
+        }
+      ],
+      "meaning": "The other samādhi, preceded by the practice of the cessation of mental contents, leaves only latent impressions.",
+      "explanation": "In the other samādhi, even the subtlest cognitive contents cease, but latent impressions remain. This is not yet final freedom: the practice of cessation must mature until even these seeds no longer produce mental activity."
+    },
+    {
+      "sutraId": "sutra_1_19",
+      "pronunciation": "bha-va prat-ya-yo vi-de-ha pra-kri-ti la-yā-nām",
+      "initialPronunciation": "bha-va",
+      "wordMeanings": [
+        {
+          "term": "bhava",
+          "meaning": "existence, condition of birth"
+        },
+        {
+          "term": "pratyayaḥ",
+          "meaning": "condition, cause"
+        },
+        {
+          "term": "videha",
+          "meaning": "the disembodied"
+        },
+        {
+          "term": "prakṛti",
+          "meaning": "nature"
+        },
+        {
+          "term": "layānām",
+          "meaning": "of those absorbed in"
+        }
+      ],
+      "meaning": "For the disembodied and those absorbed in nature, the other samādhi arises from their condition of existence.",
+      "explanation": "Patañjali distinguishes attainment grounded in yogic practice from states of absorption associated with particular forms of existence. Such states may be elevated, but they do not necessarily amount to liberating discernment."
+    },
+    {
+      "sutraId": "sutra_1_20",
+      "pronunciation": "shrad-dhā vī-rya smri-ti sa-mā-dhi praj-ñā pūr-va-ka i-ta-re-shām",
+      "initialPronunciation": "shrad-dhā",
+      "wordMeanings": [
+        {
+          "term": "śraddhā",
+          "meaning": "trust, faith"
+        },
+        {
+          "term": "vīrya",
+          "meaning": "vigour, energy"
+        },
+        {
+          "term": "smṛti",
+          "meaning": "memory, mindfulness"
+        },
+        {
+          "term": "samādhi",
+          "meaning": "meditative absorption"
+        },
+        {
+          "term": "prajñā",
+          "meaning": "discriminative knowledge, wisdom"
+        },
+        {
+          "term": "pūrvakaḥ",
+          "meaning": "preceded by"
+        },
+        {
+          "term": "itareṣām",
+          "meaning": "for others"
+        }
+      ],
+      "meaning": "For others, it is preceded by faith, vigour, memory, samādhi and intuitive knowledge.",
+      "explanation": "For most practitioners, the path unfolds through a concrete sequence: trust, energy, remembering the chosen direction, concentration and intuitive knowledge. Each quality supports the next and prevents practice from becoming scattered."
+    },
+    {
+      "sutraId": "sutra_1_21",
+      "pronunciation": "tī-vra sam-ve-gā-nām ā-san-naḥ",
+      "initialPronunciation": "tī-vra",
+      "wordMeanings": [
+        {
+          "term": "tīvra",
+          "meaning": "intense"
+        },
+        {
+          "term": "saṁvegānām",
+          "meaning": "of those with ardour, keen aspiration"
+        },
+        {
+          "term": "āsannaḥ",
+          "meaning": "near"
+        }
+      ],
+      "meaning": "Samādhi is near for those whose ardour is intense.",
+      "explanation": "The goal draws nearer when aspiration is intense and undivided. Saṁvega means a clear sense of urgency rather than agitation: practice becomes a priority and receives sustained energy."
+    },
+    {
+      "sutraId": "sutra_1_22",
+      "pronunciation": "mri-du madh-ya a-dhi-mā-trat-vāt ta-to a-pi vi-she-shaḥ",
+      "initialPronunciation": "mri-du",
+      "wordMeanings": [
+        {
+          "term": "mṛdu",
+          "meaning": "mild"
+        },
+        {
+          "term": "madhya",
+          "meaning": "moderate"
+        },
+        {
+          "term": "adhimātratvāt",
+          "meaning": "because of a high, very intense degree"
+        },
+        {
+          "term": "tataḥ",
+          "meaning": "from that"
+        },
+        {
+          "term": "api",
+          "meaning": "also, even"
+        },
+        {
+          "term": "viśeṣaḥ",
+          "meaning": "distinction"
+        }
+      ],
+      "meaning": "There is a further distinction according to whether the intensity is mild, moderate or great.",
+      "explanation": "Even among sincere practitioners, intensity varies. The duration and depth of the path therefore depend not only on the method, but also on the consistency and strength with which it is applied."
+    },
+    {
+      "sutraId": "sutra_1_23",
+      "pronunciation": "ī-shva-ra pra-ni-dhā-nād vā",
+      "initialPronunciation": "ī-shva-ra",
+      "wordMeanings": [
+        {
+          "term": "īśvara",
+          "meaning": "the Lord"
+        },
+        {
+          "term": "praṇidhānāt",
+          "meaning": "through dedication, surrender"
+        },
+        {
+          "term": "vā",
+          "meaning": "or"
+        }
+      ],
+      "meaning": "Or samādhi is attained through dedication to Īśvara.",
+      "explanation": "Patañjali presents dedication to Īśvara as a path to samādhi. Surrender reduces the ego's insistence on controlling the process and directs mind and action towards a principle that transcends them."
+    },
+    {
+      "sutraId": "sutra_1_24",
+      "pronunciation": "kle-sha kar-ma vi-pā-ka ā-sha-yair a-pa-rā-mrish-ṭaḥ pu-ru-sha vi-she-sha ī-shva-raḥ",
+      "initialPronunciation": "kle-sha",
+      "wordMeanings": [
+        {
+          "term": "kleśa",
+          "meaning": "afflictions"
+        },
+        {
+          "term": "karma",
+          "meaning": "actions"
+        },
+        {
+          "term": "vipāka",
+          "meaning": "ripening, fruits of actions"
+        },
+        {
+          "term": "āśayaiḥ",
+          "meaning": "latent karmic deposits"
+        },
+        {
+          "term": "aparāmṛṣṭaḥ",
+          "meaning": "untouched"
+        },
+        {
+          "term": "puruṣa",
+          "meaning": "pure consciousness"
+        },
+        {
+          "term": "viśeṣaḥ",
+          "meaning": "special, distinct"
+        },
+        {
+          "term": "īśvaraḥ",
+          "meaning": "the Lord"
+        }
+      ],
+      "meaning": "Īśvara is a special puruṣa, untouched by afflictions, actions, their fruits and latent deposits.",
+      "explanation": "Īśvara is described as a distinct puruṣa, never involved in the mechanisms that condition beings. He is untouched by afflictions, actions, their results or the impressions arising from them."
+    },
+    {
+      "sutraId": "sutra_1_25",
+      "pronunciation": "ta-tra ni-ra-ti-sha-yam sar-va-jña bī-jam",
+      "initialPronunciation": "ta-tra",
+      "wordMeanings": [
+        {
+          "term": "tatra",
+          "meaning": "in him"
+        },
+        {
+          "term": "niratiśayam",
+          "meaning": "unsurpassed, unlimited"
+        },
+        {
+          "term": "sarvajña",
+          "meaning": "omniscient"
+        },
+        {
+          "term": "bījam",
+          "meaning": "seed"
+        }
+      ],
+      "meaning": "In him the seed of omniscience is unsurpassed.",
+      "explanation": "In Īśvara, the capacity for knowledge reaches its unsurpassable degree. The expression \"seed of omniscience\" points to the perfect foundation of a knowledge not limited by the obstacles of the ordinary mind."
+    },
+    {
+      "sutraId": "sutra_1_26",
+      "pronunciation": "sa pūr-ve-shām a-pi gu-ruḥ kā-le-na a-na-va-chhe-dāt",
+      "initialPronunciation": "sa",
+      "wordMeanings": [
+        {
+          "term": "sa",
+          "meaning": "he"
+        },
+        {
+          "term": "pūrveṣām",
+          "meaning": "of the ancients, of those who came before"
+        },
+        {
+          "term": "api",
+          "meaning": "even, also"
+        },
+        {
+          "term": "guruḥ",
+          "meaning": "teacher"
+        },
+        {
+          "term": "kālena",
+          "meaning": "by time"
+        },
+        {
+          "term": "anavacchedāt",
+          "meaning": "because of not being limited"
+        }
+      ],
+      "meaning": "He is the teacher even of the ancients, since he is not limited by time.",
+      "explanation": "Since he is not limited by time, Īśvara is the teacher even of the earliest teachers. The source of yogic teaching thus does not depend on a single person or historical period."
+    },
+    {
+      "sutraId": "sutra_1_27",
+      "pronunciation": "tas-ya vā-cha-kaḥ pra-na-vaḥ",
+      "initialPronunciation": "tas-ya",
+      "wordMeanings": [
+        {
+          "term": "tasya",
+          "meaning": "of him"
+        },
+        {
+          "term": "vācakaḥ",
+          "meaning": "designation, expression"
+        },
+        {
+          "term": "praṇavaḥ",
+          "meaning": "the sacred syllable Oṃ"
+        }
+      ],
+      "meaning": "His expression is the praṇava, Oṃ.",
+      "explanation": "Oṃ is the sound through which the mind can turn towards Īśvara. This symbol makes a concrete practice possible: what transcends representation is contemplated through a sound."
+    },
+    {
+      "sutraId": "sutra_1_28",
+      "pronunciation": "taj ja-pas tad ar-tha bhā-va-nam",
+      "initialPronunciation": "taj",
+      "wordMeanings": [
+        {
+          "term": "tat",
+          "meaning": "that, Oṃ"
+        },
+        {
+          "term": "japaḥ",
+          "meaning": "repetition"
+        },
+        {
+          "term": "tad",
+          "meaning": "its"
+        },
+        {
+          "term": "artha",
+          "meaning": "meaning"
+        },
+        {
+          "term": "bhāvanam",
+          "meaning": "contemplation"
+        }
+      ],
+      "meaning": "Practise the repetition of Oṃ and contemplation of its meaning.",
+      "explanation": "The repetition of Oṃ is not presented as a mechanical act. Japa must be accompanied by contemplation of its meaning, so that sound, attention and inner orientation converge."
+    },
+    {
+      "sutraId": "sutra_1_29",
+      "pronunciation": "ta-taḥ prat-yak che-ta-na ad-hi-ga-mo a-pi an-ta-rā-ya a-bhā-vash cha",
+      "initialPronunciation": "ta-taḥ",
+      "wordMeanings": [
+        {
+          "term": "tataḥ",
+          "meaning": "from that"
+        },
+        {
+          "term": "pratyak",
+          "meaning": "inward, turned within"
+        },
+        {
+          "term": "cetana",
+          "meaning": "consciousness"
+        },
+        {
+          "term": "adhigamaḥ",
+          "meaning": "attainment, knowledge"
+        },
+        {
+          "term": "api",
+          "meaning": "also"
+        },
+        {
+          "term": "antarāya",
+          "meaning": "obstacles"
+        },
+        {
+          "term": "abhāvaḥ",
+          "meaning": "absence"
+        },
+        {
+          "term": "ca",
+          "meaning": "and"
+        }
+      ],
+      "meaning": "From this come knowledge of inner consciousness and the disappearance of obstacles.",
+      "explanation": "The practice of Oṃ and dedication to Īśvara turn attention towards inner consciousness. With this concentration, obstacles lose their strength, since the mind is no longer scattered exclusively outwards."
+    },
+    {
+      "sutraId": "sutra_1_30",
+      "pronunciation": "vyā-dhi styā-na sam-sha-ya pra-mā-da ā-las-ya a-vi-ra-ti bhrān-ti dar-sha-na a-lab-dha bhū-mi-kat-va a-na-va-sthi-tat-vā-ni chit-ta vik-she-pāḥ te an-ta-rā-yāḥ",
+      "initialPronunciation": "vyā-dhi",
+      "wordMeanings": [
+        {
+          "term": "vyādhi",
+          "meaning": "illness"
+        },
+        {
+          "term": "styāna",
+          "meaning": "apathy, mental inertia"
+        },
+        {
+          "term": "saṁśaya",
+          "meaning": "doubt"
+        },
+        {
+          "term": "pramāda",
+          "meaning": "negligence"
+        },
+        {
+          "term": "ālasya",
+          "meaning": "laziness"
+        },
+        {
+          "term": "avirati",
+          "meaning": "lack of restraint, sensory attachment"
+        },
+        {
+          "term": "bhrānti-darśana",
+          "meaning": "false view"
+        },
+        {
+          "term": "alabdha-bhūmikatva",
+          "meaning": "failure to attain a stage"
+        },
+        {
+          "term": "anavasthitatvāni",
+          "meaning": "inability to remain established in it"
+        },
+        {
+          "term": "citta-vikṣepāḥ",
+          "meaning": "distractions of the mind"
+        },
+        {
+          "term": "te",
+          "meaning": "these"
+        },
+        {
+          "term": "antarāyāḥ",
+          "meaning": "obstacles"
+        }
+      ],
+      "meaning": "Illness, apathy, doubt, negligence, laziness, lack of restraint, false views, failure to attain a stage and instability are distractions of the mind and obstacles.",
+      "explanation": "The listed obstacles concern the body, energy, understanding, will and stability. Recognising them precisely helps us avoid turning them into personal failings and allows us to apply a remedy suited to the actual cause of distraction."
+    },
+    {
+      "sutraId": "sutra_1_31",
+      "pronunciation": "duḥ-kha daur-ma-na-sya an-ga-me-ja-yat-va shvā-sa pra-shvā-sā vik-she-pa sa-ha-bhu-vaḥ",
+      "initialPronunciation": "duḥ-kha",
+      "wordMeanings": [
+        {
+          "term": "duḥkha",
+          "meaning": "suffering"
+        },
+        {
+          "term": "daurmanasya",
+          "meaning": "dejection, despondency"
+        },
+        {
+          "term": "aṅgamejayatva",
+          "meaning": "trembling of the body"
+        },
+        {
+          "term": "śvāsa",
+          "meaning": "inhalation"
+        },
+        {
+          "term": "praśvāsa",
+          "meaning": "exhalation"
+        },
+        {
+          "term": "vikṣepa",
+          "meaning": "distraction"
+        },
+        {
+          "term": "sahabhuvaḥ",
+          "meaning": "accompanying"
+        }
+      ],
+      "meaning": "Suffering, dejection, trembling of the body and irregular breathing accompany mental distraction.",
+      "explanation": "Suffering, discouragement, bodily restlessness and disturbed breathing are signs that accompany a distracted mind. The sutra shows that mental imbalance involves the whole person and can also be recognised through the body."
+    },
+    {
+      "sutraId": "sutra_1_32",
+      "pronunciation": "tat pra-ti-she-dhār-tham e-ka tat-tva ab-hyā-saḥ",
+      "initialPronunciation": "tat",
+      "wordMeanings": [
+        {
+          "term": "tat",
+          "meaning": "of that, of these obstacles"
+        },
+        {
+          "term": "pratiṣedhārtham",
+          "meaning": "for their prevention"
+        },
+        {
+          "term": "eka",
+          "meaning": "one"
+        },
+        {
+          "term": "tattva",
+          "meaning": "principle, reality"
+        },
+        {
+          "term": "abhyāsaḥ",
+          "meaning": "practice"
+        }
+      ],
+      "meaning": "To prevent them, practise concentration on a single principle.",
+      "explanation": "In response to the obstacles, Patañjali proposes practice focused on a single principle. Continuity of the object reduces fragmentation and allows the mind gradually to gather its energies."
+    },
+    {
+      "sutraId": "sutra_1_33",
+      "pronunciation": "mai-trī ka-ru-ṇā mu-di-tā u-pek-shā-ṇām su-kha duḥ-kha puṇ-ya a-puṇ-ya vi-sha-yā-ṇām bhā-va-nā-taḥ chit-ta pra-sā-da-nam",
+      "initialPronunciation": "mai-trī",
+      "wordMeanings": [
+        {
+          "term": "maitrī",
+          "meaning": "friendliness"
+        },
+        {
+          "term": "karuṇā",
+          "meaning": "compassion"
+        },
+        {
+          "term": "muditā",
+          "meaning": "sympathetic joy"
+        },
+        {
+          "term": "upekṣāṇām",
+          "meaning": "equanimity, impartiality"
+        },
+        {
+          "term": "sukha",
+          "meaning": "happiness"
+        },
+        {
+          "term": "duḥkha",
+          "meaning": "suffering"
+        },
+        {
+          "term": "puṇya",
+          "meaning": "virtue"
+        },
+        {
+          "term": "apuṇya",
+          "meaning": "non-virtue"
+        },
+        {
+          "term": "viṣayāṇām",
+          "meaning": "having as their objects"
+        },
+        {
+          "term": "bhāvanātaḥ",
+          "meaning": "through cultivation"
+        },
+        {
+          "term": "citta-prasādanam",
+          "meaning": "serenity, clarity of mind"
+        }
+      ],
+      "meaning": "The mind becomes serene by cultivating friendliness towards the happy, compassion towards those who suffer, joy towards the virtuous and equanimity towards those who are not.",
+      "explanation": "Four attitudes protect serenity in relationships: friendliness, compassion, joy in the good of others and equanimity towards what is harmful. They counter envy, harshness, complacency and impulsive reaction."
+    },
+    {
+      "sutraId": "sutra_1_34",
+      "pronunciation": "prach-chhar-da-na vi-dhā-ra-ṇā-bhyām vā prā-ṇa-sya",
+      "initialPronunciation": "prach-chhar-da-na",
+      "wordMeanings": [
+        {
+          "term": "pracchardana-vidhāraṇābhyām",
+          "meaning": "through exhalation and retention"
+        },
+        {
+          "term": "vā",
+          "meaning": "or"
+        },
+        {
+          "term": "prāṇasya",
+          "meaning": "of the breath, of vital energy"
+        }
+      ],
+      "meaning": "Or the mind becomes steady through exhalation and retention of the breath.",
+      "explanation": "The breath offers direct access to mental steadiness. A conscious exhalation followed by a pause can support concentration, provided the practice is appropriate and not forced."
+    },
+    {
+      "sutraId": "sutra_1_35",
+      "pronunciation": "vi-sha-ya-va-tī vā pra-vrit-tir ut-pan-nā ma-na-saḥ sthi-ti ni-ban-dhi-nī",
+      "initialPronunciation": "vi-sha-ya-va-tī",
+      "wordMeanings": [
+        {
+          "term": "viṣayavatī",
+          "meaning": "relating to a sensory object"
+        },
+        {
+          "term": "vā",
+          "meaning": "or"
+        },
+        {
+          "term": "pravṛttiḥ",
+          "meaning": "activity, perception"
+        },
+        {
+          "term": "utpannā",
+          "meaning": "arisen"
+        },
+        {
+          "term": "manasaḥ",
+          "meaning": "of the mind"
+        },
+        {
+          "term": "sthiti",
+          "meaning": "steadiness"
+        },
+        {
+          "term": "nibandhinī",
+          "meaning": "establishing, sustaining"
+        }
+      ],
+      "meaning": "Or a perception arising in relation to an object steadies the mind.",
+      "explanation": "A particularly clear and stable perception can become a support for concentration. The point is not to seek extraordinary experiences, but to use a concrete cognition to strengthen confidence and bring distraction to a halt."
+    },
+    {
+      "sutraId": "sutra_1_36",
+      "pronunciation": "vi-sho-kā vā jyo-tish-ma-tī",
+      "initialPronunciation": "vi-sho-kā",
+      "wordMeanings": [
+        {
+          "term": "viśokā",
+          "meaning": "free from sorrow"
+        },
+        {
+          "term": "vā",
+          "meaning": "or"
+        },
+        {
+          "term": "jyotiṣmatī",
+          "meaning": "luminous, filled with light"
+        }
+      ],
+      "meaning": "Or the mind becomes steady by turning towards a luminosity free from sorrow.",
+      "explanation": "The mind can become steady by contemplating an inner luminosity free from sorrow. This experience represents clarity and serenity, rather than simply a visual image to be produced through effort."
+    },
+    {
+      "sutraId": "sutra_1_37",
+      "pronunciation": "vī-ta rā-ga vi-sha-yam vā chit-tam",
+      "initialPronunciation": "vī-ta",
+      "wordMeanings": [
+        {
+          "term": "vīta",
+          "meaning": "free from"
+        },
+        {
+          "term": "rāga",
+          "meaning": "attachment"
+        },
+        {
+          "term": "viṣayam",
+          "meaning": "having as its object"
+        },
+        {
+          "term": "vā",
+          "meaning": "or"
+        },
+        {
+          "term": "cittam",
+          "meaning": "mind"
+        }
+      ],
+      "meaning": "Or the mind becomes steady by taking a mind free from attachment as its object.",
+      "explanation": "Contemplating a mind truly free from attachment offers a model of stillness. This may be a teacher or an inwardly meaningful figure, provided that remembering them leads to non-attachment rather than a new dependence."
+    },
+    {
+      "sutraId": "sutra_1_38",
+      "pronunciation": "svap-na ni-drā jñā-na ā-lam-ba-nam vā",
+      "initialPronunciation": "svap-na",
+      "wordMeanings": [
+        {
+          "term": "svapna",
+          "meaning": "dream"
+        },
+        {
+          "term": "nidrā",
+          "meaning": "sleep"
+        },
+        {
+          "term": "jñāna",
+          "meaning": "knowledge"
+        },
+        {
+          "term": "ālambanam",
+          "meaning": "having as its support"
+        },
+        {
+          "term": "vā",
+          "meaning": "or"
+        }
+      ],
+      "meaning": "Or by taking knowledge from dreaming or sleep as a support.",
+      "explanation": "Knowledge arising in a dream, or a quality of stillness recognised in sleep, can also support meditation. What matters is the ability to take it as a stable object, rather than indiscriminately interpreting every dream."
+    },
+    {
+      "sutraId": "sutra_1_39",
+      "pronunciation": "ya-thā a-bhi-ma-ta dhyā-nād vā",
+      "initialPronunciation": "ya-thā",
+      "wordMeanings": [
+        {
+          "term": "yathā",
+          "meaning": "according to, as"
+        },
+        {
+          "term": "abhimata",
+          "meaning": "pleasing, chosen"
+        },
+        {
+          "term": "dhyānāt",
+          "meaning": "through meditation"
+        },
+        {
+          "term": "vā",
+          "meaning": "or"
+        }
+      ],
+      "meaning": "Or by meditating on an object of one's choice.",
+      "explanation": "Patañjali allows an object of meditation chosen according to the practitioner's inclination. Freedom of choice does not remove the essential criterion: the object must foster steadiness, clarity and continuity of attention."
+    },
+    {
+      "sutraId": "sutra_1_40",
+      "pronunciation": "pa-ra-mā-ṇu pa-ra-ma ma-hat-tva an-taḥ as-ya va-shī-kā-raḥ",
+      "initialPronunciation": "pa-ra-mā-ṇu",
+      "wordMeanings": [
+        {
+          "term": "paramāṇu",
+          "meaning": "infinitesimal atom"
+        },
+        {
+          "term": "parama",
+          "meaning": "supreme, greatest"
+        },
+        {
+          "term": "mahattva",
+          "meaning": "magnitude"
+        },
+        {
+          "term": "antaḥ",
+          "meaning": "having as its limit"
+        },
+        {
+          "term": "asya",
+          "meaning": "of him, of the practitioner"
+        },
+        {
+          "term": "vaśīkāraḥ",
+          "meaning": "mastery"
+        }
+      ],
+      "meaning": "The practitioner's mastery extends from the infinitely small to the infinitely great.",
+      "explanation": "When the mind is fully concentrated, it can attend without distraction to objects of any scale, from the subtlest to the vastest. The mastery described concerns attention, rather than material possession of the objects contemplated."
+    },
+    {
+      "sutraId": "sutra_1_41",
+      "pronunciation": "kshī-ṇa vrit-ter a-bhi-jā-ta-sya i-va ma-ṇeḥ gra-hī-tri gra-ha-ṇa grāh-ye-shu tat-stha tad an-ja-na-tā sa-mā-pat-tiḥ",
+      "initialPronunciation": "kshī-ṇa",
+      "wordMeanings": [
+        {
+          "term": "kṣīṇa-vṛtteḥ",
+          "meaning": "of a mind whose fluctuations have subsided"
+        },
+        {
+          "term": "abhijātasya",
+          "meaning": "pure, clear"
+        },
+        {
+          "term": "iva",
+          "meaning": "like"
+        },
+        {
+          "term": "maṇeḥ",
+          "meaning": "of a crystal, of a gem"
+        },
+        {
+          "term": "grahītṛ",
+          "meaning": "knower"
+        },
+        {
+          "term": "grahaṇa",
+          "meaning": "knowing, the process of cognition"
+        },
+        {
+          "term": "grāhyeṣu",
+          "meaning": "in the objects known"
+        },
+        {
+          "term": "tat-stha",
+          "meaning": "resting on that"
+        },
+        {
+          "term": "tad-añjanatā",
+          "meaning": "taking on its colour or form"
+        },
+        {
+          "term": "samāpattiḥ",
+          "meaning": "absorption"
+        }
+      ],
+      "meaning": "When mental fluctuations subside, the mind, clear as a crystal, takes on the colour of the knower, the knowing or the known on which it rests: this is samāpatti.",
+      "explanation": "The crystal metaphor describes a mind whose fluctuations have subsided: it accurately reflects whatever it rests upon. The knower, the process of knowing and the object can thus be contemplated without the usual mental cloudiness."
+    },
+    {
+      "sutraId": "sutra_1_42",
+      "pronunciation": "ta-tra shab-da ar-tha jñā-na vi-kal-paiḥ san-kīr-ṇā sa-vi-tar-kā sa-mā-pat-tiḥ",
+      "initialPronunciation": "ta-tra",
+      "wordMeanings": [
+        {
+          "term": "tatra",
+          "meaning": "in it"
+        },
+        {
+          "term": "śabda",
+          "meaning": "word"
+        },
+        {
+          "term": "artha",
+          "meaning": "object, meaning"
+        },
+        {
+          "term": "jñāna",
+          "meaning": "knowledge"
+        },
+        {
+          "term": "vikalpaiḥ",
+          "meaning": "with conceptual distinctions"
+        },
+        {
+          "term": "saṅkīrṇā",
+          "meaning": "mixed"
+        },
+        {
+          "term": "savitarkā",
+          "meaning": "with reasoning"
+        },
+        {
+          "term": "samāpattiḥ",
+          "meaning": "absorption"
+        }
+      ],
+      "meaning": "Savitarkā samāpatti is mixed with conceptual distinctions between word, object and knowledge.",
+      "explanation": "In savitarkā samāpatti, the object is still known through a mixture of its name, meaning and associated ideas. Concentration is present, but conceptual memory continues to intervene in the experience."
+    },
+    {
+      "sutraId": "sutra_1_43",
+      "pronunciation": "smri-ti pa-ri-shud-dhau sva-rū-pa shūn-yā i-va ar-tha mā-tra nir-bhā-sā nir-vi-tar-kā",
+      "initialPronunciation": "smri-ti",
+      "wordMeanings": [
+        {
+          "term": "smṛti",
+          "meaning": "memory"
+        },
+        {
+          "term": "pariśuddhau",
+          "meaning": "when purified"
+        },
+        {
+          "term": "svarūpa",
+          "meaning": "its own form"
+        },
+        {
+          "term": "śūnyā",
+          "meaning": "empty, devoid"
+        },
+        {
+          "term": "iva",
+          "meaning": "as if"
+        },
+        {
+          "term": "artha",
+          "meaning": "object"
+        },
+        {
+          "term": "mātra",
+          "meaning": "only"
+        },
+        {
+          "term": "nirbhāsā",
+          "meaning": "revealing, allowing to appear"
+        },
+        {
+          "term": "nirvitarkā",
+          "meaning": "without reasoning"
+        }
+      ],
+      "meaning": "When memory is purified and the mind seems devoid of a form of its own, only the object shines forth: this is nirvitarkā.",
+      "explanation": "When memory is purified of associations, the object shines forth without names and concepts being superimposed upon it. The mind seems emptied of a form of its own because it no longer alters what it contemplates."
+    },
+    {
+      "sutraId": "sutra_1_44",
+      "pronunciation": "e-ta-ya-i-va sa-vi-chā-rā nir-vi-chā-rā cha sūk-shma vi-sha-yā vyā-khyā-tā",
+      "initialPronunciation": "e-ta-ya-i-va",
+      "wordMeanings": [
+        {
+          "term": "etayā",
+          "meaning": "by this"
+        },
+        {
+          "term": "eva",
+          "meaning": "indeed, also"
+        },
+        {
+          "term": "savicārā",
+          "meaning": "with subtle reflection"
+        },
+        {
+          "term": "nirvicārā",
+          "meaning": "without subtle reflection"
+        },
+        {
+          "term": "ca",
+          "meaning": "and"
+        },
+        {
+          "term": "sūkṣma",
+          "meaning": "subtle"
+        },
+        {
+          "term": "viṣayā",
+          "meaning": "having as their objects"
+        },
+        {
+          "term": "vyākhyātā",
+          "meaning": "explained"
+        }
+      ],
+      "meaning": "This also explains savicārā and nirvicārā samāpatti, which have subtle objects.",
+      "explanation": "The distinction between concentration with and without conceptual elaboration also applies to subtle objects. Savicārā retains subtle reflection; nirvicārā allows the object to emerge without that conceptual activity."
+    },
+    {
+      "sutraId": "sutra_1_45",
+      "pronunciation": "sūk-shma vi-sha-yat-vam cha a-lin-ga par-ya-va-sā-nam",
+      "initialPronunciation": "sūk-shma",
+      "wordMeanings": [
+        {
+          "term": "sūkṣma",
+          "meaning": "subtle"
+        },
+        {
+          "term": "viṣayatvam",
+          "meaning": "the condition of being an object"
+        },
+        {
+          "term": "ca",
+          "meaning": "and"
+        },
+        {
+          "term": "aliṅga",
+          "meaning": "the unmanifest, without a mark"
+        },
+        {
+          "term": "paryavasānam",
+          "meaning": "end, final limit"
+        }
+      ],
+      "meaning": "The range of subtle objects ends in aliṅga, unmanifest nature.",
+      "explanation": "Meditative inquiry can move through increasingly subtle levels of nature as far as aliṅga, unmanifest prakṛti. Beyond this limit there is no still subtler natural object to take as a support."
+    },
+    {
+      "sutraId": "sutra_1_46",
+      "pronunciation": "tā e-va sa-bī-jaḥ sa-mā-dhiḥ",
+      "initialPronunciation": "tā",
+      "wordMeanings": [
+        {
+          "term": "tāḥ",
+          "meaning": "these"
+        },
+        {
+          "term": "eva",
+          "meaning": "indeed"
+        },
+        {
+          "term": "sabījaḥ",
+          "meaning": "with seed"
+        },
+        {
+          "term": "samādhiḥ",
+          "meaning": "meditative absorption"
+        }
+      ],
+      "meaning": "These states are samādhi with seed.",
+      "explanation": "All the absorptions described so far retain a seed: an object or impression capable of supporting future mental activity. They are authentic states of samādhi, but do not yet constitute complete cessation."
+    },
+    {
+      "sutraId": "sutra_1_47",
+      "pronunciation": "nir-vi-chā-ra vai-shā-rad-ye ad-hyāt-ma pra-sā-daḥ",
+      "initialPronunciation": "nir-vi-chā-ra",
+      "wordMeanings": [
+        {
+          "term": "nirvicāra",
+          "meaning": "without subtle reflection"
+        },
+        {
+          "term": "vaiśāradye",
+          "meaning": "in full mastery, in clarity"
+        },
+        {
+          "term": "adhyātma",
+          "meaning": "inner, pertaining to the self"
+        },
+        {
+          "term": "prasādaḥ",
+          "meaning": "serenity, clarity"
+        }
+      ],
+      "meaning": "When nirvicāra reaches full clarity, inner serenity arises.",
+      "explanation": "When nirvicārā becomes fully clear, a serenity arises that embraces the whole inner life. Knowledge is no longer disturbed by mental elaboration and acquires a stable clarity."
+    },
+    {
+      "sutraId": "sutra_1_48",
+      "pronunciation": "ri-tam-bha-rā ta-tra praj-ñā",
+      "initialPronunciation": "ri-tam-bha-rā",
+      "wordMeanings": [
+        {
+          "term": "ṛtambharā",
+          "meaning": "truth-bearing"
+        },
+        {
+          "term": "tatra",
+          "meaning": "in that state"
+        },
+        {
+          "term": "prajñā",
+          "meaning": "intuitive knowledge, wisdom"
+        }
+      ],
+      "meaning": "In that state, intuitive knowledge is filled with truth.",
+      "explanation": "The prajñā of this state is called truth-bearing because it apprehends its object without the usual distortions. It is not a conviction stronger than others, but knowledge arising from the transparency of the concentrated mind."
+    },
+    {
+      "sutraId": "sutra_1_49",
+      "pronunciation": "shru-ta a-nu-mā-na praj-ñā-bhyām an-ya vi-sha-yā vi-she-sha ar-tha-tvāt",
+      "initialPronunciation": "shru-ta",
+      "wordMeanings": [
+        {
+          "term": "śruta",
+          "meaning": "heard, learned from tradition"
+        },
+        {
+          "term": "anumāna",
+          "meaning": "inference"
+        },
+        {
+          "term": "prajñābhyām",
+          "meaning": "in comparison with the two kinds of knowledge, learned and inferred"
+        },
+        {
+          "term": "anya-viṣayā",
+          "meaning": "having a different object"
+        },
+        {
+          "term": "viśeṣārthatvāt",
+          "meaning": "because its object is the particular"
+        }
+      ],
+      "meaning": "This knowledge has a different object from knowledge learned or inferred, because it directly apprehends the particular.",
+      "explanation": "The direct knowledge of samādhi differs from what we learn through words or inference. These deal with general categories; meditative prajñā apprehends the particularity of the object present."
+    },
+    {
+      "sutraId": "sutra_1_50",
+      "pronunciation": "taj-jaḥ sam-skā-raḥ an-ya sam-skā-ra pra-ti-ban-dhī",
+      "initialPronunciation": "taj-jaḥ",
+      "hintPronunciations": [
+        "taj",
+        "jaḥ",
+        "sam-skā-raḥ",
+        "an-ya",
+        "sam-skā-ra",
+        "pra-ti-ban-dhī"
+      ],
+      "wordMeanings": [
+        {
+          "term": "taj-jaḥ",
+          "meaning": "born of that"
+        },
+        {
+          "term": "saṁskāraḥ",
+          "meaning": "latent impression"
+        },
+        {
+          "term": "anya",
+          "meaning": "other"
+        },
+        {
+          "term": "saṁskāra",
+          "meaning": "latent impressions"
+        },
+        {
+          "term": "pratibandhī",
+          "meaning": "obstructing, inhibiting"
+        }
+      ],
+      "meaning": "The impression born of that knowledge inhibits other impressions.",
+      "explanation": "Clear knowledge leaves an impression capable of counteracting previous mental habits. In this way, practice produces more than a temporary experience: it gradually changes the mind's tendency to become distracted."
+    },
+    {
+      "sutraId": "sutra_1_51",
+      "pronunciation": "tas-ya a-pi ni-ro-dhe sar-va ni-ro-dhāt nir-bī-jaḥ sa-mā-dhiḥ",
+      "initialPronunciation": "tas-ya",
+      "wordMeanings": [
+        {
+          "term": "tasya",
+          "meaning": "of that"
+        },
+        {
+          "term": "api",
+          "meaning": "even, also"
+        },
+        {
+          "term": "nirodhe",
+          "meaning": "upon cessation"
+        },
+        {
+          "term": "sarva",
+          "meaning": "of all"
+        },
+        {
+          "term": "nirodhāt",
+          "meaning": "because of cessation"
+        },
+        {
+          "term": "nirbījaḥ",
+          "meaning": "seedless"
+        },
+        {
+          "term": "samādhiḥ",
+          "meaning": "meditative absorption"
+        }
+      ],
+      "meaning": "When even that impression ceases, with the cessation of all, there is seedless samādhi.",
+      "explanation": "Even the beneficial impression generated by knowledge must eventually cease. When no seed capable of reactivating mental fluctuations remains, samādhi is called nirbīja, seedless."
+    }
+  ]
+}
