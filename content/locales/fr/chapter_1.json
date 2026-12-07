@@ -899,13 +899,9 @@
     },
     {
       "sutraId": "sutra_1_26",
-      "pronunciation": "sa poûr-vé-ṣâm a-pi gou-rouḥ kâ-lé-na a-na-vatch-tchhé-dât",
-      "initialPronunciation": "sa",
+      "pronunciation": "poûr-vé-ṣâm a-pi gou-rouḥ kâ-lé-na a-na-vatch-tchhé-dât",
+      "initialPronunciation": "poûr-vé-ṣâm",
       "wordMeanings": [
-        {
-          "term": "sa",
-          "meaning": "il"
-        },
         {
           "term": "pūrveṣām",
           "meaning": "des anciens, de ceux qui précèdent"
@@ -930,7 +926,6 @@
       "meaning": null,
       "explanation": null,
       "hintPronunciations": [
-        "sa",
         "poûr-vé-ṣâm",
         "a-pi",
         "gou-rouḥ",

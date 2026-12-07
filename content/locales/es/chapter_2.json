@@ -84,7 +84,7 @@
     },
     {
       "sutraId": "sutra_2_03",
-      "pronunciation": "a-vid-yaa as-mi-taa raa-ga dvee-ṣa a-bhi-ni-vee-shaaḥ klee-shaaḥ",
+      "pronunciation": "a-vid-yaa as-mi-taa raa-ga dvee-ṣa a-bhi-ni-vee-shaaḥ pañ-cha klee-shaaḥ",
       "initialPronunciation": "a-vid-yaa",
       "wordMeanings": [
         {
@@ -108,6 +108,10 @@
           "meaning": "apego a la vida, miedo a la muerte"
         },
         {
+          "term": "pañca",
+          "meaning": "cinco"
+        },
+        {
           "term": "kleśāḥ",
           "meaning": "aflicciones"
         }
@@ -120,6 +124,7 @@
         "raa-ga",
         "dvee-ṣa",
         "a-bhi-ni-vee-shaaḥ",
+        "pañ-cha",
         "klee-shaaḥ"
       ]
     },

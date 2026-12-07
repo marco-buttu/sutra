@@ -84,7 +84,7 @@
     },
     {
       "sutraId": "sutra_2_03",
-      "pronunciation": "a-wid-jaa as-mi-taa raa-ga dwee-ṣa a-bhi-ni-wee-schaaḥ klee-schaaḥ",
+      "pronunciation": "a-wid-jaa as-mi-taa raa-ga dwee-ṣa a-bhi-ni-wee-schaaḥ panj-tscha klee-schaaḥ",
       "initialPronunciation": "a-wid-jaa",
       "wordMeanings": [
         {
@@ -108,6 +108,10 @@
           "meaning": "Festhalten am Leben, Angst vor dem Tod"
         },
         {
+          "term": "pañca",
+          "meaning": "fünf"
+        },
+        {
           "term": "kleśāḥ",
           "meaning": "leidbringende Faktoren"
         }
@@ -120,6 +124,7 @@
         "raa-ga",
         "dwee-ṣa",
         "a-bhi-ni-wee-schaaḥ",
+        "panj-tscha",
         "klee-schaaḥ"
       ]
     },

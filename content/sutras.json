@@ -279,8 +279,8 @@
     "chapterId": "chapter_1",
     "order": 26,
     "number": "1.26",
-    "sanskrit": "sa pūrveṣām api guruḥ kālena anavacchedāt",
-    "initialWord": "sa",
+    "sanskrit": "pūrveṣām api guruḥ kālena anavacchedāt",
+    "initialWord": "pūrveṣām",
     "media": {
       "video": null
     }
@@ -587,7 +587,7 @@
     "chapterId": "chapter_2",
     "order": 3,
     "number": "2.3",
-    "sanskrit": "avidyā asmitā rāga dveṣa abhiniveśāḥ kleśāḥ",
+    "sanskrit": "avidyā asmitā rāga dveṣa abhiniveśāḥ pañca kleśāḥ",
     "initialWord": "avidyā",
     "media": {
       "video": null

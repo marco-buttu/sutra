@@ -15,6 +15,9 @@ for (const details of [false, true]) for (const embedded of [false, true]) for (
     const w = dom.window, d = w.document;
     if (!embedded) { w.eval(bundle); w.eval(app); }
     const data = w.SUTRA_BY_HEART_DATA;
+    assert.equal(data.sutras.find(s => s.id === 'sutra_1_26').sanskrit, 'pūrveṣām api guruḥ kālena anavacchedāt');
+    assert.equal(data.sutras.find(s => s.id === 'sutra_1_26').initialWord, 'pūrveṣām');
+    assert.equal(data.sutras.find(s => s.id === 'sutra_2_03').sanskrit, 'avidyā asmitā rāga dveṣa abhiniveśāḥ pañca kleśāḥ');
     for (const chapter of [1,2]) {
       if (chapter === 2) { w.location.hash = 'chapter=2'; w.dispatchEvent(new w.HashChangeEvent('hashchange')); }
       const localized = data.locales[locale].chapters.find(c => c.chapterId === `chapter_${chapter}`);
@@ -22,6 +25,15 @@ for (const details of [false, true]) for (const embedded of [false, true]) for (
       assert.equal(data.locales[locale].ui.sutra.pronunciationHelpLabel, undefined);
       assert.equal(data.locales[locale].ui.sutra.pronunciationHelp, undefined);
       for (const sutra of localized.sutras) {
+        if (sutra.sutraId === 'sutra_1_26') {
+          assert.equal(sutra.wordMeanings[0].term, 'pūrveṣām');
+          assert.ok(!sutra.wordMeanings.some(word => word.term === 'sa'));
+        }
+        if (sutra.sutraId === 'sutra_2_03') {
+          const glosses = {it:'cinque',en:'five',fr:'cinq',es:'cinco',de:'fünf','zh-CN':'五',fa:'پنج'};
+          assert.equal(sutra.wordMeanings.at(-2).term, 'pañca');
+          assert.equal(sutra.wordMeanings.at(-2).meaning, glosses[locale]);
+        }
         const article = d.getElementById(sutra.sutraId), guide = article.querySelector('.pronunciation');
         assert.equal(guide.hidden, !details);
         assert.equal(guide.dir, 'ltr', 'Latin pronunciation aids remain LTR in Persian');

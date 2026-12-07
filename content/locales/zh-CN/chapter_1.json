@@ -899,13 +899,9 @@
     },
     {
       "sutraId": "sutra_1_26",
-      "pronunciation": "sa puurveshaam api guruḥ kaalena anavajqedaat",
-      "initialPronunciation": "sa",
+      "pronunciation": "puurveshaam api guruḥ kaalena anavajqedaat",
+      "initialPronunciation": "puurveshaam",
       "wordMeanings": [
-        {
-          "term": "sa",
-          "meaning": "他"
-        },
         {
           "term": "pūrveṣām",
           "meaning": "古人、前人的"
@@ -930,7 +926,6 @@
       "meaning": null,
       "explanation": null,
       "hintPronunciations": [
-        "sa",
         "puurveshaam",
         "api",
         "guruḥ",

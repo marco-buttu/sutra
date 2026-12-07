@@ -31,6 +31,11 @@ async function check(locale, details, embedded) {
     assert.equal(d.querySelector('#verification-title').textContent,ui.verification.title);
     assert.equal(d.querySelector('#sequence-status').textContent.trim(),ui.continuous.ready);
     assert.equal(d.querySelector('.cover-author-separator').textContent,ui.cover.authorSeparator);
+    const voiceCredit=d.querySelector('.cover-credit:not(.cover-credit-authors)');
+    assert.equal(voiceCredit.textContent.replace(/\s+/g,' ').trim(),`${ui.cover.voiceLabel} Guruji Vijay Kumar`);
+    assert.equal(voiceCredit.querySelector('a').href,data.catalog.credits.voiceUrl);
+    if(locale==='it')assert.equal(ui.cover.voiceLabel,'Recitazione del nostro maestro,');
+    if(locale==='en')assert.equal(ui.cover.voiceLabel,'Chanted by our teacher,');
     assert.equal(d.querySelector('.language-switcher').querySelectorAll('a').length,7,'Home must offer all seven languages');
     for(const link of d.querySelectorAll('.language-switcher a')) {
       const url=new URL(link.href);

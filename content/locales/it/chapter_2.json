@@ -84,7 +84,7 @@
     },
     {
       "sutraId": "sutra_2_03",
-      "pronunciation": "a-vi-diaa a-smi-taa raa-ga dve-ṣa a-bʰi-ni-ve-sciaaḥ kle-sciaaḥ",
+      "pronunciation": "a-vi-diaa a-smi-taa raa-ga dve-ṣa a-bʰi-ni-ve-sciaaḥ pañ-cia kle-sciaaḥ",
       "initialPronunciation": "a-vi-diaa",
       "wordMeanings": [
         {
@@ -108,11 +108,15 @@
           "meaning": "attaccamento alla vita, paura della morte"
         },
         {
+          "term": "pañca",
+          "meaning": "cinque"
+        },
+        {
           "term": "kleśāḥ",
           "meaning": "afflizioni"
         }
       ],
-      "meaning": "Le afflizioni sono ignoranza, senso dell'io, attaccamento, avversione e attaccamento alla vita.",
+      "meaning": "Le cinque afflizioni sono ignoranza, senso dell'io, attaccamento, avversione e attaccamento alla vita.",
       "explanation": "Le cinque kleśa descrivono le radici fondamentali della sofferenza mentale. L'ignoranza sostiene le altre: da una visione confusa nascono identificazione, attrazione, repulsione e paura di perdere la continuità dell'esistenza.",
       "hintPronunciations": [
         "a-vi-diaa",
@@ -120,6 +124,7 @@
         "raa-ga",
         "dve-ṣa",
         "a-bʰi-ni-ve-sciaaḥ",
+        "pañ-cia",
         "kle-sciaaḥ"
       ]
     },

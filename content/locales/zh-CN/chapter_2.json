@@ -84,7 +84,7 @@
     },
     {
       "sutraId": "sutra_2_03",
-      "pronunciation": "avidyaa asmitaa raaga dvesha abhinivexaaḥ klexaaḥ",
+      "pronunciation": "avidyaa asmitaa raaga dvesha abhinivexaaḥ panyja klexaaḥ",
       "initialPronunciation": "avidyaa",
       "wordMeanings": [
         {
@@ -108,6 +108,10 @@
           "meaning": "贪恋生命、畏惧死亡"
         },
         {
+          "term": "pañca",
+          "meaning": "五"
+        },
+        {
           "term": "kleśāḥ",
           "meaning": "烦恼"
         }
@@ -120,6 +124,7 @@
         "raaga",
         "dvesha",
         "abhinivexaaḥ",
+        "panyja",
         "klexaaḥ"
       ]
     },

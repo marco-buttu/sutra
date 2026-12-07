@@ -84,7 +84,7 @@
     },
     {
       "sutraId": "sutra_2_03",
-      "pronunciation": "uh-vi-dyaa uh-smi-taa raa-guh dvay-ṣuh uh-bʰi-ni-vay-shaaḥ klay-shaaḥ",
+      "pronunciation": "uh-vi-dyaa uh-smi-taa raa-guh dvay-ṣuh uh-bʰi-ni-vay-shaaḥ puhny-chuh klay-shaaḥ",
       "initialPronunciation": "uh-vi-dyaa",
       "wordMeanings": [
         {
@@ -108,6 +108,10 @@
           "meaning": "clinging to life, fear of death"
         },
         {
+          "term": "pañca",
+          "meaning": "five"
+        },
+        {
           "term": "kleśāḥ",
           "meaning": "afflictions"
         }
@@ -120,6 +124,7 @@
         "raa-guh",
         "dvay-ṣuh",
         "uh-bʰi-ni-vay-shaaḥ",
+        "puhny-chuh",
         "klay-shaaḥ"
       ]
     },

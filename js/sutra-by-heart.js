@@ -150,8 +150,7 @@
         </div>
         <p class="cover-credit">
           <span>${escapeHtml(message("cover.voiceLabel"))}</span>
-          <span dir="auto">${escapeHtml(credits.voiceHonorific)}</span>
-          ${voiceLink}
+          <span dir="auto">${escapeHtml(credits.voiceHonorific)} ${voiceLink}</span>
         </p>
         ${showDetails ? `<details class="cover-note">
           <summary>${escapeHtml(message("cover.importantNoteTitle"))}</summary>

@@ -899,13 +899,9 @@
     },
     {
       "sutraId": "sutra_1_26",
-      "pronunciation": "sa puur-wee-ṣaam a-pi gu-ruḥ kaa-lee-na a-na-watsch-tschhee-daat",
-      "initialPronunciation": "sa",
+      "pronunciation": "puur-wee-ṣaam a-pi gu-ruḥ kaa-lee-na a-na-watsch-tschhee-daat",
+      "initialPronunciation": "puur-wee-ṣaam",
       "wordMeanings": [
-        {
-          "term": "sa",
-          "meaning": "er"
-        },
         {
           "term": "pūrveṣām",
           "meaning": "der Früheren, der Vorangegangenen"
@@ -930,7 +926,6 @@
       "meaning": null,
       "explanation": null,
       "hintPronunciations": [
-        "sa",
         "puur-wee-ṣaam",
         "a-pi",
         "gu-ruḥ",

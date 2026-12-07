@@ -899,13 +899,9 @@
     },
     {
       "sutraId": "sutra_1_26",
-      "pronunciation": "sa puur-ve-ṣaam a-pi gu-ruḥ kaa-le-na a-na-vac-cʰe-daat",
-      "initialPronunciation": "sa",
+      "pronunciation": "puur-ve-ṣaam a-pi gu-ruḥ kaa-le-na a-na-vac-cʰe-daat",
+      "initialPronunciation": "puur-ve-ṣaam",
       "wordMeanings": [
-        {
-          "term": "sa",
-          "meaning": "egli"
-        },
         {
           "term": "pūrveṣām",
           "meaning": "degli antichi, dei precedenti"
@@ -930,7 +926,6 @@
       "meaning": "Egli è il maestro anche degli antichi, poiché non è limitato dal tempo.",
       "explanation": "Poiché non è delimitato dal tempo, Īśvara è il maestro anche dei maestri più antichi. La sorgente dell'insegnamento yogico non dipende così da una singola persona o epoca storica.",
       "hintPronunciations": [
-        "sa",
         "puur-ve-ṣaam",
         "a-pi",
         "gu-ruḥ",

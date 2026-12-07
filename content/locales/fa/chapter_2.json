@@ -84,7 +84,7 @@
     },
     {
       "sutraId": "sutra_2_03",
-      "pronunciation": "avidyaa asmitaa raaga dveṣa abhiniveshaaḥ kleshaaḥ",
+      "pronunciation": "avidyaa asmitaa raaga dveṣa abhiniveshaaḥ panycha kleshaaḥ",
       "initialPronunciation": "avidyaa",
       "wordMeanings": [
         {
@@ -108,6 +108,10 @@
           "meaning": "دلبستگی به زندگی، ترس از مرگ"
         },
         {
+          "term": "pañca",
+          "meaning": "پنج"
+        },
+        {
           "term": "kleśāḥ",
           "meaning": "عوامل رنج"
         }
@@ -120,6 +124,7 @@
         "raaga",
         "dveṣa",
         "abhiniveshaaḥ",
+        "panycha",
         "kleshaaḥ"
       ]
     },

@@ -899,13 +899,9 @@
     },
     {
       "sutraId": "sutra_1_26",
-      "pronunciation": "suh poor-vay-ṣaam uh-pi gu-ruḥ kaa-lay-nuh uh-nuh-vuhch-chʰay-daat",
-      "initialPronunciation": "suh",
+      "pronunciation": "poor-vay-ṣaam uh-pi gu-ruḥ kaa-lay-nuh uh-nuh-vuhch-chʰay-daat",
+      "initialPronunciation": "poor-vay-ṣaam",
       "wordMeanings": [
-        {
-          "term": "sa",
-          "meaning": "he"
-        },
         {
           "term": "pūrveṣām",
           "meaning": "of the ancients, of those who came before"
@@ -930,7 +926,6 @@
       "meaning": "He is the teacher even of the ancients, since he is not limited by time.",
       "explanation": "Since he is not limited by time, Īśvara is the teacher even of the earliest teachers. The source of yogic teaching thus does not depend on a single person or historical period.",
       "hintPronunciations": [
-        "suh",
         "poor-vay-ṣaam",
         "uh-pi",
         "gu-ruḥ",
