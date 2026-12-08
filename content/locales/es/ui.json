@@ -15,7 +15,6 @@
   "home": {
     "chapterLabel": "Capítulo {chapter}",
     "studyTitle": "Estudio",
-    "studyDescription": "Elige un capítulo para leer, escuchar y estudiar los sutras.",
     "sutraCount": "{sutras} sutras",
     "continuousTitle": "Recitación continua",
     "continuousDescription": "Elige un capítulo, todos los sutras o un intervalo y escúchalos en secuencia, una vez o en bucle."

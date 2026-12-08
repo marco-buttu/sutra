@@ -16,7 +16,6 @@
   "home": {
     "chapterLabel": "فصل {chapter}",
     "studyTitle": "مطالعه",
-    "studyDescription": "یک فصل را برای خواندن، شنیدن و مطالعهٔ سوتراها انتخاب کنید.",
     "sutraCount": "{sutras} سوترا",
     "continuousTitle": "برخوانی پیوسته",
     "continuousDescription": "یک فصل، همهٔ سوتراها یا بازه‌ای مشخص را انتخاب کنید و به‌ترتیب، یک‌بار یا با تکرار پیوسته بشنوید."

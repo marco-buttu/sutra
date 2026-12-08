@@ -15,7 +15,6 @@
   "home": {
     "chapterLabel": "Kapitel {chapter}",
     "studyTitle": "Lernen",
-    "studyDescription": "Wähle ein Kapitel aus, um die Sutras zu lesen, anzuhören und zu lernen.",
     "sutraCount": "{sutras} Sutras",
     "continuousTitle": "Fortlaufende Rezitation",
     "continuousDescription": "Wähle ein Kapitel, alle Sutras oder einen Bereich aus und höre sie der Reihe nach an, einmal oder in einer Schleife."

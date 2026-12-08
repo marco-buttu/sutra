@@ -35,6 +35,7 @@ async function check(locale, details, embedded) {
     assert.equal(footer.querySelector('a').textContent,ui.navigation.contactLabel);
     assert.equal(footer.querySelector('a').href,'https://www.instagram.com/marco.buttu/');
     assert.equal(d.querySelector('.panel-title').textContent,ui.home.studyTitle);
+    assert.equal(d.querySelector('.study-panel .panel-description'),null);
     assert.equal(d.querySelector('#verification-title').textContent,ui.verification.title);
     assert.equal(d.querySelector('#sequence-status').textContent.trim(),ui.continuous.ready);
     assert.equal(d.querySelector('.cover-credit-authors, .cover-author-list'),null);

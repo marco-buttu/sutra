@@ -15,7 +15,6 @@
   "home": {
     "chapterLabel": "第{chapter}章",
     "studyTitle": "学习",
-    "studyDescription": "选择一章，阅读、聆听并学习经文。",
     "sutraCount": "{sutras}则经文",
     "continuousTitle": "连续诵唱",
     "continuousDescription": "选择一章、全部经文或指定范围，按顺序播放一遍或循环播放。"

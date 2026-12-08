@@ -325,7 +325,6 @@
         <section class="home-panel study-panel" aria-labelledby="study-title">
           <div class="panel-heading">
             <h2 class="panel-title" id="study-title">${escapeHtml(message("home.studyTitle"))}</h2>
-            <p class="panel-description">${escapeHtml(message("home.studyDescription"))}</p>
           </div>
           <div class="chapter-grid">${cards}</div>
         </section>
