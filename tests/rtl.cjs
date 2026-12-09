@@ -23,7 +23,7 @@ try {
  for(const node of d.querySelectorAll(ltr))assert.equal(node.dir,'ltr',`${node.className} must keep LTR`);
  w.location.hash='';w.dispatchEvent(new w.HashChangeEvent('hashchange'));
  assert.equal(d.documentElement.lang,'fa');assert.equal(d.documentElement.dir,'rtl');
- for(const node of d.querySelectorAll('.sequence-current-sanskrit,.sequence-current-pronunciation,.verification-hint-sanskrit,.verification-hint-pronunciation,.verification-solution-sanskrit,.verification-solution-pronunciation,.audio-time'))assert.equal(node.dir,'ltr');
+ for(const node of d.querySelectorAll('.sequence-current-sanskrit,.verification-hint-sanskrit,.verification-hint-pronunciation,.verification-solution-sanskrit,.verification-solution-pronunciation,.audio-time'))assert.equal(node.dir,'ltr');
  w.location.hash='chapter=2';w.dispatchEvent(new w.HashChangeEvent('hashchange'));
  assert.equal(d.documentElement.lang,'fa');assert.equal(d.documentElement.dir,'rtl');
  console.log('RTL home and LTR Sanskrit/notes/timing survived chapter/home route changes.');

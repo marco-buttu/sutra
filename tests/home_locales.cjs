@@ -27,6 +27,7 @@ async function check(locale, details, embedded) {
     assert.equal(d.documentElement.lang,locale);
     assert.equal(d.documentElement.dir,locale==='fa'?'rtl':'ltr');
     assert.equal(d.querySelector('.locale-notice'),null);
+    assert.equal(d.querySelector('.sequence-current-pronunciation'),null);
     const footer=d.querySelector('.site-footer');
     assert.equal(d.querySelector('#app').lastElementChild,footer);
     assert.equal(footer.lang,locale);

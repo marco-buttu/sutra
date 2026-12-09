@@ -405,7 +405,6 @@
 
           <div class="sequence-current" id="sequence-current" aria-live="polite" hidden>
             <p class="sequence-current-sanskrit" dir="ltr"></p>
-            <p class="sequence-current-pronunciation" dir="ltr"${showDetails ? "" : " hidden"}></p>
           </div>
         </section>
 
@@ -961,9 +960,6 @@
     const currentTrack = document.querySelector("#sequence-current");
     const progress = document.querySelector(".sequence-progress");
     const currentSanskrit = currentTrack.querySelector(".sequence-current-sanskrit");
-    const currentPronunciation = currentTrack.querySelector(
-      ".sequence-current-pronunciation"
-    );
 
     function selectedChapter() {
       return chapters.find((chapter) => chapter.number === Number(chapterSelect.value));
@@ -1034,7 +1030,6 @@
 
     function showCurrentTrack(track) {
       currentSanskrit.textContent = track.sanskrit;
-      currentPronunciation.textContent = track.pronunciation;
       currentTrack.hidden = false;
       updateAudioProgress();
     }
@@ -1042,7 +1037,6 @@
     function hideCurrentTrack() {
       currentTrack.hidden = true;
       currentSanskrit.textContent = "";
-      currentPronunciation.textContent = "";
       updateAudioProgress();
     }
 

@@ -817,14 +817,6 @@ html[lang="fa"] .cover .language-switcher {
   line-height: 1.35;
 }
 
-.sequence-current-pronunciation {
-  margin: 7px 0 0;
-  color: var(--muted);
-  font-family: var(--sans);
-  font-size: 14px;
-  line-height: 1.45;
-}
-
 .verification-heading {
   margin-bottom: 20px;
 }

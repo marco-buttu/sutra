@@ -228,8 +228,8 @@ async function verifyPage(filePath) {
     if (!currentTrack.querySelector(".sequence-current-sanskrit").textContent.trim()) {
       throw new Error("The current Sanskrit text is missing.");
     }
-    if (!currentTrack.querySelector(".sequence-current-pronunciation").textContent.trim()) {
-      throw new Error("The current pronunciation is missing.");
+    if (currentTrack.querySelector(".sequence-current-pronunciation")) {
+      throw new Error("Continuous recitation must not show a pronunciation line.");
     }
     if (!repeatCurrentButton.disabled) {
       throw new Error("The repeat-current control must be disabled during playback.");
