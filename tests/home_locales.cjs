@@ -8,7 +8,7 @@ const bundle = fs.readFileSync(path.join(root,'data/content.bundle.js'),'utf8');
 const interpolate = (text, values) => text.replace(/\{(\w+)\}/g, (_,key) => values[key]);
 async function check(locale, details, embedded) {
   const dom = new JSDOM(embedded ? fs.readFileSync(path.join(root,'dist/sutra_by_heart_embedded.html'),'utf8') : '<div id="app"></div>', {
-    url:`https://example.org/sutra/?lang=${locale}${details?'&approfondimenti=1':''}`,
+    url:`https://example.org/sutra/${details?'full/':''}?lang=${locale}`,
     runScripts:embedded?'dangerously':'outside-only',
     beforeParse(w) {
       w.scrollTo=()=>{}; w.Math.random=()=>0;
@@ -49,8 +49,8 @@ async function check(locale, details, embedded) {
     assert.equal(d.querySelector('.language-switcher').querySelectorAll('a').length,7,'Home must offer all seven languages');
     for(const link of d.querySelectorAll('.language-switcher a')) {
       const url=new URL(link.href);
-      assert.equal(url.pathname,'/sutra/');
-      assert.equal(url.searchParams.get('approfondimenti'),details?'1':null);
+      assert.equal(url.pathname,details?'/sutra/full/':'/sutra/');
+      assert.equal(url.searchParams.has('approfondimenti'),false);
     }
     const note=d.querySelector('.cover-note');
     if(details) {
@@ -62,9 +62,10 @@ async function check(locale, details, embedded) {
       assert.equal(link.href,data.catalog.credits.voiceUrl);
       note.querySelector('summary').click();assert.equal(note.open,true);
     } else {assert.equal(note,null);assert.ok(!d.querySelector('#app').textContent.includes(ui.cover.importantNote));}
-    const detailsLink=new URL(d.querySelector('.details-link').href);
-    assert.equal(detailsLink.searchParams.get('lang'),locale);
-    assert.equal(detailsLink.searchParams.get('approfondimenti'),details?null:'1');
+    assert.equal(d.querySelector('.details-link'),null);
+    if(!details) for(const link of d.querySelectorAll('a')) {
+      assert.ok(!/\/full(?:\/|$)/.test(new URL(link.href).pathname),'Public home must not link to /full');
+    }
 
     // Exercise translated runtime states and second-chapter inherited meanings.
     const mode=d.querySelector('#verification-mode');mode.value='chapter';mode.dispatchEvent(new w.Event('change'));

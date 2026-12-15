@@ -467,13 +467,8 @@ async function verifyPage(filePath) {
     if (document.querySelector(".chapter-toolbar-note").innerHTML !== "Capitolo <strong>1</strong> di 2") {
       throw new Error("Only the current chapter number should be bold.");
     }
-    const detailsLink = document.querySelector(".details-link");
-    if (!detailsLink || !detailsLink.getAttribute("aria-label")) {
-      throw new Error("The discreet details link is missing or unnamed.");
-    }
-    const detailsUrl = new URL(detailsLink.href);
-    if (detailsUrl.searchParams.get("approfondimenti") !== "1" || detailsUrl.hash !== "#chapter=1") {
-      throw new Error("The details link does not preserve the current chapter.");
+    if (document.querySelector(".details-link")) {
+      throw new Error("The public chapter must not expose a details link.");
     }
     const chapterButton = document.querySelector("#chapter-button");
     if (!chapterButton || chapterButton.textContent.trim() !== "Vai al capitolo 2") {
@@ -497,9 +492,8 @@ async function verifyPage(filePath) {
     await waitFor(dom.window, () => document.querySelectorAll("article.sutra").length === 51, "return to chapter 1");
     document.querySelector("#home-button").click();
     await waitFor(dom.window, () => document.querySelectorAll(".chapter-card").length === 2, "return home");
-    const homeDetailsUrl = new URL(document.querySelector(".details-link").href);
-    if (homeDetailsUrl.searchParams.get("approfondimenti") !== "1" || homeDetailsUrl.hash) {
-      throw new Error("The home details link has an incorrect destination.");
+    if (document.querySelector(".details-link")) {
+      throw new Error("The public home must not expose a details link.");
     }
 
     if (errors.length) {
@@ -760,7 +754,7 @@ async function verifyDetailsPage(filePath) {
     beforeParse: installBrowserStubs,
     resources: "usable",
     runScripts: "dangerously",
-    url: `${pathToFileURL(filePath).href}?lang=it&approfondimenti=1#chapter=1`,
+    url: `${new URL("full/", pathToFileURL(path.join(root, "index.html"))).href}?lang=it#chapter=1`,
     virtualConsole
   });
   try {
@@ -790,9 +784,8 @@ async function verifyDetailsPage(filePath) {
     if (document.querySelectorAll(".sutra-explanation").length !== 55 || !document.querySelector(".chapter-introduction")) {
       throw new Error("Chapter navigation lost the details content.");
     }
-    const publicUrl = new URL(document.querySelector(".details-link").href);
-    if (publicUrl.searchParams.has("approfondimenti") || publicUrl.hash !== "#chapter=2") {
-      throw new Error("The return link must hide details and preserve chapter 2.");
+    if (document.querySelector(".details-link")) {
+      throw new Error("The full chapter must not expose the removed details link.");
     }
     document.querySelector("#home-button").click();
     await waitFor(dom.window, () => document.querySelectorAll(".chapter-card").length === 2, "details home");
@@ -814,7 +807,7 @@ async function verifyDetailsPage(filePath) {
 
 async function main() {
   await verifyPage(path.join(root, "index.html"));
-  await verifyDetailsPage(path.join(root, "index.html"));
+  await verifyDetailsPage(path.join(root, "full/index.html"));
   const embeddedPath = path.join(root, "dist/sutra_by_heart_embedded.html");
   if (fs.existsSync(embeddedPath)) {
     await verifyPage(embeddedPath);

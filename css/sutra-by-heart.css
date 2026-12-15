@@ -197,36 +197,6 @@ button {
   font-size: 14px;
 }
 
-.details-link {
-  position: absolute;
-  top: 8px;
-  right: 8px;
-  z-index: 2;
-  display: grid;
-  place-items: center;
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-}
-
-.details-link::before {
-  width: 12px;
-  height: 12px;
-  border: 1px solid rgba(220, 231, 234, 0.35);
-  border-radius: 50%;
-  background: rgba(220, 231, 234, 0.12);
-  content: "";
-}
-
-.details-link:hover::before {
-  background: rgba(220, 231, 234, 0.3);
-}
-
-.details-link:focus-visible {
-  outline: 2px solid var(--gold);
-  outline-offset: 2px;
-}
-
 .kicker {
   margin: 0 0 14px;
   color: var(--gold);
@@ -1628,7 +1598,6 @@ html[lang="fa"] .cover .language-switcher {
 
   .home-panel,
   .chapter-toolbar,
-  .details-link,
   .language-switcher,
   .audio-player,
   .audio-button {

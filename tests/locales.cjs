@@ -22,7 +22,7 @@ function page(query, embedded = false) {
   return dom;
 }
 for (const embedded of [false, true]) {
-  const dom = page('?lang=en&approfondimenti=1#chapter=1', embedded);
+  const dom = page('full/?lang=en#chapter=1', embedded);
   try {
     const {document} = dom.window;
     assert.equal(document.documentElement.lang, 'en', 'Chapter 1 must use English');
@@ -33,13 +33,11 @@ for (const embedded of [false, true]) {
     assert.match(document.querySelector('#sutra_1_51 .sutra-explanation-text').textContent, /seedless/);
     assert.equal(document.querySelector('.language-switcher [aria-current="true"]').lang, 'en');
     const italian = new URL(document.querySelector('.language-switcher a[lang="it"]').href);
-    assert.equal(italian.pathname, '/sutra/');
+    assert.equal(italian.pathname, '/sutra/full/');
     assert.equal(italian.hash, '#chapter=1');
-    assert.equal(italian.searchParams.get('approfondimenti'), '1');
+    assert.equal(italian.searchParams.has('approfondimenti'), false);
     assert.equal(italian.searchParams.get('lang'), 'it');
-    const details = new URL(document.querySelector('.details-link').href);
-    assert.equal(details.searchParams.get('lang'), 'en');
-    assert.equal(details.searchParams.has('approfondimenti'), false);
+    assert.equal(document.querySelector('.details-link'), null);
     const sutraPlay = document.querySelector('#sutra_1_02 .audio-button');
     sutraPlay.click();
     assert.equal(sutraPlay.querySelector('.audio-label').textContent, 'Pause');
@@ -62,12 +60,18 @@ for (const embedded of [false, true]) {
     assert.equal(document.documentElement.lang, 'en');
   } finally { dom.window.close(); }
 }
-for (const query of ['?lang=en', '?lang=fr', '?lang=unknown#chapter=1', '#chapter=1']) {
+for (const query of ['?lang=en', '?lang=fr', '?lang=unknown#chapter=1', '#chapter=1', '?lang=en&approfondimenti=1#chapter=1']) {
   const dom = page(query);
   try {
     assert.equal(dom.window.document.documentElement.lang, query === '?lang=fr' ? 'fr' : 'en');
     assert.equal(dom.window.document.querySelector('.locale-notice'), null);
-    if (query === '#chapter=1') assert.equal(dom.window.document.querySelector('.meaning'), null);
+    if (query.endsWith('#chapter=1')) {
+      assert.equal(dom.window.document.querySelector('.meaning'), null);
+      assert.equal(dom.window.document.querySelector('.sutra-explanation'), null);
+      for (const link of dom.window.document.querySelectorAll('a')) {
+        assert.ok(!/\/full(?:\/|$)/.test(new URL(link.href).pathname), 'Public chapters must not link to /full');
+      }
+    }
   } finally { dom.window.close(); }
 }
 for (const embedded of [false, true]) {
@@ -84,7 +88,7 @@ for (const embedded of [false, true]) {
   } finally { dom.window.close(); }
 }
 for (const embedded of [false, true]) {
-  const dom = page('?lang=fr&approfondimenti=1#chapter=1', embedded);
+  const dom = page('full/?lang=fr#chapter=1', embedded);
   try {
     const {document} = dom.window;
     assert.equal(document.documentElement.lang, 'fr', 'Chapter 1 must offer French word meanings');
@@ -98,9 +102,10 @@ for (const embedded of [false, true]) {
     assert.match(document.querySelector('.details-locale-notice').textContent, /disponibles en italien/);
     const en = new URL(document.querySelector('.language-switcher a[lang="en"]').href);
     assert.equal(en.hash, '#chapter=1');
-    assert.equal(en.searchParams.get('approfondimenti'), '1');
+    assert.equal(en.searchParams.has('approfondimenti'), false);
+    assert.equal(en.pathname, '/sutra/full/');
     assert.equal(en.searchParams.get('lang'), 'en');
-    dom.window.history.replaceState(null, '', '?lang=fr&approfondimenti=1#chapter=2');
+    dom.window.history.replaceState(null, '', '?lang=fr#chapter=2');
     dom.window.dispatchEvent(new dom.window.HashChangeEvent('hashchange'));
     assert.equal(document.documentElement.lang, 'fr', 'Chapter 2 must offer French word meanings');
     assert.equal(document.querySelectorAll('.sutra').length, 55);
@@ -113,8 +118,9 @@ for (const embedded of [false, true]) {
     assert.equal(document.querySelector('.language-switcher [aria-current="true"]').lang, 'fr');
     const chapter2Italian = new URL(document.querySelector('.language-switcher a[lang="it"]').href);
     assert.equal(chapter2Italian.hash, '#chapter=2');
-    assert.equal(chapter2Italian.searchParams.get('approfondimenti'), '1');
-    dom.window.history.replaceState(null, '', '?lang=fr&approfondimenti=1#chapter=1');
+    assert.equal(chapter2Italian.searchParams.has('approfondimenti'), false);
+    assert.equal(chapter2Italian.pathname, '/sutra/full/');
+    dom.window.history.replaceState(null, '', '?lang=fr#chapter=1');
     dom.window.dispatchEvent(new dom.window.HashChangeEvent('hashchange'));
     assert.equal(document.documentElement.lang, 'fr');
   } finally { dom.window.close(); }
@@ -128,7 +134,7 @@ for (const embedded of [false, true]) {
   } finally { publicPage.window.close(); }
 }
 for (const embedded of [false, true]) for (const details of [false, true]) {
-  const dom = page(`?lang=es${details ? '&approfondimenti=1' : ''}#chapter=1`, embedded);
+  const dom = page(`${details ? 'full/' : ''}?lang=es#chapter=1`, embedded);
   try {
     const {document} = dom.window;
     assert.equal(document.documentElement.lang, 'es', 'Chapter 1 must offer Spanish word meanings');
@@ -148,8 +154,9 @@ for (const embedded of [false, true]) for (const details of [false, true]) {
     }
     const french = new URL(document.querySelector('.language-switcher a[lang="fr"]').href);
     assert.equal(french.hash, '#chapter=1');
-    assert.equal(french.searchParams.has('approfondimenti'), details);
-    dom.window.history.replaceState(null, '', `?lang=es${details ? '&approfondimenti=1' : ''}#chapter=2`);
+    assert.equal(french.pathname, details ? '/sutra/full/' : '/sutra/');
+    assert.equal(french.searchParams.has('approfondimenti'), false);
+    dom.window.history.replaceState(null, '', '?lang=es#chapter=2');
     dom.window.dispatchEvent(new dom.window.HashChangeEvent('hashchange'));
     assert.equal(document.documentElement.lang, 'es', 'Chapter 2 must offer Spanish word meanings');
     assert.equal(document.querySelectorAll('.sutra').length, 55);

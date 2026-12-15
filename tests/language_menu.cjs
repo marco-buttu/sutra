@@ -9,7 +9,7 @@ function page(query,embedded=false){
  const dom=new JSDOM(embedded?fs.readFileSync(path.join(root,'dist/sutra_by_heart_embedded.html'),'utf8'):'<div id="app"></div>',{url:`https://example.org/sutra/${query}`,runScripts:embedded?'dangerously':'outside-only',beforeParse(w){w.scrollTo=()=>{};w.Audio=class extends w.EventTarget{pause(){}load(){}removeAttribute(){}};}});
  if(!embedded){dom.window.eval(bundle);dom.window.eval(app);}return dom;
 }
-for(const embedded of [false,true])for(const query of ['#chapter=1','?lang=it#chapter=2','?lang=fr&approfondimenti=1#chapter=1','?lang=fa#chapter=2','']){
+for(const embedded of [false,true])for(const query of ['#chapter=1','?lang=it#chapter=2','full/?lang=fr#chapter=1','?lang=fa#chapter=2','']){
  const dom=page(query,embedded);try{
   const d=dom.window.document,nav=d.querySelector('.language-switcher');
   assert.equal(d.querySelector('.cover-inner').lastElementChild,nav,'Language picker must be last in cover');
@@ -26,7 +26,7 @@ for(const embedded of [false,true])for(const query of ['#chapter=1','?lang=it#ch
   assert.equal(d.activeElement,summary);
   summary.click();d.querySelector('h1').click();assert.equal(menu.open,false);
   if(query.includes('chapter')){
-   const url=new URL(nav.querySelector('a[lang="es"]').href);assert.equal(url.pathname,'/sutra/');assert.equal(url.hash,dom.window.location.hash);assert.equal(url.searchParams.get('lang'),'es');assert.equal(url.searchParams.has('approfondimenti'),query.includes('approfondimenti=1'));
+   const url=new URL(nav.querySelector('a[lang="es"]').href);assert.equal(url.pathname,query.startsWith('full/')?'/sutra/full/':'/sutra/');assert.equal(url.hash,dom.window.location.hash);assert.equal(url.searchParams.get('lang'),'es');assert.equal(url.searchParams.has('approfondimenti'),false);
   }
   if(query==='#chapter=1')assert.equal(active,'en','Visitors start in English');
   if(!query)assert.equal(active,'en','Home starts in English');

@@ -9,7 +9,7 @@
   }
 
   const catalog = data.catalog;
-  const showDetails = new URLSearchParams(window.location.search).get("approfondimenti") === "1";
+  const showDetails = /\/full(?:\/index\.html)?\/?$/.test(window.location.pathname);
   const sourceLocale = catalog.sourceLocale;
   const sourceLocaleData = data.locales[sourceLocale];
   const sourceUi = sourceLocaleData.ui;
@@ -157,17 +157,8 @@
   }
 
   function coverMarkup({home = false, title, count}) {
-    const detailsUrl = new URL(window.location.href);
-    if (showDetails) {
-      detailsUrl.searchParams.delete("approfondimenti");
-    } else {
-      detailsUrl.searchParams.set("approfondimenti", "1");
-    }
-    const detailsLabel = message(showDetails ? "navigation.hideDetails" : "navigation.showDetails");
     return `
       <header class="cover ${home ? "home-cover" : "chapter-cover"}">
-        <a class="details-link" href="${escapeHtml(detailsUrl.href)}"
-          aria-label="${escapeHtml(detailsLabel)}" title="${escapeHtml(detailsLabel)}"></a>
         <div class="cover-inner">
           <p class="kicker">${escapeHtml(message("cover.kicker"))}</p>
           <div class="cover-rule" aria-hidden="true"></div>

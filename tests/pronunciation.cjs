@@ -7,7 +7,7 @@ const bundle = fs.readFileSync(path.join(root, 'data/content.bundle.js'), 'utf8'
 const app = fs.readFileSync(path.join(root, 'js/sutra-by-heart.js'), 'utf8');
 for (const details of [false, true]) for (const embedded of [false, true]) for (const locale of ['it','en','fr','es','de','zh-CN','fa']) {
   const dom = new JSDOM(embedded ? fs.readFileSync(path.join(root, 'dist/sutra_by_heart_embedded.html'), 'utf8') : '<div id="app"></div>', {
-    url: `https://example.org/sutra/?lang=${locale}${details ? '&approfondimenti=1' : ''}#chapter=1`,
+    url: `https://example.org/sutra/${details ? 'full/' : ''}?lang=${locale}#chapter=1`,
     runScripts: embedded ? 'dangerously' : 'outside-only',
     beforeParse(w) { w.scrollTo = () => {}; w.Audio = class extends w.EventTarget { pause() {} load() {} removeAttribute() {} }; }
   });

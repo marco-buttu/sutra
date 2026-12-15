@@ -3,7 +3,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const {JSDOM}=require('jsdom');
 const root=path.resolve(__dirname,'..');
-const dom=new JSDOM('<div id="app"></div>',{url:'https://example.org/sutra/?lang=fa&approfondimenti=1#chapter=1',runScripts:'outside-only'});
+const dom=new JSDOM('<div id="app"></div>',{url:'https://example.org/sutra/full/?lang=fa#chapter=1',runScripts:'outside-only'});
 try {
  const w=dom.window; w.scrollTo=()=>{};
  w.Audio=class extends w.EventTarget {pause(){}load(){}removeAttribute(){}};

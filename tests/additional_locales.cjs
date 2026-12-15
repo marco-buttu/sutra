@@ -9,7 +9,7 @@ const requested = process.argv.slice(2);
 const locales = requested.length ? requested : ['de', 'zh-CN', 'fa'];
 function page(locale, number, details, embedded) {
   const dom = new JSDOM(embedded ? fs.readFileSync(path.join(root, 'dist/sutra_by_heart_embedded.html'), 'utf8') : '<div id="app"></div>', {
-    url: `https://example.org/sutra/?lang=${locale}${details ? '&approfondimenti=1' : ''}${number ? `#chapter=${number}` : ''}`,
+    url: `https://example.org/sutra/${details ? 'full/' : ''}?lang=${locale}${number ? `#chapter=${number}` : ''}`,
     runScripts: embedded ? 'dangerously' : 'outside-only',
     beforeParse(window) {
       window.scrollTo = () => {};
@@ -52,13 +52,11 @@ for (const locale of locales) for (const embedded of [false,true]) for (const de
       }
     });
     const italian=new URL(document.querySelector('.language-switcher a[lang="it"]').href);
-    assert.equal(italian.pathname,'/sutra/');
+    assert.equal(italian.pathname,details?'/sutra/full/':'/sutra/');
     assert.equal(italian.hash,`#chapter=${number}`);
-    assert.equal(italian.searchParams.has('approfondimenti'),details);
+    assert.equal(italian.searchParams.has('approfondimenti'),false);
     assert.equal(document.querySelector('.language-switcher [aria-current="true"]').lang,locale);
-    const publicDetailsLink=new URL(document.querySelector('.details-link').href);
-    assert.equal(publicDetailsLink.searchParams.get('lang'),locale);
-    assert.equal(publicDetailsLink.searchParams.has('approfondimenti'),!details);
+    assert.equal(document.querySelector('.details-link'),null);
     const play=document.querySelector('.sutra .audio-button');play.click();
     assert.equal(play.querySelector('.audio-label').textContent,data.locales[locale].ui.audio.pause);
     if(locale==='fa') {
