@@ -41,6 +41,7 @@ function installBrowserStubs(window) {
       this.preload = "";
       this.src = "";
       this.duration = 0.05;
+      this.readyState = 1;
       this.currentTime = 0;
       this.muted = false;
       this.playCount = 0;

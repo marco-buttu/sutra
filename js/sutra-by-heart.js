@@ -33,6 +33,10 @@
   let activeButton = null;
   let sequenceState = null;
   let sequenceUi = null;
+  let audioRequestId = 0;
+  let cancelPlayRequest = null;
+  let cancelMetadataLoad = null;
+  const audioLoadTimeoutMilliseconds = 30000;
 
   player.preload = "metadata";
 
@@ -438,6 +442,7 @@
       <div class="audio-player" dir="ltr">
         ${audioButton(source, label)}
         ${audioSeekMarkup(seekLabel)}
+        <span class="audio-error" lang="${escapeHtml(currentLocale)}" dir="${textDirection(currentLocale)}" role="status" hidden></span>
       </div>`;
   }
 
@@ -587,6 +592,69 @@
     button.querySelector(".audio-label").textContent = message("audio.pause");
   }
 
+  // Invalidate pending work before changing the shared media element.
+  function beginAudioOperation() {
+    audioRequestId += 1;
+    cancelPlayRequest?.();
+    cancelMetadataLoad?.();
+    player.muted = false;
+    return audioRequestId;
+  }
+
+  function playAudio(requestId, onFailure) {
+    return new Promise((resolve) => {
+      let settled = false;
+      const timeout = window.setTimeout(
+        () => finish("failed"),
+        audioLoadTimeoutMilliseconds
+      );
+
+      function finish(result) {
+        if (settled) {
+          return;
+        }
+        settled = true;
+        window.clearTimeout(timeout);
+        cancelPlayRequest = null;
+        const current = requestId === audioRequestId;
+        if (result === "failed" && current) {
+          onFailure();
+        }
+        resolve(result === "played" && current);
+      }
+
+      cancelPlayRequest = () => finish("cancelled");
+      try {
+        Promise.resolve(player.play()).then(
+          () => finish("played"),
+          () => finish("failed")
+        );
+      } catch (error) {
+        finish("failed");
+      }
+    });
+  }
+
+  function setSingleError(button, errorMessage = "") {
+    const status = button?.closest(".audio-player")?.querySelector(".audio-error");
+    if (status) {
+      status.hidden = !errorMessage;
+      status.textContent = errorMessage;
+    }
+  }
+
+  function stopSingleAudio(errorMessage = "") {
+    const button = activeButton;
+    beginAudioOperation();
+    playbackMode = "idle";
+    activeButton = null;
+    player.pause();
+    resetAudioButton(button);
+    resetAudioProgress(button);
+    clearPlayerSource();
+    setSingleError(button, errorMessage);
+  }
+
   function clearPlayerSource() {
     player.removeAttribute("src");
     player.load();
@@ -644,11 +712,12 @@
   });
 
   function stopPlayback() {
+    beginAudioOperation();
+    playbackMode = "idle";
     player.pause();
     resetAudioButton(activeButton);
     resetAudioProgress(activeButton);
     activeButton = null;
-    playbackMode = "idle";
     if (sequenceState?.pauseTimer) {
       window.clearTimeout(sequenceState.pauseTimer);
     }
@@ -660,17 +729,16 @@
   function setupAudioButton(button) {
     button.addEventListener("click", async () => {
       const source = button.dataset.audio;
+      setSingleError(button);
+      const onFailure = () => stopSingleAudio(message("errors.singlePlayback"));
 
       if (playbackMode === "single" && activeButton === button) {
+        const requestId = beginAudioOperation();
         if (player.paused || player.ended) {
           if (player.ended && player.currentTime >= player.duration) {
             player.currentTime = 0;
           }
-          try {
-            await player.play();
-          } catch (error) {
-            resetAudioButton(button);
-          }
+          await playAudio(requestId, onFailure);
         } else {
           player.pause();
         }
@@ -680,6 +748,7 @@
       if (playbackMode === "sequence" && sequenceUi) {
         sequenceUi.stopSequence();
       }
+      const requestId = beginAudioOperation();
       player.pause();
       resetAudioButton(activeButton);
       resetAudioProgress(activeButton);
@@ -689,14 +758,7 @@
       player.src = source;
       player.currentTime = 0;
 
-      try {
-        await player.play();
-      } catch (error) {
-        resetAudioButton(button);
-        resetAudioProgress(button);
-        activeButton = null;
-        playbackMode = "idle";
-      }
+      await playAudio(requestId, onFailure);
     });
   }
 
@@ -792,12 +854,7 @@
         activeButton &&
         panel.contains(activeButton)
       ) {
-        player.pause();
-        resetAudioButton(activeButton);
-        resetAudioProgress(activeButton);
-        activeButton = null;
-        playbackMode = "idle";
-        clearPlayerSource();
+        stopSingleAudio();
       }
     }
 
@@ -1038,10 +1095,11 @@
     }
 
     function stopSequence(statusMessage = message("continuous.ready")) {
-      player.pause();
+      beginAudioOperation();
       clearPauseTimer();
       playbackMode = "idle";
       sequenceState = null;
+      player.pause();
       setPlayState("idle");
       setControlsDisabled(false);
       stopButton.disabled = true;
@@ -1056,6 +1114,7 @@
       if (!sequenceState) {
         return;
       }
+      const requestId = beginAudioOperation();
       clearPauseTimer();
       sequenceState.phase = "track";
       const track = sequenceState.queue[sequenceState.index];
@@ -1064,17 +1123,16 @@
       resetAudioProgress(progress);
       player.src = track.audio;
       player.currentTime = 0;
-      try {
-        await player.play();
-      } catch (error) {
+      await playAudio(requestId, () => {
         stopSequence(message("errors.sequenceTrack", {number: track.number}));
-      }
+      });
     }
 
     async function playBellCue() {
       if (!sequenceState) {
         return;
       }
+      const requestId = beginAudioOperation();
       clearPauseTimer();
       sequenceState.index = 0;
       sequenceState.phase = "bell";
@@ -1082,11 +1140,7 @@
       setRepeatCurrentEnabled(Boolean(sequenceState.lastCompletedTrack));
       status.textContent = message("continuous.bellPlaying");
       player.src = restartCueAudio;
-      try {
-        await player.play();
-      } catch (error) {
-        stopSequence(message("errors.bellCue"));
-      }
+      await playAudio(requestId, () => stopSequence(message("errors.bellCue")));
     }
 
     function trackDurationMilliseconds(multiplier = 1) {
@@ -1098,14 +1152,21 @@
     function loadTrackDuration(track) {
       return new Promise((resolve, reject) => {
         let settled = false;
+        const timeout = window.setTimeout(
+          () => fail(new Error("Timed out loading track metadata.")),
+          audioLoadTimeoutMilliseconds
+        );
 
         function cleanup() {
-          player.removeEventListener("loadedmetadata", onLoadedMetadata);
+          window.clearTimeout(timeout);
+          player.removeEventListener("loadedmetadata", finish);
+          player.removeEventListener("durationchange", finish);
           player.removeEventListener("error", onError);
+          cancelMetadataLoad = null;
         }
 
         function finish() {
-          if (settled) {
+          if (settled || player.readyState < 1) {
             return;
           }
           const duration = trackDurationMilliseconds();
@@ -1116,24 +1177,32 @@
           }
         }
 
-        function onLoadedMetadata() {
-          finish();
-        }
-
-        function onError() {
+        function fail(error) {
           if (settled) {
             return;
           }
           settled = true;
           cleanup();
-          reject(new Error("Unable to load track metadata."));
+          reject(error);
         }
 
-        player.addEventListener("loadedmetadata", onLoadedMetadata);
+        function onError() {
+          if (player.error) {
+            fail(new Error("Unable to load track metadata."));
+          }
+        }
+
+        cancelMetadataLoad = () => fail(new DOMException("Metadata load cancelled.", "AbortError"));
+        player.addEventListener("loadedmetadata", finish);
+        player.addEventListener("durationchange", finish);
         player.addEventListener("error", onError);
-        player.src = track.audio;
-        player.load();
-        finish();
+        try {
+          player.src = track.audio;
+          player.load();
+          finish();
+        } catch (error) {
+          fail(error);
+        }
       });
     }
 
@@ -1151,17 +1220,19 @@
         showCurrentTrack(track);
       }
       setRepeatCurrentEnabled(Boolean(sequenceState.lastCompletedTrack));
-      sequenceState.pauseTimer = window.setTimeout(() => {
-        if (!sequenceState) {
+      const activeState = sequenceState;
+      const timer = window.setTimeout(() => {
+        if (sequenceState !== activeState || activeState.phase !== phase || activeState.pauseTimer !== timer) {
           return;
         }
-        sequenceState.pauseTimer = null;
+        activeState.pauseTimer = null;
         if (phase === "pause-before") {
           playCurrentTrack();
         } else {
           advanceAfterTrack();
         }
       }, durationMilliseconds);
+      activeState.pauseTimer = timer;
       setPlayState("playing");
       status.textContent = message(
         phase === "pause-before" ? "continuous.pauseBefore" : "continuous.pauseAfter",
@@ -1175,8 +1246,7 @@
       }
       const activeState = sequenceState;
       const activeIndex = activeState.index;
-      activeState.beforePauseRequestId += 1;
-      const requestId = activeState.beforePauseRequestId;
+      const requestId = beginAudioOperation();
       const track = activeState.queue[activeIndex];
       clearPauseTimer();
       activeState.phase = "preparing-before";
@@ -1188,14 +1258,14 @@
         if (
           sequenceState !== activeState ||
           activeState.index !== activeIndex ||
-          activeState.beforePauseRequestId !== requestId ||
+          audioRequestId !== requestId ||
           activeState.phase !== "preparing-before"
         ) {
           return;
         }
         startSequencePause("pause-before", durationMilliseconds);
       } catch (error) {
-        if (sequenceState !== activeState) {
+        if (sequenceState !== activeState || audioRequestId !== requestId) {
           return;
         }
         stopSequence(message("errors.sequenceTrack", {number: track.number}));
@@ -1218,8 +1288,8 @@
 
       const track = sequenceState.lastCompletedTrack;
       const returnPhase = sequenceState.phase;
+      const requestId = beginAudioOperation();
       clearPauseTimer();
-      sequenceState.beforePauseRequestId += 1;
       sequenceState.replayReturnPhase = returnPhase;
       sequenceState.phase = "replay";
       player.pause();
@@ -1228,11 +1298,9 @@
       resetAudioProgress(progress);
       player.src = track.audio;
       player.currentTime = 0;
-      try {
-        await player.play();
-      } catch (error) {
+      await playAudio(requestId, () => {
         stopSequence(message("errors.sequenceTrack", {number: track.number}));
-      }
+      });
     }
 
     async function resumeAfterReplay() {
@@ -1264,29 +1332,23 @@
       if (!sequenceState) {
         return;
       }
-      const activeState = sequenceState;
-      const track = activeState.queue[activeState.index];
-      activeState.phase = "priming";
+      const requestId = beginAudioOperation();
+      const track = sequenceState.queue[sequenceState.index];
+      sequenceState.phase = "priming";
       hideCurrentTrack();
       setRepeatCurrentEnabled(false);
       player.src = track.audio;
       player.muted = true;
-      try {
-        await player.play();
-        player.pause();
-        player.currentTime = 0;
-        player.muted = false;
-        if (sequenceState !== activeState) {
-          return;
-        }
-        await startBeforePause();
-      } catch (error) {
-        player.muted = false;
-        if (sequenceState !== activeState) {
-          return;
-        }
+      const played = await playAudio(requestId, () => {
         stopSequence(message("errors.sequenceTrack", {number: track.number}));
+      });
+      if (!played || requestId !== audioRequestId) {
+        return;
       }
+      player.pause();
+      player.currentTime = 0;
+      player.muted = false;
+      await startBeforePause();
     }
 
     async function startCycle({initial = false} = {}) {
@@ -1386,12 +1448,9 @@
           }
           return;
         }
+        const requestId = beginAudioOperation();
         if (player.paused) {
-          try {
-            await player.play();
-          } catch (error) {
-            stopSequence(message("errors.resume"));
-          }
+          await playAudio(requestId, () => stopSequence(message("errors.resume")));
         } else {
           player.pause();
         }
@@ -1404,6 +1463,7 @@
         return;
       }
 
+      beginAudioOperation();
       player.pause();
       resetAudioButton(activeButton);
       resetAudioProgress(activeButton);
@@ -1420,8 +1480,7 @@
         pauseRemaining: 0,
         pauseDeadline: 0,
         lastCompletedTrack: null,
-        replayReturnPhase: null,
-        beforePauseRequestId: 0
+        replayReturnPhase: null
       };
       setControlsDisabled(true);
       stopButton.disabled = false;
@@ -1466,12 +1525,15 @@
   }
 
   player.addEventListener("play", () => {
+    if (player.paused || player.ended) {
+      return;
+    }
     updateAudioProgress();
     if (playbackMode === "single" && activeButton) {
       markAudioButtonPlaying(activeButton);
       setRecitationExpanded(activeButton.closest(".recitation"), true);
     } else if (playbackMode === "sequence" && sequenceState && sequenceUi) {
-      if (["priming", "preparing-before"].includes(sequenceState.phase)) {
+      if (!["track", "bell", "replay"].includes(sequenceState.phase)) {
         return;
       }
       sequenceUi.setPlayState("playing");
@@ -1486,6 +1548,9 @@
   });
 
   player.addEventListener("pause", () => {
+    if (!player.paused) {
+      return;
+    }
     if (playbackMode === "single" && activeButton) {
       resetAudioButton(activeButton);
     } else if (
@@ -1493,7 +1558,7 @@
       sequenceState &&
       sequenceUi &&
       !player.ended &&
-      !["priming", "preparing-before"].includes(sequenceState.phase)
+      ["track", "bell", "replay"].includes(sequenceState.phase)
     ) {
       sequenceUi.setPlayState("paused");
       if (sequenceState.phase === "bell") {
@@ -1506,8 +1571,30 @@
     }
   });
 
+  player.addEventListener("error", () => {
+    if (!player.error) {
+      return;
+    }
+    if (playbackMode === "single" && activeButton) {
+      stopSingleAudio(message("errors.singlePlayback"));
+    } else if (playbackMode === "sequence" && sequenceState && sequenceUi) {
+      const {phase, queue, index, lastCompletedTrack} = sequenceState;
+      if (phase === "bell") {
+        sequenceUi.stopSequence(message("errors.bellCue"));
+      } else if (["track", "replay", "priming", "pause-before"].includes(phase)) {
+        const track = phase === "replay" ? lastCompletedTrack : queue[index];
+        sequenceUi.stopSequence(message("errors.sequenceTrack", {number: track.number}));
+      }
+      // Metadata loading handles its own errors and cancellation.
+    }
+  });
+
   player.addEventListener("ended", () => {
+    if (!player.ended) {
+      return;
+    }
     if (playbackMode === "single") {
+      beginAudioOperation();
       setRecitationExpanded(activeButton?.closest(".recitation"), false);
       if (activeButton?.closest(".audio-player")) {
         resetAudioButton(activeButton);
@@ -1518,6 +1605,10 @@
       activeButton = null;
       playbackMode = "idle";
     } else if (playbackMode === "sequence" && sequenceState && sequenceUi) {
+      if (!["track", "bell", "replay"].includes(sequenceState.phase)) {
+        return;
+      }
+      beginAudioOperation();
       if (sequenceState.phase === "bell") {
         sequenceState.index = 0;
         if (sequenceState.pauseMode === "before") {
