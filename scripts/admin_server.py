@@ -329,7 +329,6 @@ class ContentRepository:
             [
                 sys.executable,
                 str(self.root / "scripts/build.py"),
-                "--bundle-only",
             ],
             cwd=self.root,
             capture_output=True,

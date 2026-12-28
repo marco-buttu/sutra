@@ -20,7 +20,6 @@
   let currentLocaleData = sourceLocaleData;
   let currentUi = sourceUi;
   const player = new Audio();
-  const embeddedAudio = window.SUTRA_BY_HEART_EMBEDDED_AUDIO || {};
   const voiceId = catalog.defaultVoiceId;
   const voiceAudio = data.audioManifest.voices.find(
     (voice) => voice.voiceId === voiceId
@@ -110,10 +109,6 @@
       .replaceAll(">", "&gt;")
       .replaceAll('"', "&quot;")
       .replaceAll("'", "&#039;");
-  }
-
-  function resolveAudio(source) {
-    return embeddedAudio[source] || source;
   }
 
   function textDirection(locale) {
@@ -691,7 +686,7 @@
       sequenceState = null;
       playbackMode = "single";
       activeButton = button;
-      player.src = resolveAudio(source);
+      player.src = source;
       player.currentTime = 0;
 
       try {
@@ -1067,7 +1062,7 @@
       showCurrentTrack(track);
       setRepeatCurrentEnabled(false);
       resetAudioProgress(progress);
-      player.src = resolveAudio(track.audio);
+      player.src = track.audio;
       player.currentTime = 0;
       try {
         await player.play();
@@ -1086,7 +1081,7 @@
       hideCurrentTrack();
       setRepeatCurrentEnabled(Boolean(sequenceState.lastCompletedTrack));
       status.textContent = message("continuous.bellPlaying");
-      player.src = resolveAudio(restartCueAudio);
+      player.src = restartCueAudio;
       try {
         await player.play();
       } catch (error) {
@@ -1136,7 +1131,7 @@
 
         player.addEventListener("loadedmetadata", onLoadedMetadata);
         player.addEventListener("error", onError);
-        player.src = resolveAudio(track.audio);
+        player.src = track.audio;
         player.load();
         finish();
       });
@@ -1231,7 +1226,7 @@
       showCurrentTrack(track);
       setRepeatCurrentEnabled(false);
       resetAudioProgress(progress);
-      player.src = resolveAudio(track.audio);
+      player.src = track.audio;
       player.currentTime = 0;
       try {
         await player.play();
@@ -1274,7 +1269,7 @@
       activeState.phase = "priming";
       hideCurrentTrack();
       setRepeatCurrentEnabled(false);
-      player.src = resolveAudio(track.audio);
+      player.src = track.audio;
       player.muted = true;
       try {
         await player.play();

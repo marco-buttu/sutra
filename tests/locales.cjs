@@ -5,9 +5,9 @@ const {JSDOM} = require('jsdom');
 const root = path.resolve(__dirname, '..');
 const application = fs.readFileSync(path.join(root, 'js/sutra-by-heart.js'), 'utf8');
 const bundle = fs.readFileSync(path.join(root, 'data/content.bundle.js'), 'utf8');
-function page(query, embedded = false) {
-  const dom = new JSDOM(embedded ? fs.readFileSync(path.join(root, 'dist/sutra_by_heart_embedded.html'), 'utf8') : '<div id="app"></div>', {
-    url: `https://example.org/sutra/${query}`, runScripts: embedded ? 'dangerously' : 'outside-only',
+function page(query) {
+  const dom = new JSDOM('<div id="app"></div>', {
+    url: `https://example.org/sutra/${query}`, runScripts: 'outside-only',
     beforeParse(window) {
       window.scrollTo = () => {};
       window.Audio = class extends window.EventTarget {
@@ -18,11 +18,11 @@ function page(query, embedded = false) {
       };
     }
   });
-  if (!embedded) { dom.window.eval(bundle); dom.window.eval(application); }
+  dom.window.eval(bundle); dom.window.eval(application);
   return dom;
 }
-for (const embedded of [false, true]) {
-  const dom = page('full/?lang=en#chapter=1', embedded);
+{
+  const dom = page('full/?lang=en#chapter=1');
   try {
     const {document} = dom.window;
     assert.equal(document.documentElement.lang, 'en', 'Chapter 1 must use English');
@@ -74,8 +74,8 @@ for (const query of ['?lang=en', '?lang=fr', '?lang=unknown#chapter=1', '#chapte
     }
   } finally { dom.window.close(); }
 }
-for (const embedded of [false, true]) {
-  const dom = page('?lang=en#chapter=2', embedded);
+{
+  const dom = page('?lang=en#chapter=2');
   try {
     const {document} = dom.window;
     assert.equal(document.documentElement.lang, 'en');
@@ -87,8 +87,8 @@ for (const embedded of [false, true]) {
     assert.match(document.querySelector('.closing .recitation-title').textContent, /Chapter closing and closing recitation/);
   } finally { dom.window.close(); }
 }
-for (const embedded of [false, true]) {
-  const dom = page('full/?lang=fr#chapter=1', embedded);
+{
+  const dom = page('full/?lang=fr#chapter=1');
   try {
     const {document} = dom.window;
     assert.equal(document.documentElement.lang, 'fr', 'Chapter 1 must offer French word meanings');
@@ -124,7 +124,7 @@ for (const embedded of [false, true]) {
     dom.window.dispatchEvent(new dom.window.HashChangeEvent('hashchange'));
     assert.equal(document.documentElement.lang, 'fr');
   } finally { dom.window.close(); }
-  const publicPage = page('?lang=fr#chapter=2', embedded);
+  const publicPage = page('?lang=fr#chapter=2');
   try {
     assert.equal(publicPage.window.document.documentElement.lang, 'fr');
     assert.equal(publicPage.window.document.querySelectorAll('.sutra').length, 55);
@@ -133,8 +133,8 @@ for (const embedded of [false, true]) {
     assert.equal(publicPage.window.document.querySelector('.details-locale-notice'), null);
   } finally { publicPage.window.close(); }
 }
-for (const embedded of [false, true]) for (const details of [false, true]) {
-  const dom = page(`${details ? 'full/' : ''}?lang=es#chapter=1`, embedded);
+for (const details of [false, true]) {
+  const dom = page(`${details ? 'full/' : ''}?lang=es#chapter=1`);
   try {
     const {document} = dom.window;
     assert.equal(document.documentElement.lang, 'es', 'Chapter 1 must offer Spanish word meanings');
@@ -176,4 +176,4 @@ for (const embedded of [false, true]) for (const details of [false, true]) {
     assert.equal(document.documentElement.lang, 'es');
   } finally { dom.window.close(); }
 }
-console.log('Locale routing, language links and translated content passed in separate and embedded builds.');
+console.log('Locale routing, language links and translated content passed for the public and full pages.');
