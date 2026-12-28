@@ -45,6 +45,8 @@ The German, Chinese and Persian batch used a separate translator for each langua
 
 ## Updating and checking
 
+Playback and metadata loading have a 30-second deadline. If the browser cannot start playback or obtain a duration in time, the player restores its controls and displays a localized error. Stopping or switching playback cancels pending operations.
+
 Edit Italian first. `python3 scripts/build.py` warns when a source hash changes while keeping the site buildable. Review the affected translation before updating its chapter hash from `sha256sum content/locales/it/chapter_1.json` (or chapter 2). The hash detects any source-file change, including formatting. Shared Sanskrit changes also require checking every locale's pronunciation/hints.
 
 The build validates the source content and audio manifest, then regenerates `data/content.bundle.js`. GitHub Pages serves the static application from `index.html` and `full/index.html`; CSS, JavaScript and audio remain separate files.
@@ -55,6 +57,7 @@ Run:
 python3 scripts/build.py
 python3 -m unittest discover -s tests -p 'test_*.py'
 npm run test:ui
+npm run test:audio
 npm run test:admin
 npm run test:locales
 npm run test:additional-locales

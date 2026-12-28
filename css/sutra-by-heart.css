@@ -1162,6 +1162,13 @@ html[lang="fa"] .cover .language-switcher {
   outline-offset: 2px;
 }
 
+.audio-error {
+  grid-column: 1 / -1;
+  color: #962e2e;
+  font-family: var(--sans);
+  font-size: 13px;
+}
+
 .audio-time {
   color: var(--muted);
   font-family: var(--sans);
