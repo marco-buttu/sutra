@@ -27,9 +27,9 @@ The editor lists only available chapters. It allows word-gloss edits for partial
 
 ## Links and display
 
-Language navigation sits at the bottom of each cover: English and Italiano, followed by a menu containing Français, Español, 简体中文, Deutsch and فارسی. The menu shows the active secondary language, opens upward on home and downward beneath the compact chapter header, and closes on Escape or an outside click. All seven languages are available on the home as well as both chapters. The Important note is rendered only on the home with `approfondimenti=1`, translated into the selected language, with the same linked voice attribution.
+Language navigation sits at the bottom of each cover: English and Italiano, followed by a menu containing Français, Español, 简体中文, Deutsch and فارسی. The menu shows the active secondary language, opens upward on home and downward beneath the compact chapter header, and closes on Escape or an outside click. All seven languages are available on the home as well as both chapters. The Important note is rendered only on the `/full/` home, translated into the selected language, with the same linked voice attribution. The full view is accessible by its direct URL and is not linked from the public view.
 
-`?lang=de#chapter=1`, `?lang=zh-CN#chapter=2`, `?lang=fa#chapter=1` select a chapter and language. Language links retain the route and `approfondimenti=1` parameter. The requested language survives chapter navigation. Untranslated routes use Italian and show a bilingual notice. Unknown language codes use the default. Browser-language detection and stored preferences do not override the URL.
+`?lang=de#chapter=1`, `?lang=zh-CN#chapter=2`, `?lang=fa#chapter=1` select a chapter and language. Language links retain the public or full route. The requested language survives chapter navigation. Untranslated routes use Italian and show a bilingual notice. Unknown language codes use the default. Browser-language detection and stored preferences do not override the URL.
 
 Pronunciation guides appear below Sanskrit only in study-notes mode, using the selected locale's pronunciation field. Public chapter pages omit the guide. Continuous recitation omits pronunciation in both public and study-notes mode. Verification hints/solutions retain their pronunciation line only in study-notes mode. Guides are approximate learning aids, not IPA or an acoustic transcription of the singer. All seven languages have their own reading conventions, documented in the review reports. The pronunciation-help legend has been removed in every language at the author's request; no replacement element is shown. Italian uses contextual ci/gi/sc (kle-scia), English ch/j/sh, French tch/dj/ch and ou, Spanish ch/dj/sh, German tsch/dsch/sch and w/j. Chinese uses a pinyin-informed Latin aid with explicit exceptions; Persian uses Latin sh/ch/j with Persian instructions. Latin guides stay left to right. Sounds without exact local equivalents retain explained symbols rather than silently losing the distinction. Vowel length and aspiration are marked. Guide tokens and progressive hints follow canonical Sanskrit whitespace; compound hyphens remain inside a token. See the pronunciation review reports under docs/translation-reviews/2026-12-07/.
 
@@ -47,6 +47,8 @@ The German, Chinese and Persian batch used a separate translator for each langua
 
 Edit Italian first. `python3 scripts/build.py` warns when a source hash changes while keeping the site buildable. Review the affected translation before updating its chapter hash from `sha256sum content/locales/it/chapter_1.json` (or chapter 2). The hash detects any source-file change, including formatting. Shared Sanskrit changes also require checking every locale's pronunciation/hints.
 
+The build validates the source content and audio manifest, then regenerates `data/content.bundle.js`. GitHub Pages serves the static application from `index.html` and `full/index.html`; CSS, JavaScript and audio remain separate files.
+
 Run:
 
 ```sh
@@ -60,7 +62,6 @@ npm run test:rtl
 npm run test:language-menu
 npm run test:pronunciation
 npm run test:home-locales
-python3 tests/validate_build.py
 ```
 
-Tests cover normal and embedded builds, language/details links, chapter navigation, public pronunciation visibility, inherited Italian notes, RTL direction reset, editor saves and embedded recordings.
+Tests cover the public and full pages, language links, chapter navigation, public pronunciation visibility, inherited Italian notes, RTL direction reset, editor saves, and content bundle generation.

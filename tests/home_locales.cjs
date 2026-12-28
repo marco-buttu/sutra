@@ -6,10 +6,10 @@ const root = path.resolve(__dirname, '..');
 const application = fs.readFileSync(path.join(root,'js/sutra-by-heart.js'),'utf8');
 const bundle = fs.readFileSync(path.join(root,'data/content.bundle.js'),'utf8');
 const interpolate = (text, values) => text.replace(/\{(\w+)\}/g, (_,key) => values[key]);
-async function check(locale, details, embedded) {
-  const dom = new JSDOM(embedded ? fs.readFileSync(path.join(root,'dist/sutra_by_heart_embedded.html'),'utf8') : '<div id="app"></div>', {
+async function check(locale, details) {
+  const dom = new JSDOM('<div id="app"></div>', {
     url:`https://example.org/sutra/${details?'full/':''}?lang=${locale}`,
-    runScripts:embedded?'dangerously':'outside-only',
+    runScripts:'outside-only',
     beforeParse(w) {
       w.scrollTo=()=>{}; w.Math.random=()=>0;
       w.Audio=class extends w.EventTarget {
@@ -22,7 +22,7 @@ async function check(locale, details, embedded) {
   });
   try {
     const w=dom.window,d=w.document;
-    if(!embedded){w.eval(bundle);w.eval(application);}
+    w.eval(bundle);w.eval(application);
     const data=w.SUTRA_BY_HEART_DATA,ui=data.locales[locale].ui;
     assert.equal(d.documentElement.lang,locale);
     assert.equal(d.documentElement.dir,locale==='fa'?'rtl':'ltr');
@@ -99,6 +99,6 @@ async function check(locale, details, embedded) {
   } finally {dom.window.close();}
 }
 (async()=>{
-  for(const locale of ['it','en','fr','es','de','zh-CN','fa'])for(const details of [false,true])for(const embedded of [false,true])await check(locale,details,embedded);
-  console.log('28 translated home cases passed: public/hidden, normal/embedded, runtime controls, attribution, routes and inherited notes.');
+  for(const locale of ['it','en','fr','es','de','zh-CN','fa'])for(const details of [false,true])await check(locale,details);
+  console.log('14 translated home cases passed: public/full, runtime controls, attribution, routes and inherited notes.');
 })().catch(error=>{console.error(error);process.exitCode=1;});

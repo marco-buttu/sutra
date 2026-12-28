@@ -7,10 +7,10 @@ const bundle = fs.readFileSync(path.join(root, 'data/content.bundle.js'), 'utf8'
 const application = fs.readFileSync(path.join(root, 'js/sutra-by-heart.js'), 'utf8');
 const requested = process.argv.slice(2);
 const locales = requested.length ? requested : ['de', 'zh-CN', 'fa'];
-function page(locale, number, details, embedded) {
-  const dom = new JSDOM(embedded ? fs.readFileSync(path.join(root, 'dist/sutra_by_heart_embedded.html'), 'utf8') : '<div id="app"></div>', {
+function page(locale, number, details) {
+  const dom = new JSDOM('<div id="app"></div>', {
     url: `https://example.org/sutra/${details ? 'full/' : ''}?lang=${locale}${number ? `#chapter=${number}` : ''}`,
-    runScripts: embedded ? 'dangerously' : 'outside-only',
+    runScripts: 'outside-only',
     beforeParse(window) {
       window.scrollTo = () => {};
       window.Audio = class extends window.EventTarget {
@@ -21,12 +21,12 @@ function page(locale, number, details, embedded) {
       };
     }
   });
-  if (!embedded) { dom.window.eval(bundle); dom.window.eval(application); }
+  dom.window.eval(bundle); dom.window.eval(application);
   return dom;
 }
 let cases = 0;
-for (const locale of locales) for (const embedded of [false,true]) for (const details of [false,true]) for (const number of [1,2]) {
-  const dom=page(locale,number,details,embedded);
+for (const locale of locales) for (const details of [false,true]) for (const number of [1,2]) {
+  const dom=page(locale,number,details);
   try {
     const {document}=dom.window;
     assert.equal(document.documentElement.lang,locale,`${locale} chapter ${number} must use its translation`);
@@ -70,11 +70,11 @@ for (const locale of locales) for (const embedded of [false,true]) for (const de
   } finally {dom.window.close();}
 }
 for(const locale of locales) {
-  const dom=page(locale,null,false,false);
+  const dom=page(locale,null,false);
   try {
     assert.equal(dom.window.document.documentElement.lang,locale);
     assert.equal(dom.window.document.querySelector('.locale-notice'),null);
     assert.equal(dom.window.document.documentElement.dir,locale==='fa'?'rtl':'ltr');
   } finally {dom.window.close();}
 }
-console.log(`${cases} translated chapter cases passed for ${locales.join(', ')} (public/details; separate/embedded).`);
+console.log(`${cases} translated chapter cases passed for ${locales.join(', ')} (public/full).`);

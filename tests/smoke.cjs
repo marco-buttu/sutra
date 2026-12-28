@@ -238,9 +238,7 @@ async function verifyPage(filePath) {
 
     dom.window.__testAudio.ended = true;
     dom.window.__testAudio.dispatchEvent(new dom.window.Event("ended"));
-    const expectedBellSource =
-      dom.window.SUTRA_BY_HEART_EMBEDDED_AUDIO?.["audio/restarting.mp3"] ||
-      "audio/restarting.mp3";
+    const expectedBellSource = "audio/restarting.mp3";
     await waitFor(
       dom.window,
       () => dom.window.__testAudio.src === expectedBellSource,
@@ -808,14 +806,7 @@ async function verifyDetailsPage(filePath) {
 async function main() {
   await verifyPage(path.join(root, "index.html"));
   await verifyDetailsPage(path.join(root, "full/index.html"));
-  const embeddedPath = path.join(root, "dist/sutra_by_heart_embedded.html");
-  if (fs.existsSync(embeddedPath)) {
-    await verifyPage(embeddedPath);
-    await verifyDetailsPage(embeddedPath);
-    console.log("DOM smoke tests passed for separate and embedded builds.");
-  } else {
-    console.log("DOM smoke tests passed for the separate build.");
-  }
+  console.log("DOM smoke tests passed for the public and full pages.");
 }
 
 

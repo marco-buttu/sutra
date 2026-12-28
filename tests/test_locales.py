@@ -5,6 +5,7 @@ import importlib.util
 import json
 from pathlib import Path
 import shutil
+import sys
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -51,6 +52,23 @@ class LocaleTests(unittest.TestCase):
     def test_build_loads_only_published_chapters(self):
         with patch.object(build, 'ROOT', self.root): data = build.load_application_data()
         self.assertEqual([c['chapterId'] for c in data['locales']['en']['chapters']], ['chapter_1'])
+
+    def test_build_writes_content_bundle(self):
+        with (
+            patch.object(build, 'ROOT', self.root),
+            patch.object(build, 'validate') as validate,
+            patch.object(sys, 'argv', ['build.py']),
+            contextlib.redirect_stdout(io.StringIO()),
+        ):
+            build.main()
+            validate.assert_called_once_with()
+            expected = build.load_application_data()
+        output = self.root / 'data/content.bundle.js'
+        self.assertEqual(
+            output.read_text(encoding='utf-8'),
+            f"window.SUTRA_BY_HEART_DATA = {build.javascript_json(expected)};\n",
+        )
+        self.assertFalse((self.root / 'dist').exists())
 
     def test_partial_locale_is_valid(self):
         self.validate()

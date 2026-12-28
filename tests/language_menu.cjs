@@ -5,12 +5,12 @@ const {JSDOM}=require('jsdom');
 const root=path.resolve(__dirname,'..');
 const bundle=fs.readFileSync(path.join(root,'data/content.bundle.js'),'utf8');
 const app=fs.readFileSync(path.join(root,'js/sutra-by-heart.js'),'utf8');
-function page(query,embedded=false){
- const dom=new JSDOM(embedded?fs.readFileSync(path.join(root,'dist/sutra_by_heart_embedded.html'),'utf8'):'<div id="app"></div>',{url:`https://example.org/sutra/${query}`,runScripts:embedded?'dangerously':'outside-only',beforeParse(w){w.scrollTo=()=>{};w.Audio=class extends w.EventTarget{pause(){}load(){}removeAttribute(){}};}});
- if(!embedded){dom.window.eval(bundle);dom.window.eval(app);}return dom;
+function page(query){
+ const dom=new JSDOM('<div id="app"></div>',{url:`https://example.org/sutra/${query}`,runScripts:'outside-only',beforeParse(w){w.scrollTo=()=>{};w.Audio=class extends w.EventTarget{pause(){}load(){}removeAttribute(){}};}});
+ dom.window.eval(bundle);dom.window.eval(app);return dom;
 }
-for(const embedded of [false,true])for(const query of ['#chapter=1','?lang=it#chapter=2','full/?lang=fr#chapter=1','?lang=fa#chapter=2','']){
- const dom=page(query,embedded);try{
+for(const query of ['#chapter=1','?lang=it#chapter=2','full/?lang=fr#chapter=1','?lang=fa#chapter=2','']){
+ const dom=page(query);try{
   const d=dom.window.document,nav=d.querySelector('.language-switcher');
   assert.equal(d.querySelector('.cover-inner').lastElementChild,nav,'Language picker must be last in cover');
   assert.deepEqual([...nav.querySelectorAll(':scope > .language-primary')].map(e=>e.lang),['en','it']);
@@ -32,4 +32,4 @@ for(const embedded of [false,true])for(const query of ['#chapter=1','?lang=it#ch
   if(!query)assert.equal(active,'en','Home starts in English');
  }finally{dom.window.close();}
 }
-console.log('Cover language menu, ordering, default and dismissal passed in both builds.');
+console.log('Cover language menu, ordering, default and dismissal passed.');
