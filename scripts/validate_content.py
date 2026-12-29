@@ -14,15 +14,26 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def read_json(path: Path) -> Any:
-    return json.loads(path.read_text(encoding="utf-8"))
+    def unique_keys(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
+        result: dict[str, Any] = {}
+        for key, value in pairs:
+            if key in result:
+                raise ValueError(f"Duplicate JSON key: {key}")
+            result[key] = value
+        return result
+
+    try:
+        return json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=unique_keys)
+    except ValueError as error:
+        raise ValueError(f"{path}: {error}") from error
 
 
-def validate_schema(data_path: Path, schema_path: Path) -> None:
+def validate_schema(data_path: Path, schema_path: Path) -> Any:
     data = read_json(data_path)
     schema = read_json(schema_path)
     errors = sorted(
         Draft202012Validator(schema).iter_errors(data),
-        key=lambda error: list(error.absolute_path),
+        key=lambda error: tuple(map(str, error.absolute_path)),
     )
     if errors:
         messages = [
@@ -30,15 +41,21 @@ def validate_schema(data_path: Path, schema_path: Path) -> None:
             for error in errors
         ]
         raise ValueError("\n".join(messages))
+    return data
 
 
 def referenced_audio_paths(manifest: dict[str, Any]) -> set[str]:
     paths = {manifest["restartCue"]}
     for voice in manifest["voices"]:
+        voice_id = voice["voiceId"]
         for chapter in voice["chapters"]:
-            paths.add(chapter["opening"])
-            paths.add(chapter["closing"])
-            paths.update(chapter["sutras"].values())
+            tracks = [chapter["opening"], chapter["closing"], *chapter["sutras"].values()]
+            for path in tracks:
+                if path in paths:
+                    raise ValueError(f"Duplicate audio path: {path}")
+                if not path.endswith(f"_{voice_id}.mp3"):
+                    raise ValueError(f"Audio file does not identify its voice {voice_id}: {path}")
+                paths.add(path)
     return paths
 
 
@@ -58,37 +75,37 @@ def ensure_ascii_apostrophes() -> None:
 def main() -> None:
     schemas = ROOT / "schemas"
     content = ROOT / "content"
-    catalog = read_json(content / "catalog.json")
-    chapters = read_json(content / "chapters.json")
-    sutras = read_json(content / "sutras.json")
-    voices = read_json(content / "voices.json")
-    audio_manifest = read_json(content / "audio_manifest.json")
-
-    if not {catalog["sourceLocale"], catalog["defaultLocale"]}.issubset(catalog["supportedLocales"]):
-        raise ValueError("Source and default locales must be supported.")
-
-    validate_schema(content / "catalog.json", schemas / "catalog.schema.json")
-    validate_schema(content / "chapters.json", schemas / "chapters.schema.json")
-    validate_schema(content / "sutras.json", schemas / "sutras.schema.json")
-    validate_schema(content / "voices.json", schemas / "voices.schema.json")
-    validate_schema(
+    catalog = validate_schema(content / "catalog.json", schemas / "catalog.schema.json")
+    chapters = validate_schema(content / "chapters.json", schemas / "chapters.schema.json")
+    sutras = validate_schema(content / "sutras.json", schemas / "sutras.schema.json")
+    voices = validate_schema(content / "voices.json", schemas / "voices.schema.json")
+    audio_manifest = validate_schema(
         content / "audio_manifest.json",
         schemas / "audio-manifest.schema.json",
     )
+
+    if not {catalog["sourceLocale"], catalog["defaultLocale"]}.issubset(catalog["supportedLocales"]):
+        raise ValueError("Source and default locales must be supported.")
 
     chapter_by_id = {chapter["id"]: chapter for chapter in chapters}
     sutra_by_id = {sutra["id"]: sutra for sutra in sutras}
     voice_ids = {voice["id"] for voice in voices}
     if len(chapter_by_id) != len(chapters):
         raise ValueError("Duplicate chapter identifier.")
+    if len({chapter["number"] for chapter in chapters}) != len(chapters):
+        raise ValueError("Duplicate chapter number.")
     if len(sutra_by_id) != len(sutras):
         raise ValueError("Duplicate sutra identifier.")
+    if len(voice_ids) != len(voices):
+        raise ValueError("Duplicate voice identifier.")
     if catalog["defaultVoiceId"] not in voice_ids:
         raise ValueError("The default voice does not exist.")
 
     expected_sutra_ids = set(sutra_by_id)
     listed_sutra_ids: set[str] = set()
     for chapter in chapters:
+        if chapter["id"] != f"chapter_{chapter['number']}":
+            raise ValueError(f"Incorrect chapter number for {chapter['id']}")
         for expected_order, identifier in enumerate(chapter["sutraIds"], start=1):
             sutra = sutra_by_id.get(identifier)
             if not sutra:
@@ -97,27 +114,34 @@ def main() -> None:
                 raise ValueError(f"Incorrect chapter for {identifier}")
             if sutra["order"] != expected_order:
                 raise ValueError(f"Incorrect order for {identifier}")
+            if sutra["number"] != f"{chapter['number']}.{expected_order}":
+                raise ValueError(f"Incorrect sutra number for {identifier}")
+            _, identifier_chapter, identifier_order = identifier.split("_")
+            if int(identifier_chapter) != chapter["number"] or int(identifier_order) != expected_order:
+                raise ValueError(f"Incorrect sutra identifier: {identifier}")
             if sutra["initialWord"] != sutra["sanskrit"].split()[0]:
                 raise ValueError(f"Incorrect initial word for {identifier}")
             listed_sutra_ids.add(identifier)
     if listed_sutra_ids != expected_sutra_ids:
         raise ValueError("The chapter catalog does not cover every sutra exactly once.")
 
+    source_ui = validate_schema(
+        content / "locales" / catalog["sourceLocale"] / "ui.json",
+        schemas / "ui.schema.json",
+    )
     for locale in catalog["supportedLocales"]:
         locale_root = content / "locales" / locale
-        validate_schema(locale_root / "ui.json", schemas / "ui.schema.json")
-        ui = read_json(locale_root / "ui.json")
+        ui = source_ui if locale == catalog["sourceLocale"] else validate_schema(
+            locale_root / "ui.json", schemas / "ui.schema.json"
+        )
         if ui["metadata"].get("language") != locale:
             raise ValueError(f"Incorrect UI locale in {locale_root / 'ui.json'}")
         if ui["metadata"].get("direction", "ltr") not in {"ltr", "rtl"}:
             raise ValueError(f"Invalid text direction for {locale}")
-        if locale == catalog["sourceLocale"]:
-            required_sections = read_json(schemas / "ui.schema.json")["properties"]
-            if set(required_sections) - set(ui):
-                raise ValueError("The source UI must contain every section.")
-        source_ui = read_json(content / "locales" / catalog["sourceLocale"] / "ui.json")
         for section, messages in source_ui.items():
             for key, source_message in messages.items():
+                if section == "metadata" and key == "direction":
+                    continue
                 translated_message = ui.get(section, {}).get(key)
                 if not translated_message:
                     raise ValueError(f"Missing UI message {section}.{key} for {locale}")
@@ -127,7 +151,14 @@ def main() -> None:
                     raise ValueError(f"Mismatched UI placeholders {section}.{key} for {locale}")
 
         revisions_path = locale_root / "source-revisions.json"
-        revisions = read_json(revisions_path) if revisions_path.exists() else None
+        revisions = None
+        if revisions_path.exists():
+            revisions = validate_schema(revisions_path, schemas / "source-revisions.schema.json")
+            if revisions["sourceLocale"] != catalog["sourceLocale"]:
+                raise ValueError(f"{revisions_path}: incorrect sourceLocale")
+            unknown_chapters = set(revisions["chapters"]) - set(chapter_by_id)
+            if unknown_chapters:
+                raise ValueError(f"{revisions_path}: unknown chapters {sorted(unknown_chapters)}")
         translated_chapters = 0
         for chapter in chapters:
             path = locale_root / f"{chapter['id']}.json"
@@ -136,13 +167,14 @@ def main() -> None:
                     raise ValueError(f"Missing source chapter: {path}")
                 continue
             translated_chapters += 1
-            if revisions:
+            if revisions is not None:
                 source_path = content / "locales" / catalog["sourceLocale"] / path.name
+                if not source_path.exists():
+                    raise ValueError(f"Missing source chapter: {source_path}")
                 source_hash = hashlib.sha256(source_path.read_bytes()).hexdigest()
-                if revisions.get("chapters", {}).get(chapter["id"]) != source_hash:
+                if revisions["chapters"].get(chapter["id"]) != source_hash:
                     print(f"WARNING: {locale}/{chapter['id']} needs review against the updated source.")
-            validate_schema(path, schemas / "locale-chapter.schema.json")
-            localized = read_json(path)
+            localized = validate_schema(path, schemas / "locale-chapter.schema.json")
             inherited_details = "detailsLocale" in localized
             if inherited_details and (
                 locale == catalog["sourceLocale"]
@@ -156,16 +188,16 @@ def main() -> None:
             localized_ids = [item["sutraId"] for item in localized["sutras"]]
             if localized_ids != chapter["sutraIds"]:
                 raise ValueError(f"Incomplete or misordered translation in {path}")
-            if not inherited_details and not localized["description"]:
-                raise ValueError(f"Missing chapter description in {path}")
+            if not inherited_details and not (localized["description"] or "").strip():
+                raise ValueError(f"{path}: missing chapter description")
             if inherited_details and localized["description"] is not None:
                 raise ValueError(f"Inherited description must be null in {path}")
             for item in localized["sutras"]:
                 if inherited_details:
                     if item["meaning"] is not None or item["explanation"] is not None:
                         raise ValueError(f"Inherited sutra details must be null in {path}")
-                elif not item["meaning"]:
-                    raise ValueError(f"Missing meaning for {item['sutraId']} in {path}")
+                elif not (item["meaning"] or "").strip():
+                    raise ValueError(f"{path}: missing meaning for {item['sutraId']}")
                 core_sutra = sutra_by_id[item["sutraId"]]
                 if item["initialPronunciation"] != item["pronunciation"].split()[0]:
                     raise ValueError(
@@ -180,16 +212,24 @@ def main() -> None:
                         f"Progressive pronunciation hints do not match the Sanskrit "
                         f"words for {item['sutraId']} in {path}"
                     )
-                if not inherited_details and catalog["features"]["explanations"] and not item["explanation"]:
-                    raise ValueError(f"Missing explanation for {item['sutraId']} in {path}")
+                if (
+                    not inherited_details
+                    and catalog["features"]["explanations"]
+                    and not (item["explanation"] or "").strip()
+                ):
+                    raise ValueError(f"{path}: missing explanation for {item['sutraId']}")
         if not translated_chapters:
             raise ValueError(f"No translated chapters for {locale}")
 
     manifest_voice_ids = {voice["voiceId"] for voice in audio_manifest["voices"]}
+    if len(manifest_voice_ids) != len(audio_manifest["voices"]):
+        raise ValueError("Duplicate audio manifest voice identifier.")
     if manifest_voice_ids != voice_ids:
         raise ValueError("The audio manifest and voice catalog do not match.")
     for voice in audio_manifest["voices"]:
         manifest_chapters = {chapter["chapterId"]: chapter for chapter in voice["chapters"]}
+        if len(manifest_chapters) != len(voice["chapters"]):
+            raise ValueError(f"Duplicate audio manifest chapter for voice {voice['voiceId']}")
         if set(manifest_chapters) != set(chapter_by_id):
             raise ValueError(f"Incomplete chapter audio for voice {voice['voiceId']}")
         for chapter_id, chapter_audio in manifest_chapters.items():
@@ -201,7 +241,7 @@ def main() -> None:
 
     referenced = referenced_audio_paths(audio_manifest)
     available = {
-        f"audio/{path.name}" for path in (ROOT / "audio").glob("*.mp3")
+        f"audio/{path.name}" for path in (ROOT / "audio").glob("*.mp3") if path.is_file()
     }
     missing = referenced - available
     orphaned = available - referenced
@@ -209,11 +249,6 @@ def main() -> None:
         raise ValueError(f"Missing audio files: {sorted(missing)}")
     if orphaned:
         raise ValueError(f"Unreferenced audio files: {sorted(orphaned)}")
-
-    for path in available:
-        name = Path(path).name
-        if name != "restarting.mp3" and not name.endswith("_vijay.mp3"):
-            raise ValueError(f"Audio file does not identify its voice: {path}")
 
     ensure_ascii_apostrophes()
     print(f"Chapters validated: {len(chapters)}")
