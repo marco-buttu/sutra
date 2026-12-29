@@ -8,47 +8,84 @@
   <link rel="stylesheet" href="/admin/admin.css">
 </head>
 <body>
-  <header class="editor-header">
-    <div>
-      <p class="editor-kicker">Sutra by Heart</p>
-      <h1>Content Editor</h1>
-      <p class="editor-introduction">Edit the source content and save it directly to the project JSON files.</p>
+  <header class="app-header">
+    <div class="top-bar">
+      <div class="brand">
+        <div>
+          <p class="brand-name">Sutra by Heart</p>
+          <h1>Content editor</h1>
+        </div>
+      </div>
+      <nav class="preview-links" aria-label="Preview application">
+        <a id="preview-public" href="/" target="_blank" rel="noopener">Public view <span aria-hidden="true">↗</span></a>
+        <a id="preview-full" href="/full/" target="_blank" rel="noopener">Full view <span aria-hidden="true">↗</span></a>
+      </nav>
     </div>
-    <a class="preview-link" href="/" target="_blank" rel="noopener">Open application</a>
+    <div class="work-bar">
+      <div class="work-status">
+        <span class="change-state" id="change-state">Saved</span>
+        <div class="editor-status" id="editor-status" role="status" aria-live="polite">Loading content...</div>
+      </div>
+      <div class="work-actions">
+        <button class="secondary-button quiet-button" type="button" id="reload-content" title="Reload content from disk">Reload</button>
+        <button class="secondary-button quiet-button" type="button" id="undo-save" title="Restore the last save in this editor session" disabled>Undo last save</button>
+        <button class="secondary-button" type="button" id="reset-sutra" disabled>Discard</button>
+        <button class="secondary-button" type="button" id="reset-chapter" hidden disabled>Discard</button>
+        <button class="primary-button" type="submit" form="sutra-form" id="save-sutra" disabled>Save sutra</button>
+        <button class="primary-button" type="submit" form="chapter-form" id="save-chapter" hidden disabled>Save chapter</button>
+      </div>
+    </div>
   </header>
 
-  <div class="editor-layout">
+  <div class="editor-layout" id="editor-layout">
     <aside class="editor-navigation" aria-label="Content selection">
-      <label class="editor-field compact-field">
-        <span>Language</span>
-        <select id="locale-select"></select>
-      </label>
-
-      <label class="editor-field compact-field">
-        <span>Chapter</span>
-        <select id="chapter-select"></select>
-      </label>
-
-      <label class="editor-field compact-field">
-        <span>Sutra</span>
-        <select id="sutra-select"></select>
-      </label>
-
-      <div class="sutra-navigation">
-        <button class="secondary-button" id="previous-sutra" type="button">Previous</button>
-        <button class="secondary-button" id="next-sutra" type="button">Next</button>
+      <div class="navigation-section">
+        <h2>Content</h2>
+        <label class="editor-field compact-field">
+          <span>Language</span>
+          <select id="locale-select" disabled></select>
+        </label>
+        <label class="editor-field compact-field">
+          <span>Chapter</span>
+          <select id="chapter-select" disabled></select>
+        </label>
+        <div class="review-row">
+          <span id="review-status" class="review-status"></span>
+          <button class="text-button" id="mark-reviewed" type="button" hidden>Mark reviewed</button>
+        </div>
       </div>
-
-      <p class="navigation-note">Sanskrit is shared by every language. The other fields belong to the selected language.</p>
+      <div class="navigation-section sutra-navigation">
+        <div class="nav-heading"><h2>Sutras</h2><span id="sutra-count"></span></div>
+        <label class="search-field">
+          <span class="visually-hidden">Find a sutra</span>
+          <input id="sutra-search" type="search" placeholder="Number or Sanskrit" autocomplete="off" disabled>
+        </label>
+        <select id="sutra-select" aria-label="Choose sutra" size="13" disabled></select>
+        <p id="no-results" class="empty-note" hidden>No matching sutras.</p>
+        <div class="navigation-buttons">
+          <button class="secondary-button" id="previous-sutra" type="button" disabled>← Previous</button>
+          <button class="secondary-button" id="next-sutra" type="button" disabled>Next →</button>
+        </div>
+      </div>
     </aside>
 
-    <main class="editor-main">
-      <div class="editor-status" id="editor-status" role="status" aria-live="polite">Loading content...</div>
+    <main class="editor-main" id="editor-main" hidden>
+      <div class="editor-context">
+        <p id="chapter-context" class="chapter-context"></p>
+        <div class="editor-tabs" aria-label="Editor section">
+          <button id="sutra-tab" type="button" aria-pressed="true" aria-controls="sutra-form">Sutra</button>
+          <button id="chapter-tab" type="button" aria-pressed="false" aria-controls="chapter-form">Chapter details</button>
+        </div>
+      </div>
 
-      <details class="chapter-editor" id="chapter-editor">
-        <summary>Chapter information</summary>
-        <form id="chapter-form">
-          <div class="two-column-fields">
+      <form class="editor-panel" id="chapter-form" hidden>
+        <fieldset id="chapter-fields">
+          <legend class="visually-hidden">Chapter details</legend>
+          <div class="panel-heading">
+            <h2>Chapter details</h2>
+            <p id="chapter-inherited" class="inline-note" hidden>The description is inherited from the source language.</p>
+          </div>
+          <div class="fields-card">
             <label class="editor-field">
               <span>Title</span>
               <input id="chapter-title" name="title" type="text" required>
@@ -57,82 +94,97 @@
               <span>Subtitle</span>
               <input id="chapter-subtitle" name="subtitle" type="text" required>
             </label>
+            <label class="editor-field" id="chapter-description-field">
+              <span>Description</span>
+              <textarea id="chapter-description" name="description" rows="10" required></textarea>
+            </label>
           </div>
-          <label class="editor-field">
-            <span>Description</span>
-            <textarea id="chapter-description" name="description" rows="4" required></textarea>
-          </label>
-          <div class="form-actions compact-actions">
-            <button class="secondary-button" id="reset-chapter" type="button">Reset</button>
-            <button class="primary-button" id="save-chapter" type="submit">Save chapter</button>
-          </div>
-        </form>
-      </details>
+        </fieldset>
+      </form>
 
-      <form class="sutra-editor" id="sutra-form">
-        <div class="sutra-heading">
-          <div>
-            <p class="sutra-identifier" id="sutra-identifier"></p>
+      <form class="editor-panel sutra-editor" id="sutra-form">
+        <fieldset id="sutra-fields">
+          <legend class="visually-hidden">Sutra content</legend>
+          <div class="panel-heading">
             <h2 id="sutra-number">Sutra</h2>
+            <p id="sutra-position" class="position-label"></p>
           </div>
-          <span class="change-state" id="change-state">Saved</span>
-        </div>
 
-        <label class="editor-field">
-          <span>Sanskrit</span>
-          <textarea id="sanskrit" name="sanskrit" rows="3" required></textarea>
-          <small>Changing this field changes the Sanskrit text in every language.</small>
-        </label>
+          <section class="fields-card script-card" aria-label="Text and pronunciation">
+            <label class="editor-field">
+              <span>Sanskrit <small id="sanskrit-note">Shared by all languages</small></span>
+              <textarea id="sanskrit" name="sanskrit" dir="ltr" rows="2" required></textarea>
+            </label>
+            <label class="editor-field">
+              <span>Pronunciation</span>
+              <textarea id="pronunciation" name="pronunciation" dir="ltr" rows="2" required aria-describedby="pronunciation-feedback"></textarea>
+              <small id="pronunciation-feedback"></small>
+            </label>
+          </section>
 
-        <label class="editor-field">
-          <span>Pronunciation</span>
-          <textarea id="pronunciation" name="pronunciation" rows="3" required></textarea>
-        </label>
-
-        <label class="editor-field">
-          <span>Progressive pronunciation hints</span>
-          <textarea id="hint-pronunciations" name="hintPronunciations" rows="4" required></textarea>
-          <small>Enter one line for each space-separated Sanskrit word.</small>
-        </label>
-
-        <section class="word-editor" aria-labelledby="word-editor-title">
-          <div class="section-heading">
-            <div>
+          <section class="fields-card word-editor" aria-labelledby="word-editor-title">
+            <div class="section-heading">
               <h3 id="word-editor-title">Words and meanings</h3>
-              <p>Add, remove or reorder the word entries.</p>
+              <button class="secondary-button add-button" id="add-word" type="button">+ Add word</button>
             </div>
-            <button class="secondary-button" id="add-word" type="button">Add word</button>
-          </div>
-          <div class="word-list" id="word-list"></div>
-        </section>
+            <div class="word-list" id="word-list"></div>
+          </section>
 
-        <label class="editor-field">
-          <span>Essential meaning</span>
-          <textarea id="meaning" name="meaning" rows="4" required></textarea>
-        </label>
-
-        <label class="editor-field">
-          <span>Explanation</span>
-          <textarea id="explanation" name="explanation" rows="8" required></textarea>
-        </label>
-
-        <div class="form-actions">
-          <button class="secondary-button" id="reset-sutra" type="button">Reset changes</button>
-          <button class="primary-button" id="save-sutra" type="submit">Save sutra</button>
-        </div>
+          <section class="fields-card" id="sutra-details">
+            <label class="editor-field">
+              <span>Essential meaning</span>
+              <textarea id="meaning" name="meaning" rows="4" required></textarea>
+            </label>
+            <label class="editor-field">
+              <span>Explanation</span>
+              <textarea id="explanation" name="explanation" rows="9" required></textarea>
+            </label>
+          </section>
+          <p class="inline-note inherited-note" id="sutra-inherited" hidden>Meaning and explanation are inherited. The source reference shows the current text.</p>
+        </fieldset>
       </form>
     </main>
+
+    <aside id="source-reference" class="source-reference" aria-label="Source reference" hidden>
+      <div class="reference-heading">
+        <h2 id="source-reference-title">Source reference</h2>
+        <button id="edit-source" class="text-button" type="button">Edit source ↗</button>
+      </div>
+      <div id="reference-sutra">
+        <section>
+          <h3>Pronunciation</h3>
+          <p id="source-pronunciation" dir="ltr" class="reference-pronunciation"></p>
+        </section>
+        <section>
+          <h3>Words and meanings</h3>
+          <dl id="source-words" class="source-words"></dl>
+        </section>
+        <section>
+          <h3>Essential meaning</h3>
+          <p id="source-meaning"></p>
+        </section>
+        <section>
+          <h3>Explanation</h3>
+          <p id="source-explanation"></p>
+        </section>
+      </div>
+      <div id="reference-chapter" hidden>
+        <section><h3>Title</h3><p id="source-title"></p></section>
+        <section><h3>Subtitle</h3><p id="source-subtitle"></p></section>
+        <section><h3>Description</h3><p id="source-description"></p></section>
+      </div>
+    </aside>
   </div>
 
   <template id="word-row-template">
     <div class="word-row">
       <label class="editor-field word-term-field">
         <span>Word</span>
-        <input class="word-term" type="text" required>
+        <input class="word-term" dir="ltr" type="text" required>
       </label>
       <label class="editor-field word-meaning-field">
         <span>Meaning</span>
-        <input class="word-meaning" type="text" required>
+        <textarea class="word-meaning" rows="1" required></textarea>
       </label>
       <div class="word-actions" aria-label="Word actions">
         <button class="icon-button move-up" type="button" aria-label="Move word up" title="Move up">↑</button>
