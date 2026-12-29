@@ -4,24 +4,68 @@
   "title": "Sutra by Heart interface translation",
   "type": "object",
   "additionalProperties": false,
-  "required": ["metadata"],
+  "required": ["metadata", "cover", "home", "navigation", "chapter", "sutra", "continuous", "verification", "audio", "errors"],
   "properties": {
-    "metadata": {"$ref": "#/$defs/stringMap"},
-    "cover": {"$ref": "#/$defs/stringMap"},
-    "home": {"$ref": "#/$defs/stringMap"},
-    "navigation": {"$ref": "#/$defs/stringMap"},
-    "chapter": {"$ref": "#/$defs/stringMap"},
-    "sutra": {"$ref": "#/$defs/stringMap"},
-    "continuous": {"$ref": "#/$defs/stringMap"},
-    "verification": {"$ref": "#/$defs/stringMap"},
-    "audio": {"$ref": "#/$defs/stringMap"},
-    "errors": {"$ref": "#/$defs/stringMap"}
+    "metadata": {
+      "$ref": "#/$defs/stringMap",
+      "required": ["language", "pageTitle", "languageName"]
+    },
+    "cover": {
+      "$ref": "#/$defs/stringMap",
+      "required": ["kicker", "voiceLabel", "importantNoteTitle", "importantNote", "homeCount",
+        "chapterCount"]
+    },
+    "home": {
+      "$ref": "#/$defs/stringMap",
+      "required": ["studyTitle", "chapterLabel", "sutraCount", "continuousTitle",
+        "continuousDescription"]
+    },
+    "navigation": {
+      "$ref": "#/$defs/stringMap",
+      "required": ["home", "goToChapter", "showDetails", "hideDetails", "chapterPosition",
+        "languageLabel", "languageAvailability", "untranslatedNotice", "moreLanguages",
+        "contributePrompt", "contactLabel"]
+    },
+    "chapter": {
+      "$ref": "#/$defs/stringMap",
+      "required": ["aboutTitle", "openingRecitation", "openingWithChapter", "closingRecitation",
+        "closingWithColophon", "documentDetail", "untranslatedDetails"]
+    },
+    "sutra": {
+      "$ref": "#/$defs/stringMap",
+      "required": ["wordsLabel", "meaningLabel", "explanationLabel", "playLabel"]
+    },
+    "continuous": {
+      "$ref": "#/$defs/stringMap",
+      "required": ["chapterLabel", "selectionLabel", "allOption", "rangeOption", "fromLabel", "toLabel",
+        "repeatLabel", "bellLabel", "repetitionPauseLabel", "pauseNoneOption", "pauseBeforeOption",
+        "pauseAfterOption", "start", "pause", "resume", "stop", "repeatCurrent", "ready", "bellPlaying",
+        "bellPaused", "pauseBefore", "pauseAfter", "pauseBeforePaused", "pauseAfterPaused", "completed",
+        "trackStatus", "playingState", "pausedState", "replayingState", "replayPausedState",
+        "replayStatus", "noSutras"]
+    },
+    "verification": {
+      "$ref": "#/$defs/stringMap",
+      "required": ["title", "selectionLabel", "allOption", "chapterOption", "rangeOption",
+        "chapterLabel", "fromLabel", "toLabel", "start", "next", "hint", "showSolution", "ready",
+        "prompt", "hintLabel", "solutionLabel", "meaningLabel", "playLabel", "noSutras",
+        "untranslatedMeaning"]
+    },
+    "audio": {
+      "$ref": "#/$defs/stringMap",
+      "required": ["seekLabel", "seekSequenceLabel", "seekRecitationLabel", "play", "pause",
+        "openingLabel", "closingLabel"]
+    },
+    "errors": {
+      "$ref": "#/$defs/stringMap",
+      "required": ["singlePlayback", "sequenceTrack", "bellCue", "resume", "missingContent"]
+    }
   },
   "$defs": {
     "stringMap": {
       "type": "object",
       "minProperties": 1,
-      "additionalProperties": {"type": "string"}
+      "additionalProperties": {"type": "string", "pattern": "\\S"}
     }
   }
 }

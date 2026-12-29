@@ -17,7 +17,7 @@ All seven locales cover the full home interface, playback controls, self-test, s
 ## Content and availability
 
 - `content/catalog.json` lists supported locale codes and the source/default locale.
-- `content/locales/<locale>/ui.json` contains interface messages. Every source message is required in every locale, including the home; placeholder names and counts must match the source. `metadata.direction` is `rtl` for Persian and otherwise defaults to `ltr`.
+- `content/locales/<locale>/ui.json` contains interface messages. Every interface message required by `schemas/ui.schema.json` must exist even in the source locale, and all additional source messages must be translated too. Messages must contain nonblank text; placeholder names and counts must match the source. `metadata.direction` is `rtl` for Persian and otherwise defaults to `ltr`.
 - `chapter_<number>.json` contains a complete, ordered set of sutra identifiers and word glosses for that chapter. A missing chapter file means that translation is unavailable; incomplete published chapters fail validation.
 - `source-revisions.json` records SHA-256 hashes of the Italian chapter files used for the translation.
 
@@ -47,9 +47,9 @@ The German, Chinese and Persian batch used a separate translator for each langua
 
 Playback and metadata loading have a 30-second deadline. If the browser cannot start playback or obtain a duration in time, the player restores its controls and displays a localized error. Stopping or switching playback cancels pending operations.
 
-Edit Italian first. `python3 scripts/build.py` warns when a source hash changes while keeping the site buildable. Review the affected translation before updating its chapter hash from `sha256sum content/locales/it/chapter_1.json` (or chapter 2). The hash detects any source-file change, including formatting. Shared Sanskrit changes also require checking every locale's pronunciation/hints.
+Edit Italian first. `python3 scripts/build.py` warns when a source hash changes while keeping the site buildable. Review the affected translation before updating its chapter hash from `sha256sum content/locales/it/chapter_1.json` (or chapter 2). The hash detects any source-file change, including formatting. If a revision file exists, its source locale, chapter identifiers and SHA-256 hashes must be valid; absent or stale hashes for published chapters in that file produce warnings, not build failures. Shared Sanskrit changes also require checking every locale's pronunciation/hints.
 
-The build validates the source content and audio manifest, then regenerates `data/content.bundle.js`. GitHub Pages serves the static application from `index.html` and `full/index.html`; CSS, JavaScript and audio remain separate files.
+The build rejects duplicate JSON keys, duplicate chapter/voice identifiers, inconsistent chapter and sutra numbering, blank required text, and incomplete or ambiguous audio mappings. Each opening, closing or sutra recording must have its own MP3 file ending in `_<voiceId>.mp3`; the shared restart cue is separate. The build checks file presence and names, not whether the recordings can be decoded. It then regenerates `data/content.bundle.js`. GitHub Pages serves the static application from `index.html` and `full/index.html`; CSS, JavaScript and audio remain separate files.
 
 Run:
 

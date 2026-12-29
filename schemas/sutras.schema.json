@@ -13,8 +13,8 @@
       "chapterId": {"type": "string", "pattern": "^chapter_[1-9][0-9]*$"},
       "order": {"type": "integer", "minimum": 1},
       "number": {"type": "string", "pattern": "^[1-9][0-9]*\\.[1-9][0-9]*$"},
-      "sanskrit": {"type": "string", "minLength": 1},
-      "initialWord": {"type": "string", "minLength": 1},
+      "sanskrit": {"type": "string", "minLength": 1, "pattern": "\\S"},
+      "initialWord": {"type": "string", "minLength": 1, "pattern": "\\S"},
       "media": {
         "type": "object",
         "additionalProperties": false,

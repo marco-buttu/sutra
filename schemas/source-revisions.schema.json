@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://scientia.yoga/schemas/source-revisions.schema.json",
+  "title": "Sutra by Heart translation source revisions",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["sourceLocale", "chapters"],
+  "properties": {
+    "sourceLocale": {"type": "string", "pattern": "^[a-z]{2}(-[A-Z]{2})?$"},
+    "chapters": {
+      "type": "object",
+      "propertyNames": {"pattern": "^chapter_[1-9][0-9]*$"},
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$",
+        "minLength": 64,
+        "maxLength": 64
+      }
+    }
+  }
+}

@@ -84,7 +84,9 @@ class LocaleTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Incomplete or misordered'): self.validate()
 
     def test_wrong_ui_language_is_rejected(self):
-        self.write('content/locales/en/ui.json', {'metadata': {'language': 'fr'}})
+        path = self.root / 'content/locales/en/ui.json'
+        data = json.loads(path.read_text()); data['metadata']['language'] = 'fr'
+        self.write(str(path.relative_to(self.root)), data)
         with self.assertRaisesRegex(ValueError, 'Incorrect UI locale'): self.validate()
 
     def test_invalid_text_direction_is_rejected(self):
@@ -97,13 +99,13 @@ class LocaleTests(unittest.TestCase):
         path = self.root / 'content/locales/en/ui.json'
         data = json.loads(path.read_text()); del data['audio']['pause']
         self.write(str(path.relative_to(self.root)), data)
-        with self.assertRaisesRegex(ValueError, 'Missing UI message'): self.validate()
+        with self.assertRaisesRegex(ValueError, "ui\\.json.*pause.*required"): self.validate()
 
     def test_missing_home_ui_message_is_rejected(self):
         path = self.root / 'content/locales/en/ui.json'
         data = json.loads(path.read_text()); del data['continuous']['resume']
         self.write(str(path.relative_to(self.root)), data)
-        with self.assertRaisesRegex(ValueError, 'Missing UI message continuous.resume'): self.validate()
+        with self.assertRaisesRegex(ValueError, "ui\\.json.*resume.*required"): self.validate()
 
     def test_wrong_ui_placeholder_is_rejected(self):
         path = self.root / 'content/locales/en/ui.json'
