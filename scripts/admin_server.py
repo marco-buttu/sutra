@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import shutil
@@ -26,17 +27,27 @@ class EditorError(Exception):
     pass
 
 
+class EditorConflict(EditorError):
+    pass
+
+
 def read_json(path: Path) -> Any:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def write_json_atomic(path: Path, value: Any) -> None:
+def write_bytes_atomic(path: Path, value: bytes) -> None:
     temporary = path.with_name(f".{path.name}.editor-tmp")
-    temporary.write_text(
-        json.dumps(value, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
+    try:
+        temporary.write_bytes(value)
+        os.replace(temporary, path)
+    finally:
+        temporary.unlink(missing_ok=True)
+
+
+def write_json_atomic(path: Path, value: Any) -> None:
+    write_bytes_atomic(
+        path, (json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
     )
-    os.replace(temporary, path)
 
 
 def required_text(value: Any, label: str) -> str:
@@ -59,6 +70,33 @@ class ContentRepository:
         self.root = root.resolve()
         self.content_root = self.root / "content"
         self.lock = threading.RLock()
+        self.bundle_path = self.root / "data/content.bundle.js"
+        self.last_save: tuple[str, list[tuple[Path, Path | None]]] | None = None
+
+    def _revision(self) -> str:
+        digest = hashlib.sha256()
+        paths = sorted(self.content_root.rglob("*.json"))
+        if self.bundle_path.is_file():
+            paths.append(self.bundle_path)
+        for path in paths:
+            digest.update(str(path.relative_to(self.root)).encode("utf-8"))
+            digest.update(b"\0")
+            digest.update(hashlib.sha256(path.read_bytes()).digest())
+        return digest.hexdigest()
+
+    def _check_revision(self, payload: dict[str, Any]) -> None:
+        if "revision" in payload and payload["revision"] != self._revision():
+            raise EditorConflict("Content changed since it was loaded. Keep your draft, then reload the editor before saving.")
+
+    def _chapter_path(self, locale: str, chapter_id: str, catalog: dict[str, Any]) -> Path:
+        if locale not in catalog["supportedLocales"]:
+            raise EditorError(f"Unknown locale: {locale}")
+        if not any(chapter["id"] == chapter_id for chapter in read_json(self.content_root / "chapters.json")):
+            raise EditorError(f"Unknown chapter: {chapter_id}")
+        path = self.content_root / "locales" / locale / f"{chapter_id}.json"
+        if not path.is_file():
+            raise EditorError(f"Chapter {chapter_id} is unavailable in {locale}.")
+        return path
 
     def editor_data(self) -> dict[str, Any]:
         with self.lock:
@@ -70,9 +108,19 @@ class ContentRepository:
         core_sutras = read_json(self.content_root / "sutras.json")
         core_by_id = {sutra["id"]: sutra for sutra in core_sutras}
         localized_content: dict[str, list[dict[str, Any]]] = {}
+        locale_names = {}
+        locale_directions = {}
+        source = catalog["sourceLocale"]
+        source_root = self.content_root / "locales" / source
 
         for locale in catalog["supportedLocales"]:
             locale_chapters = []
+            locale_root = self.content_root / "locales" / locale
+            metadata = read_json(locale_root / "ui.json")["metadata"]
+            locale_names[locale] = metadata["languageName"]
+            locale_directions[locale] = metadata.get("direction", "ltr")
+            revisions_path = locale_root / "source-revisions.json"
+            revisions = read_json(revisions_path)["chapters"] if revisions_path.is_file() else {}
             for chapter in chapters:
                 localized_path = (
                     self.content_root
@@ -83,6 +131,10 @@ class ContentRepository:
                 if not localized_path.exists():
                     continue
                 localized = read_json(localized_path)
+                source_hash = hashlib.sha256((source_root / localized_path.name).read_bytes()).hexdigest()
+                review_status = "source" if locale == source else (
+                    "current" if revisions.get(chapter["id"]) == source_hash else "needsReview"
+                )
                 localized_sutras = []
                 for localized_sutra in localized["sutras"]:
                     core = core_by_id[localized_sutra["sutraId"]]
@@ -110,15 +162,21 @@ class ContentRepository:
                         "subtitle": localized["subtitle"],
                         "description": localized["description"] or "",
                         "detailsLocale": localized.get("detailsLocale", locale),
+                        "reviewStatus": review_status,
                         "sutras": localized_sutras,
                     }
                 )
             localized_content[locale] = locale_chapters
 
+        revision = self._revision()
         return {
-            "defaultLocale": catalog["sourceLocale"],
-            "sourceLocale": catalog["sourceLocale"],
+            "defaultLocale": source,
+            "sourceLocale": source,
             "locales": catalog["supportedLocales"],
+            "localeNames": locale_names,
+            "localeDirections": locale_directions,
+            "revision": revision,
+            "undoAvailable": bool(self.last_save and self.last_save[0] == revision),
             "content": localized_content,
         }
 
@@ -133,14 +191,10 @@ class ContentRepository:
             payload.get("pronunciation"),
             "Pronunciation",
         )
-        hint_pronunciations = self._normalize_hint_pronunciations(
-            payload.get("hintPronunciations"),
-            sanskrit,
-            pronunciation,
-        )
         word_meanings = self._normalize_word_meanings(payload.get("wordMeanings"))
 
         with self.lock:
+            self._check_revision(payload)
             catalog = read_json(self.content_root / "catalog.json")
             if locale not in catalog["supportedLocales"]:
                 raise EditorError(f"Unknown locale: {locale}")
@@ -154,12 +208,9 @@ class ContentRepository:
             if core_sutra is None:
                 raise EditorError(f"Unknown sutra: {sutra_id}")
 
-            locale_path = (
-                self.content_root
-                / "locales"
-                / locale
-                / f"{core_sutra['chapterId']}.json"
-            )
+            if locale != catalog["sourceLocale"] and sanskrit != core_sutra["sanskrit"]:
+                raise EditorError("Edit shared Sanskrit in the source language.")
+            locale_path = self._chapter_path(locale, core_sutra["chapterId"], catalog)
             localized_chapter = read_json(locale_path)
             inherited_details = "detailsLocale" in localized_chapter
             if inherited_details:
@@ -182,29 +233,45 @@ class ContentRepository:
                     f"The localized content is missing sutra {sutra_id}."
                 )
 
-            core_sutra["sanskrit"] = sanskrit
-            core_sutra["initialWord"] = sanskrit.split()[0]
-            localized_sutra["pronunciation"] = pronunciation
-            localized_sutra["initialPronunciation"] = pronunciation.split()[0]
-            localized_sutra["hintPronunciations"] = hint_pronunciations
-            localized_sutra["wordMeanings"] = word_meanings
-            localized_sutra["meaning"] = meaning
-            localized_sutra["explanation"] = explanation
-
-            backup = self._create_backup([core_path, locale_path])
-            try:
-                write_json_atomic(core_path, core_sutras)
-                write_json_atomic(locale_path, localized_chapter)
-                self._build_bundle()
-            except Exception as error:
-                self._restore_backup(backup)
-                self._build_bundle()
-                raise EditorError(f"Save failed and was rolled back: {error}") from error
-
-            self._prune_backups()
+            hints = payload.get("hintPronunciations")
+            if (
+                hints is None
+                and sanskrit == core_sutra["sanskrit"]
+                and pronunciation == localized_sutra["pronunciation"]
+            ):
+                hints = localized_sutra.get("hintPronunciations")
+            hint_pronunciations = self._normalize_hint_pronunciations(hints, sanskrit, pronunciation)
+            updates = {}
+            if sanskrit != core_sutra["sanskrit"]:
+                core_sutra["sanskrit"] = sanskrit
+                core_sutra["initialWord"] = sanskrit.split()[0]
+                updates[core_path] = core_sutras
+                # A shared-text change requires a fresh review of this chapter
+                # in every translation, even if the Italian prose is unchanged.
+                for translated_locale in catalog["supportedLocales"]:
+                    if translated_locale == catalog["sourceLocale"]:
+                        continue
+                    revision_path = self.content_root / "locales" / translated_locale / "source-revisions.json"
+                    if revision_path.is_file():
+                        revisions = read_json(revision_path)
+                        if core_sutra["chapterId"] in revisions["chapters"]:
+                            del revisions["chapters"][core_sutra["chapterId"]]
+                            updates[revision_path] = revisions
+            fields = {
+                "pronunciation": pronunciation,
+                "initialPronunciation": pronunciation.split()[0],
+                "hintPronunciations": hint_pronunciations,
+                "wordMeanings": word_meanings,
+                "meaning": meaning,
+                "explanation": explanation,
+            }
+            if any(localized_sutra.get(key) != value for key, value in fields.items()):
+                localized_sutra.update(fields)
+                updates[locale_path] = localized_chapter
+            self._commit(updates)
             return {
                 "message": f"Sutra {core_sutra['number']} saved.",
-                "data": self.editor_data(),
+                "data": self._editor_data(),
             }
 
     def save_chapter(self, payload: Any) -> dict[str, Any]:
@@ -218,42 +285,80 @@ class ContentRepository:
         description = optional_text(payload.get("description"))
 
         with self.lock:
+            self._check_revision(payload)
             catalog = read_json(self.content_root / "catalog.json")
-            if locale not in catalog["supportedLocales"]:
-                raise EditorError(f"Unknown locale: {locale}")
-
-            chapter_path = (
-                self.content_root
-                / "locales"
-                / locale
-                / f"{chapter_id}.json"
-            )
-            if not chapter_path.is_file():
-                raise EditorError(f"Unknown chapter: {chapter_id}")
-
+            chapter_path = self._chapter_path(locale, chapter_id, catalog)
             chapter = read_json(chapter_path)
             if "detailsLocale" in chapter:
                 if description:
                     raise EditorError("Edit the inherited description in the source language.")
                 description = None
-            chapter["title"] = title
-            chapter["subtitle"] = subtitle
-            chapter["description"] = description
-
-            backup = self._create_backup([chapter_path])
-            try:
-                write_json_atomic(chapter_path, chapter)
-                self._build_bundle()
-            except Exception as error:
-                self._restore_backup(backup)
-                self._build_bundle()
-                raise EditorError(f"Save failed and was rolled back: {error}") from error
-
-            self._prune_backups()
+            else:
+                description = required_text(description, "Description")
+            fields = {"title": title, "subtitle": subtitle, "description": description}
+            if any(chapter[key] != value for key, value in fields.items()):
+                chapter.update(fields)
+                self._commit({chapter_path: chapter})
             return {
                 "message": f"Chapter {chapter['title']} saved.",
-                "data": self.editor_data(),
+                "data": self._editor_data(),
             }
+
+    def mark_reviewed(self, payload: Any) -> dict[str, Any]:
+        if not isinstance(payload, dict):
+            raise EditorError("The request must contain a JSON object.")
+        locale = required_text(payload.get("locale"), "Locale")
+        chapter_id = required_text(payload.get("chapterId"), "Chapter identifier")
+        with self.lock:
+            self._check_revision(payload)
+            catalog = read_json(self.content_root / "catalog.json")
+            source = catalog["sourceLocale"]
+            if locale == source:
+                raise EditorError("The source language does not need translation review.")
+            chapter_path = self._chapter_path(locale, chapter_id, catalog)
+            source_path = self._chapter_path(source, chapter_id, catalog)
+            path = chapter_path.parent / "source-revisions.json"
+            revisions = read_json(path) if path.exists() else {"sourceLocale": source, "chapters": {}}
+            source_hash = hashlib.sha256(source_path.read_bytes()).hexdigest()
+            if revisions["chapters"].get(chapter_id) != source_hash:
+                revisions["chapters"][chapter_id] = source_hash
+                self._commit({path: revisions})
+            return {"message": "Chapter marked as reviewed.", "data": self._editor_data()}
+
+    def undo_last_save(self, payload: Any) -> dict[str, Any]:
+        if not isinstance(payload, dict):
+            raise EditorError("The request must contain a JSON object.")
+        with self.lock:
+            self._check_revision(payload)
+            if not self.last_save or self.last_save[0] != self._revision():
+                raise EditorConflict("The last save cannot be undone because content has changed or the editor was restarted.")
+            previous = self.last_save[1]
+            current = self._create_backup([destination for destination, _ in previous])
+            try:
+                self._restore_backup(previous)
+            except Exception as error:
+                self._restore_backup(current)
+                raise EditorError(f"Undo failed: {error}") from error
+            self.last_save = None
+            self._prune_backups()
+            return {"message": "Last save undone.", "data": self._editor_data()}
+
+    def _commit(self, updates: dict[Path, Any]) -> None:
+        if not updates:
+            return
+        backup = self._create_backup([*updates, self.bundle_path])
+        try:
+            for path, value in updates.items():
+                write_json_atomic(path, value)
+            self._build_bundle()
+        except Exception as error:
+            try:
+                self._restore_backup(backup)
+            except Exception as rollback_error:
+                raise EditorError(f"Save failed: {error}. Backup restoration also failed: {rollback_error}") from rollback_error
+            raise EditorError(f"Save failed and was rolled back: {error}") from error
+        self.last_save = (self._revision(), backup)
+        self._prune_backups()
 
     @staticmethod
     def _normalize_hint_pronunciations(
@@ -272,8 +377,8 @@ class ContentRepository:
         expected = len(sanskrit.split())
         if len(normalized) != expected:
             raise EditorError(
-                f"Expected {expected} progressive pronunciation hints, "
-                f"received {len(normalized)}."
+                f"Pronunciation must contain one hint per Sanskrit word: "
+                f"expected {expected}, received {len(normalized)}."
             )
         return normalized
 
@@ -296,22 +401,29 @@ class ContentRepository:
             )
         return normalized
 
-    def _create_backup(self, paths: list[Path]) -> list[tuple[Path, Path]]:
+    def _create_backup(self, paths: list[Path]) -> list[tuple[Path, Path | None]]:
         stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
         backup_root = self.root / ".editor_backups" / stamp
         pairs = []
         for source in paths:
             relative = source.relative_to(self.root)
             destination = backup_root / relative
-            destination.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(source, destination)
-            pairs.append((source, destination))
+            if source.is_file():
+                destination.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(source, destination)
+                pairs.append((source, destination))
+            else:
+                pairs.append((source, None))
         return pairs
 
     @staticmethod
-    def _restore_backup(pairs: list[tuple[Path, Path]]) -> None:
+    def _restore_backup(pairs: list[tuple[Path, Path | None]]) -> None:
         for destination, backup in pairs:
-            shutil.copy2(backup, destination)
+            if backup is None:
+                destination.unlink(missing_ok=True)
+            else:
+                destination.parent.mkdir(parents=True, exist_ok=True)
+                write_bytes_atomic(destination, backup.read_bytes())
 
     def _prune_backups(self) -> None:
         backup_root = self.root / ".editor_backups"
@@ -322,7 +434,10 @@ class ContentRepository:
             reverse=True,
         )
         for old_backup in backups[MAX_BACKUPS:]:
-            shutil.rmtree(old_backup)
+            try:
+                shutil.rmtree(old_backup)
+            except OSError as error:
+                print(f"WARNING: Unable to prune backup {old_backup.name}: {error}", file=sys.stderr)
 
     def _build_bundle(self) -> None:
         result = subprocess.run(
@@ -344,28 +459,61 @@ class ContentRepository:
 class AdminRequestHandler(SimpleHTTPRequestHandler):
     repository: ContentRepository
 
+    def _check_host(self) -> bool:
+        address, port = self.server.server_address[:2]
+        names = {address}
+        if address in {"127.0.0.1", "0.0.0.0"}:
+            names.update({"localhost", "127.0.0.1"})
+        allowed = {f"{name}:{port}" for name in names}
+        if port == 80:
+            allowed.update(names)
+        if self.headers.get("Host", "").lower() not in allowed:
+            self._send_json(HTTPStatus.FORBIDDEN, {"error": "Unrecognized editor host."})
+            return False
+        return True
+
     def do_GET(self) -> None:
+        if not self._check_host():
+            return
         path = urlparse(self.path).path
         if path == "/api/editor-data":
-            self._send_json(HTTPStatus.OK, self.repository.editor_data())
+            try:
+                self._send_json(HTTPStatus.OK, self.repository.editor_data())
+            except Exception as error:
+                self._send_json(HTTPStatus.INTERNAL_SERVER_ERROR, {"error": str(error)})
             return
         if path in {"/admin", "/admin/"}:
             self.path = "/admin/index.html"
         super().do_GET()
 
     def do_POST(self) -> None:
+        if not self._check_host():
+            return
         path = urlparse(self.path).path
-        if path not in {"/api/sutra", "/api/chapter"}:
+        handlers = {
+            "/api/sutra": self.repository.save_sutra,
+            "/api/chapter": self.repository.save_chapter,
+            "/api/review": self.repository.mark_reviewed,
+            "/api/undo": self.repository.undo_last_save,
+        }
+        if path not in handlers:
             self._send_json(HTTPStatus.NOT_FOUND, {"error": "Unknown endpoint."})
             return
-
+        origin = self.headers.get("Origin")
+        if origin is not None and origin != f"http://{self.headers.get('Host')}":
+            self._send_json(HTTPStatus.FORBIDDEN, {"error": "Cross-origin editor requests are not permitted."})
+            return
+        if self.headers.get_content_type() != "application/json":
+            self._send_json(HTTPStatus.UNSUPPORTED_MEDIA_TYPE, {"error": "Expected application/json."})
+            return
         try:
             payload = self._read_json_body()
-            if path == "/api/sutra":
-                result = self.repository.save_sutra(payload)
-            else:
-                result = self.repository.save_chapter(payload)
+            if not isinstance(payload, dict) or not isinstance(payload.get("revision"), str):
+                raise EditorError("A content revision is required. Reload the editor.")
+            result = handlers[path](payload)
             self._send_json(HTTPStatus.OK, result)
+        except EditorConflict as error:
+            self._send_json(HTTPStatus.CONFLICT, {"error": str(error)})
         except EditorError as error:
             self._send_json(HTTPStatus.BAD_REQUEST, {"error": str(error)})
         except Exception as error:
@@ -373,6 +521,10 @@ class AdminRequestHandler(SimpleHTTPRequestHandler):
                 HTTPStatus.INTERNAL_SERVER_ERROR,
                 {"error": f"Unexpected server error: {error}"},
             )
+
+    def do_HEAD(self) -> None:
+        if self._check_host():
+            super().do_HEAD()
 
     def end_headers(self) -> None:
         self.send_header("Cache-Control", "no-store")
